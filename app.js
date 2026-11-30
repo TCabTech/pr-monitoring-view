@@ -2,6 +2,7 @@
 const names={overview:'本月概览',industry:'行业动态',companies:'竞品动态',monitor:'传播监测',reports:'月报与历史'};
 const data={
  '10': {
+  voiceMentions:[["峰飞航空","报道沿广交会和马来西亚合作两条线展开。国内媒体在展会现场报道中带出峰飞展台，航空媒体则单独跟进与双威集团探索试验、采购和分销，马来西亚财经媒体把峰飞放在双威的出行合作版图中。",[["人民日报｜广交会","https://paper.people.com.cn/rmrb/pc/content/202610/22/content_30187036.html"],["Urban Air Mobility News｜双威合作","https://www.urbanairmobilitynews.com/uam-infrastructure/autoflight-and-malaysian-real-estate-developer-sunway-group-link-to-develop-aam-programmes-in-malaysia/"]]],["沃飞长空","四川本地报道通过自贡低空经济产业发展大会带出沃飞，高管观点则形成单独稿件。《财富》中国 500 强论坛上，郭亮谈适航、规模化和商业化推进，随后被科技媒体跟进。",[["四川日报｜自贡产业大会","https://sc.people.com.cn/n2/2026/1015/c345167-41722084.html"],["新浪科技｜郭亮论坛发言","https://finance.sina.com.cn/tech/roll/2026-10-22/doc-iniwchpc5181676.shtml"]]],["沃兰特","川航低空采购是已收录媒体报道中的集中议题。财经与航空媒体以这笔协议单独成稿，报道也交代了 AC102 首飞及全转换试飞。采购分为 20 架确认订单与 30 架意向订单。",[["新华财经｜采购订单","https://www.cnfin.com/gs-lb/detail/20261015/4481118_1.html"],["Aviation News Online｜川航低空采购","https://www.aviationnews-online.com/article/sichuan-airlines-low-altitude-orders-upto-50-ve25-100-passenger-evtols-from-volant"]]]],
   metrics:[['国内品牌声量','2,082',''],['品牌声量占比','8.0%','','时的、沃飞、峰飞、沃兰特'],['媒体报道数量','401',''],['中性/敏感信息量','163','']],
   summaries:[
    ['行业','industry',[
@@ -38,6 +39,7 @@ const data={
   stats:[['时的科技','2,082','1,009','−18.1%','8.0%','401','163'],['峰飞航空','10,580','3,096','+60.5%','40.8%','3,106','611'],['沃飞长空','8,010','3,000','+49.8%','30.9%','2,267','959'],['沃兰特','5,244','2,206','+139.9%','20.2%','1,524','551']]
  },
  '09':{
+  voiceMentions:[["峰飞航空","零界航空采购 30 架凯瑞鸥、皖江金租参与融资租赁，是财经媒体集中报道的同一笔合作。可见简报样本约四分之一提到这笔订单或租赁安排，其余也见展会及行业应用案例。",[["广州日报｜采购协议","https://huacheng.gz-cmc.com/pages/2026/09/11/958b5bbbccec4dd29e1ecea2ff51f470.html"],["中证网｜三方合作","https://www.cs.com.cn/ssgs/01/2026/09/11/detail_2026091110038606.html"]]],["沃飞长空","界面新闻以 AE200 为对象单独解析有人驾驶 eVTOL 安全。可见简报样本约四至五成来自成都科创、区域产业或行业、供应链报道，品牌多作为整机案例被带出。",[["界面新闻｜AE200 安全解析","https://www.jiemian.com/article/15149563.html"],["央广网｜成都未来产业先导区","http://sc.cnr.cn/scpd/hygc/20260901/t20260901_527800762.shtml"]]],["沃兰特","可见简报样本约一半把沃兰特放在低空投融资、适航或主机厂横向比较中。世界制造业大会和自贡产业报道，还通过四川馆或当地整机制造介绍天行 VE25-100。",[["安徽日报｜四川馆","http://fbh.anhuinews.com/waixuanxx/202609/t20260920_9600704.html"],["自贡日报｜整机制造","https://dp.zgm.cn/show/46398"]]]],
   metrics:[['国内品牌声量','2,542',''],['品牌声量占比','15.3%','','时的、沃飞、峰飞、沃兰特'],['媒体报道数量','532',''],['中性/敏感信息量','62','']],
   summaries:[
    ['行业','industry',[
@@ -327,7 +329,7 @@ function reports(){
    const attachments=monitoringReports[key]||[];
    return '<section class="history-row"><div class="history-month"><h3>'+label+'</h3>'+
     '<div class="report-actions">'+btn('查看月报','report-month',m,'button report-view')+
-    reportPdfLink('下载月报 PDF',key+'.pdf?v='+(key==='2026-11'?'november-sentiment':'voice-mentions'),'button upload-button report-download',key+'-舆情月报.pdf')+'</div></div>'+
+    reportPdfLink('下载月报 PDF',key+'.pdf?v=monthly-mention-analysis','button upload-button report-download',key+'-舆情月报.pdf')+'</div></div>'+
     '<details class="monitoring-archive"><summary>新浪舆情通原始报告</summary>'+
     (attachments.length?'<ul>'+attachments.map(([brand,slug])=>{
      const path='yqt/'+key+'/'+slug+'.pdf';

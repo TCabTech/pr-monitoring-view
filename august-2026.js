@@ -72,6 +72,7 @@ const august2026 = (() => {
  return {eventSources,eventPhotos,detailBySource,detailedEvents,judgment,
   edition:{period:'2026 年 8 月 1–31 日',photo:'august-autoflight-order.webp',photoAlt:'峰飞航空与 Whitesky Aviation 签约现场',photoCredit:'峰飞航空',photoUrl:'https://www.autoflight.com/en/news/duplicate-of-autoflight-showcases-advanced-air-mobility-during-games-o/',events:highlights.map(slug=>detailedEvents.find(event=>event.id==='aug-'+slug))},
   report:{metrics:[['国内品牌声量','2,298',''],['品牌声量占比','6.4%',''],['媒体报道数量','532',''],['中性/敏感信息量','169','']],summaries:[],industry,events,
+  voiceMentions:[["峰飞航空","以印尼 Whitesky 的 60 架框架采购和宁德时代航空电池验证形成两条传播线，分别带来出海订单报道和供应链技术解读。可见简报样本约两成提到其中一条。",[["界面新闻｜印尼采购框架","https://finance.sina.com.cn/jjxw/2026-08-13/doc-inincnuu4822330.shtml"],["IT之家｜航空电池验证","https://www.ithome.com/0/987/585.htm"]]],["沃飞长空","《经济参考报》单独报道 AE200 从研发走向量产，《成都发布》把创始团队放进成都低空产业故事。可见简报样本约四成出现在区域产业和行业综述中。",[["经济参考报｜量产布局","https://www.jjckb.cn/20260806/48c4fc9f3cec43fca88ecdbdb5362dea/c.html"],["成都发布｜创始团队","https://mp.weixin.qq.com/s/3tVA2ItqTjvTiGDyK4kSTQ"]]],["沃兰特","可见简报样本约三成为区域产业报道、行业盘点或技术对比中的提及，也可见投资机构和供应链关联内容。《中国经营报》另有董明专访，重点谈适航安全和运营经济性。",[["中国经营网｜董明专访","http://www.cb.com.cn/index/show/gs1/cv/cv12548708138"]]]],
   voiceSummary:'亿航智能以 44.2% 的份额居首，峰飞航空和沃飞长空份额接近。时的科技声量主要来自 E20 配套交付与系统适航进展。',
   stats:[['亿航智能','15,834','44.2%','4,370','27.6%','1,690'],['峰飞航空','7,103','19.8%','1,833','25.8%','366'],['沃飞长空','6,912','19.3%','1,438','20.8%','264'],['沃兰特','3,674','10.3%','1,000','27.2%','218'],['时的科技','2,298','6.4%','532','23.1%','174']]},
   media:[
