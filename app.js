@@ -16,7 +16,7 @@ const data={
     ['', '本月传播重心在马来西亚。<strong>E20在IOI City Mall面向公众静态展示</strong>，同时与雪兰莪州机构SIDEC交换合作备忘录，并宣布在马来西亚建设东南亚业务中心。活动既带来当地媒体曝光，也让拟议的区域业务布局有了明确落点。']
    ]]
   ],
-  voiceSummary:'10月，时的科技国内全网品牌声量为2,082条，较9月环比下降18.1%。<strong>本月主要曝光集中在海外媒体，由于舆情通监测范围仅限国内，因此在数据上难以体现。</strong>',
+  voiceSummary:'10 月时的科技品牌声量为 2,082 条，较 9 月下降 18.1%。马来西亚 E20 展示与 SIDEC 合作获得当地媒体和海外行业媒体报道。',
   industry:[
    ['10.26','国内','监管政策','中国民航局就<strong>低空飞行服务专业人员管理及培训办法</strong>公开征求意见。'],
    ['10.09','国内','中央政策','中央发布《关于发展新质生产力的意见》，提出<strong>在确保安全的前提下发展低空经济</strong>。'],
@@ -52,7 +52,7 @@ const data={
     ['', '国内传播集中在制造进展。时的科技在芜湖低空经济发展大会<strong>展示E20总装产线沙盘</strong>、披露制造基地建设进度，并以结构强度文章补充产品技术解读。']
    ]]
   ],
-  voiceSummary:'9月，时的科技全网品牌声量（国内）较上月环比增长<strong>10.6%</strong>。声量主要来自芜湖低空经济发展大会披露制造基地及总装产线，以及中马民航安全合作谅解备忘录的通稿传播。',
+  voiceSummary:'9 月时的科技品牌声量较上月环比增长<strong>10.6%</strong>。声量主要来自芜湖低空经济发展大会披露制造基地及总装产线，以及中马民航安全合作谅解备忘录的通稿传播。',
   industry:[
    ['09.02','国际','监管试点','美国 eVTOL 整合试点（eIPP）下，Elroy Air 完成<strong>获授权的无人自主试飞</strong>。'],
    ['09.28','国内','中央政策','七部门发布《新型电池产业发展“十五五”规划》，提出<strong>提升低空装备电池供给能力</strong>。'],
@@ -173,11 +173,14 @@ function comparison(d){
   const width=Math.abs(value)/limit*50;
   return '<div class="bar-row"><span>'+esc(row[0])+'</span><div class="growth-track" aria-hidden="true"><i class="'+(value<0?'negative':'positive')+'" style="width:'+width+'%"></i></div><strong class="'+(value<0?'negative-text':'positive-text')+'">'+esc(row[3])+'</strong></div>';
  }).join('');
- return '<section class="card monitor-block" id="voice"><div class="card-head"><h2>声量对比</h2><span class="muted">'+(isAugust?'国内五品牌':'国内四品牌')+'</span></div>'+
- '<p class="voice-summary">'+d.voiceSummary+'</p>'+
+ const mentions=d.voiceMentions?.map(([brand,copy,sources])=>
+  '<li><strong>'+esc(brand)+'</strong>　'+esc(copy)+' '+sources.map(([label,url])=>articleLink(label,url)).join(' · ')+'</li>'
+ ).join('');
+ return '<section class="card monitor-block" id="voice"><div class="card-head"><h2>声量对比</h2></div>'+
+ (d.voiceSummary?'<p class="voice-summary">'+d.voiceSummary+'</p>':'')+
  '<div class="voice-charts'+(growthRows?'':' voice-charts-single')+'"><figure><figcaption>声量份额</figcaption>'+shareRows+axis(['0%','50%','100%'])+'</figure>'+(growthRows?'<figure><figcaption>内容量环比</figcaption>'+growthRows+axis(['−'+limit+'%','0%','+'+limit+'%'])+'</figure>':'')+'</div>'+
- '<details class="coverage"><summary>查看数据明细</summary>'+(isAugust?table(['品牌','监测内容量','声量份额','媒体内容量','媒体占全网内容量','敏感信息量'],d.stats):table(['品牌','监测内容量','相似文章合并后','环比','四家声量份额','媒体内容量','中性／敏感信息量'],rows))+'</details>'+
- '<p class="footnote">数据来源：新浪舆情通</p></section>';
+ '<details class="coverage"><summary>查看数据明细</summary>'+(isAugust?table(['品牌','监测内容量','声量份额','媒体内容量','媒体占全网内容量','敏感信息量'],d.stats):table(['品牌','监测内容量','相似文章合并后','环比','声量份额','媒体内容量','中性／敏感信息量'],rows))+'</details>'+
+ (mentions?'<h3>主要提及方式</h3><ul>'+mentions+'</ul>':'')+'</section>';
 }
 function articleLink(label,url,css=''){
  return '<a'+(css?' class="'+css+'"':'')+' href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+'</a>';
@@ -324,7 +327,7 @@ function reports(){
    const attachments=monitoringReports[key]||[];
    return '<section class="history-row"><div class="history-month"><h3>'+label+'</h3>'+
     '<div class="report-actions">'+btn('查看月报','report-month',m,'button report-view')+
-    reportPdfLink('下载月报 PDF',key+'.pdf?v='+(key==='2026-11'?'november-monitoring':'third-party-media'),'button upload-button report-download',key+'-舆情月报.pdf')+'</div></div>'+
+    reportPdfLink('下载月报 PDF',key+'.pdf?v=voice-mentions','button upload-button report-download',key+'-舆情月报.pdf')+'</div></div>'+
     '<details class="monitoring-archive"><summary>新浪舆情通原始报告</summary>'+
     (attachments.length?'<ul>'+attachments.map(([brand,slug])=>{
      const path='yqt/'+key+'/'+slug+'.pdf';
