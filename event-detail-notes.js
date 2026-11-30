@@ -131,6 +131,16 @@ const eventDetailTitles = {
 };
 
 const organizationProfiles = {
+ flyBIS:["FlyBIS Aviation","巴西先进空中交通项目开发商，是此次采购协议的买方，拟面向巴西南部部署航空器。","https://ir.eveairmobility.com/news-events/press-releases/detail/121/eve-air-mobility-and-flybis-sign-binding-agreement-for-up"],
+ eveNovember:["Eve Air Mobility","源自巴西航空工业公司 Embraer 的先进空中交通业务，负责 eVTOL 整机研发及本次协议中的航空器供应。","https://www.eveairmobility.com/"],
+ verty:["Verty","总部位于韩国首尔，研究整合飞行、空中交通管理和起降场运行，为 SkyDrive 的当地合作方。","https://skydrive.co.jp/en/news/73341/"],
+ goyang:["高阳市","位于韩国首尔首都圈，在三方合作中参与推进本地起降设施和试飞场景。","https://skydrive.co.jp/en/news/73213/"],
+ helikorea:["HeliKorea","总部位于韩国大田，为直升机运营商，业务涉及医疗转运、消防、维修和培训，在此次合作中提供运营和维修训练经验。","https://skydrive.co.jp/en/news/73341/"],
+ tobuTour:["东武 Top Tours","日本旅行服务企业，在平台项目中研究运营方和起降场之间的商业对接。","https://skydrive.co.jp/en/news/72894/"],
+ tobuRail:["东武铁道","日本铁路运营商，参与研究把检票经验和生物识别服务用于乘客登机核验。","https://skydrive.co.jp/en/news/72894/"],
+ gmoInternet:["GMO Internet Group","日本互联网服务集团，参与 SkyDrive 增资，并为运营平台研究支付方案。","https://skydrive.co.jp/en/news/73160/"],
+ tokioMarine:["东京海上日动火灾保险","日本财产保险公司，为运营平台研究保险服务。","https://skydrive.co.jp/en/news/72894/"],
+ ryobi:["Ryobi（利优比）","日本广岛县府中市的压铸与工业设备厂商，主要业务包括汽车零部件压铸、建筑五金和印刷设备。这次既是定向增发投资方，也是机体部件开发合作方。","https://prtimes.jp/main/html/rd/p/000000265.000038857.html"],
  wisk:['Wisk Aero','美国加州的自主飞行航空企业，披露交易时是波音全资子公司。它研发的 Gen 6 是一款可搭载四名乘客、机上无需飞行员的纯电 eVTOL，由地面人员监督飞行。','https://wisk.aero/about'],
  skygrid:['SkyGrid','总部位于美国得克萨斯州奥斯汀，2025 年并入 Wisk。它提供数字空域集成服务，帮助低空和自主飞行器接入现有空中交通体系。','https://www.skygrid.com/skygrid-joins-wisk-to-accelerate-autonomy-and-airspace-integration/'],
  insitu:['Insitu','总部位于美国华盛顿州宾根的无人航空系统厂商，披露交易时由波音全资持有。它负责无人机系统的研发、生产和运营，代表产品包括 ScanEagle。','https://www.insitu.com/about'],
@@ -158,6 +168,13 @@ const organizationProfiles = {
 };
 
 const eventOrganizationProfiles = {
+ "2026-11|Eve|11.04|订单与合作":["eveNovember","flyBIS"],
+ "2026-11|SkyDrive|11.04|海外进展":["skyDrive","goyang","verty"],
+ "2026-11|SkyDrive|11.12|资本与经营":["skyDrive","tobuRail","tobuTour"],
+ "2026-11|SkyDrive|11.26|订单与合作":["skyDrive","tobuTour","tobuRail","gmoInternet","tokioMarine"],
+ "2026-11|SkyDrive|11.26|资本与经营":["skyDrive","gmoInternet"],
+ "2026-11|SkyDrive|11.27|海外进展":["skyDrive","helikorea","verty"],
+ "2026-11|SkyDrive|11.30|资本与经营":["skyDrive","ryobi"],
  '2026-08|Archer|08.10|资本与经营':['wisk','skygrid','insitu'],
  '2026-08|Archer|08.24|订单与合作':['aeg'],
  '2026-08|Joby|08.04|订单与合作':['atoms'],

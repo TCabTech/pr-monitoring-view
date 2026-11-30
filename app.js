@@ -91,7 +91,7 @@ for (const [key, additional] of Object.entries(archiveAdditions)) {
   (report.events[brand] ??= []).push(...rows);
  }
 }
-const companies={domestic:['时的科技','沃飞长空','峰飞航空','沃兰特'],overseas:['Joby','Archer','Vertical','BETA'],others:['亿航智能','齐飞航空','广汽高域','追梦空天','览翌航空','零重力','奇瑞','蓝霄航空','蓝色向量','御风未来','小鹏汇天','亿维特','华羽先翔','倍飞智航']};
+const companies={domestic:['时的科技','沃飞长空','峰飞航空','沃兰特'],overseas:['Joby','Archer','Vertical','BETA'],others:['亿航智能','齐飞航空','广汽高域','追梦空天','览翌航空','零重力','奇瑞','蓝霄航空','蓝色向量','御风未来','小鹏汇天','亿维特','华羽先翔','倍飞智航','易飞智造']};
 const overseasOtherBrands = d => Object.keys(d.events).filter(brand =>
  d.events[brand].some(([date,category])=>!eventIsHidden(sourceKey(brand,date,category))) && !Object.values(companies).some(brands => brands.includes(brand))
 );
@@ -127,9 +127,10 @@ function eventRow(date, html, category, scope, brand='', interactive=true){
  const dateLabel=/^\d{2}\.\d{2}$/.test(date)?'<time datetime="'+year+'-'+date.replace('.','-')+'">'+esc(date)+'</time>':'<span class="event-date">'+esc(date)+'</span>';
  const detail=august2026.detailBySource[key]||november2026.detailBySource[key]||key;
  const photo=interactive?renderEventPhoto(key,scope,detail):reportEventPhoto(key);
+ const reportDetails=!interactive&&month==='11'?reportEventDetails(resolveBriefEvent(key),key):'';
  return '<li'+(photo?' class="with-photo"':'')+'>'+photo+dateLabel+'<p>'+(brand?'<span class="event-brand">'+esc(brand)+'</span>':'')+
  eventDescription(html,source,interactive?detail:'')+'</p>'+
- (interactive?(source?btn('来源','source',key):''):'')+'</li>';
+ (interactive?(source?btn('来源','source',key):''):reportDetails)+'</li>';
 }
 function eventGroup(title, rows) {
  return '<section class="event-group"><h3>'+esc(title)+'</h3><ul class="event-list">'+rows.map(row=>eventRow(...row)).join('')+'</ul></section>';
@@ -164,7 +165,8 @@ const numeric = value => Number(value.replaceAll(',','').replace('%','').replace
 function comparison(d){
  if (!d.stats.length) return '<section class="card monitor-block" id="voice"><div class="card-head"><h2>声量对比</h2><span class="muted">—</span></div></section>';
  const isAugust=month==='08';
- const rows=(isAugust?d.stats.map(([brand,total,share])=>[brand,total,'','',share]):d.stats.filter(([brand])=>monitoredBrands.has(brand))).sort((a,b)=>numeric(b[4])-numeric(a[4]));
+ const voiceStats=d.stats.filter(([brand])=>monitoredBrands.has(brand));
+ const rows=(isAugust?voiceStats.map(([brand,total,share])=>[brand,total,'','',share]):voiceStats).sort((a,b)=>numeric(b[4])-numeric(a[4]));
  const growthData=isAugust?[]:rows.filter(row=>Number.isFinite(numeric(row[3])));
  const largestChange=Math.max(...Object.entries(data).filter(([edition])=>edition!=='08').flatMap(([,report])=>report.stats.map(row=>Math.abs(numeric(row[3]))).filter(Number.isFinite)));
  const limit=Math.ceil(largestChange/25)*25 || 25;
@@ -181,7 +183,7 @@ function comparison(d){
  return '<section class="card monitor-block" id="voice"><div class="card-head"><h2>声量对比</h2></div>'+
  (d.voiceSummary?'<p class="voice-summary">'+d.voiceSummary+'</p>':'')+
  '<div class="voice-charts'+(growthRows?'':' voice-charts-single')+'"><figure><figcaption>声量份额</figcaption>'+shareRows+axis(['0%','50%','100%'])+'</figure>'+(growthRows?'<figure><figcaption>内容量环比</figcaption>'+growthRows+axis(['−'+limit+'%','0%','+'+limit+'%'])+'</figure>':'')+'</div>'+
- '<details class="coverage"><summary>查看数据明细</summary>'+(isAugust?table(['品牌','监测内容量','声量份额','媒体内容量','媒体占全网内容量','敏感信息量'],d.stats):table(['品牌','监测内容量','相似文章合并后','环比','声量份额','媒体内容量','中性／敏感信息量'],rows))+'</details>'+
+ '<details class="coverage"><summary>查看数据明细</summary>'+(isAugust?table(['品牌','监测内容量','声量份额','媒体内容量','媒体占全网内容量','敏感信息量'],voiceStats):table(['品牌','监测内容量','相似文章合并后','环比','声量份额','媒体内容量','中性／敏感信息量'],rows))+'</details>'+
  (mentions?'<h3>主要提及方式</h3><ul>'+mentions+'</ul>':'')+'</section>';
 }
 function articleLink(label,url,css=''){
@@ -192,7 +194,7 @@ function mediaLabel(name){
  return name.split(' · ')[0].split('（')[0];
 }
 function coverage(reportMonth){
- const cards=monthlyMedia[reportMonth].filter(([brand])=>reportMonth==='08'||monitoredBrands.has(brand)).map(([brand,names,copy])=>{
+ const cards=monthlyMedia[reportMonth].filter(([brand])=>monitoredBrands.has(brand)).map(([brand,names,copy])=>{
   const outlets=new Map();
   for(const item of names){
    const [name,url]=Array.isArray(item)?item:[item,mediaArticles[brand]?.[item]];
@@ -217,7 +219,7 @@ function coverage(reportMonth){
  return '<section class="card monitor-block" id="press"><div class="card-head"><h2>媒体报道</h2><span class="muted">2026 年 '+Number(reportMonth)+' 月</span></div><div class="coverage-grid">'+cards+'</div></section>';
 }
 function socialCoverage(reportMonth){
- const social=monthlySocial[reportMonth].filter(([brand])=>reportMonth==='08'||monitoredBrands.has(brand));
+ const social=monthlySocial[reportMonth].filter(([brand])=>monitoredBrands.has(brand));
  const columns=['品牌','公众号','视频号','领英','抖音','小红书','主要内容'];
  const max=Math.max(1,...social.flatMap(row=>row.slice(1,6).map(x=>Number(x)||0)));
  const rows=social.map(([brand,...fields])=>{

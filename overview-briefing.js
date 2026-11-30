@@ -193,7 +193,7 @@ const briefEventRecords = {
 const briefMediaSources = {
  'autoflight-order':['峰飞航空','证券时报','21财经','中国经营报','新浪财经','北京商报'],
  'malaysia-ioi':['时的科技','南洋商报','星洲日报','东方日报','The Star','Digital News Asia','eVTOL Insights','AAMI','Urban Air Mobility News','VoltDigest'],
- 'volant-sichuan-order':['沃兰特','界面新闻','证券时报','上海证券报','美通社','FlyingCars.report','Yahoo Finance']
+ 'volant-sichuan-order':['沃兰特','界面新闻','证券时报','上海证券报','FlyingCars.report']
 };
 
 // 海外动态、国内行业、竞品与品牌动态依次排列。
@@ -231,7 +231,7 @@ function getBriefEvents(edition) {
   ? new Map([...edition.events,...additionalBriefEvents[month],...briefingFunding[month]].map(event=>[event.id,event]))
   : null;
  const selected = ordered ? ordered.map(id=>events.get(id)) : edition.events;
- return selected.filter(event=>!eventIsHidden(briefEventSourceKey(event)));
+ return selected.filter(event=>!eventIsHidden(briefEventSourceKey(event))).slice(0,8);
 }
 
 function findBriefEvent(id) {
@@ -287,7 +287,7 @@ function overviewBriefing(d) {
   '<div class="brief-judgment">'+judgmentParagraphs(judgment)+'</div></div>'+
   '<figure><img src="event-photos/'+esc(edition.photo)+'" alt="'+esc(edition.photoAlt)+'" width="640" height="360"><figcaption>'+articleLink('图源 · '+edition.photoCredit,edition.photoUrl)+'</figcaption></figure></section>'+
   '<div class="brief-columns"><section class="brief-events"><h2>本月重点事件</h2><ul>'+items+'</ul></section>'+
-  '<section class="brief-metrics"><h2>时的科技数据表现</h2><dl>'+d.metrics.map(([name,value])=>'<div><dt>'+esc(name)+'</dt><dd>'+esc(value)+'</dd></div>').join('')+'</dl>'+'<p>'+overviewMetricsNote(d.stats.length,month)+'</p>'+'</section></div></div>';
+  '<section class="brief-metrics"><h2>时的科技数据表现</h2><dl>'+d.metrics.map(([name,value])=>'<div><dt>'+esc(name)+'</dt><dd>'+esc(value)+'</dd></div>').join('')+'</dl>'+(month==='11'?'':'<p>'+overviewMetricsNote(d.stats.length,month)+'</p>')+'</section></div></div>';
 }
 
 function reportOverview(d) {
@@ -380,7 +380,7 @@ function briefOrganizationBackground(key,heading='h3') {
 function briefSources(event,key) {
  const sources = new Map();
  const custom = readSource(key);
- if (custom?.label === '自定义链接') sources.set(custom.url,[custom.label,'']);
+ if (custom?.url && custom.url !== eventSources[key]?.url) sources.set(custom.url,[custom.label,'']);
  for (const [name,type,url] of [...event.sources,...(briefAdditionalSources[key]||[])]) {
   if (!sources.has(url)) sources.set(url,[type==='媒体报道'?mediaLabel(name):name,type]);
  }
@@ -388,7 +388,7 @@ function briefSources(event,key) {
   if (!sources.has(url)) sources.set(url,[name,'机构背景']);
  }
  const defaultSource = eventSources[key];
- if (defaultSource && !sources.has(defaultSource.url)) sources.set(defaultSource.url,[defaultSource.label,'事件来源']);
+ if (defaultSource?.url && !sources.has(defaultSource.url)) sources.set(defaultSource.url,[defaultSource.label,'事件来源']);
  const photoSource = eventPhotos[key]?.article;
  if (photoSource && !sources.has(photoSource)) sources.set(photoSource,['配图出处','']);
  const media = briefMediaSources[event.id];

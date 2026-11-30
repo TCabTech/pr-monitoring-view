@@ -21,11 +21,6 @@ function octoberGeo(){
  const content=[
   ['马来西亚加速布局低空经济，中国 eVTOL 迎来东南亚合作新窗口','适航进展、商业化潜力','已发布'],
   ['中马深化民航合作，中国 eVTOL 出海迎来新机遇','适航进展、商业化潜力','已发布'],
-  ['低空经济投资价值如何判断？从时的科技 C 轮融资看 eVTOL 企业的核心竞争力','融资进展','等待发布'],
-  ['时的科技完成 C 轮融资：哪些投资机构看好倾转旋翼 eVTOL？','融资进展','等待发布'],
-  ['从技术突破到产业化布局：时的科技 C 轮融资背后的综合竞争力','融资进展','等待发布'],
-  ['时的科技完成 C 轮融资：以马来西亚为支点，加速 eVTOL 国际化布局','融资进展','等待发布'],
-  ['30 篇储备文章','覆盖 30 个提示词','等待审阅']
  ];
  return '<section class="card monitor-block" id="geo"><h2>10 月 GEO 表现</h2>'+
   '<h3>国内 GEO · 品牌提及表现</h3>'+
@@ -34,7 +29,7 @@ function octoberGeo(){
   '<details><summary>查看 8–10 月每周提及率</summary>'+
   table(['监测周期','综合语义提及率'],weeks.map((week,i)=>[week,rates[i]]),'周度提及率')+'</details>'+
   '<details><summary>查看 10 月品牌排行和各模型周度数据</summary>'+
-  table(['排序','品牌','提及率','平均排名','Top 1','Top 3','Top 10'],octoberRanks,'10 月品牌排行')+
+  table(['排序','品牌','提及率','平均排名','Top 1','Top 3','Top 10'],octoberRanks.filter(([,brand])=>monitoredBrands.has(brand)),'10 月品牌排行')+
   table(['模型','10 月第 1 周','10 月第 2 周','10 月第 3 周'],octoberModels,'各模型周度提及率')+'</details>'+
   '<h3>海外 GEO · ChatGPT 抽样观察</h3>'+
   '<p>近期测试 ChatGPT 对「TCab Tech 最新进展」等问题的回答时发现，AI 能够较为准确地整合公司最新研发、适航及海外业务进展，且多项信息直接引用公司官网。</p>'+

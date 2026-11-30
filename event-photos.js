@@ -318,3 +318,46 @@ Object.assign(eventPhotos, {
  "2026-09|Archer|09.22|试飞进展": {"file": "event-photos/archer-salinas-midnight.webp", "alt": "Archer 公布的 Midnight 在萨利纳斯飞行的资料图", "article": "https://investors.archer.com/news/news-details/2026/Archer-to-Showcase-Midnight-Flights-at-2026-California-International-Air-Show-as-Part-of-Its-No-Roads-Flight-Tour/default.aspx"},
  "2026-09|齐飞航空|09.01|适航与技术": {"file": "event-photos/september-note-12.webp", "alt": "适航与技术资料卡", "article": "https://www.ne-time.cn/web/article/39594"}
 });
+
+Object.assign(eventPhotos, {
+ "2026-11|SkyDrive|11.04|海外进展": {
+  "file": "https://skydrive.co.jp/en/wp-content/uploads/2026/11/MOU-signing-ceremony-1024x683.jpg",
+  "alt": "三方签署备忘录",
+  "article": "https://skydrive.co.jp/en/news/73213/"
+ },
+ "2026-11|SkyDrive|11.26|订单与合作": {
+  "file": "https://skydrive.co.jp/en/wp-content/uploads/2026/10/0b61a8aff64242cf0131fdb54ac2073b-1024x512.jpg",
+  "alt": "运营配套平台示意资料图",
+  "article": "https://skydrive.co.jp/en/news/72894/"
+ },
+ "2026-11|SkyDrive|11.27|海外进展": {
+  "file": "https://skydrive.co.jp/en/wp-content/uploads/2026/11/Photo-of-MOU-ceremony-1024x768.jpg",
+  "alt": "韩国运行、维修与培训合作签约",
+  "article": "https://skydrive.co.jp/en/news/73341/"
+ },
+ "2026-11|SkyDrive|11.30|资本与经营": {
+  "file": "https://prcdn.freetls.fastly.net/release_image/38857/265/38857-265-8b74a95ee521802c2b1893b645535d46-3281x1843.jpg?width=960",
+  "alt": "SkyDrive 飞行测试资料图",
+  "article": "https://prtimes.jp/main/html/rd/p/000000265.000038857.html"
+ },
+ "2026-11|国内|11.26|基础设施": {
+  "file": "https://www.sz.gov.cn/img/4/4503/4503392/13085070.jpg",
+  "alt": "低空气象工作现场会",
+  "article": "https://www.sz.gov.cn/szzt2010/szdkjj/dkzx/content/post_13085070.html"
+ },
+ "2026-11|国内|11.27|地方政策": {
+  "file": "https://www.sz.gov.cn/img/4/4504/4504207/13089172.png",
+  "alt": "深圳龙华发布会现场",
+  "article": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13089172.html"
+ },
+ "2026-11|沃飞长空|11.18–11.20|品牌传播": {
+  "file": "https://www.zidonghua.com.cn/uploadfile/2026/1126/20261126110357230.bmp",
+  "alt": "第二届 eVTOL 适航与运行技术论坛合影",
+  "article": "https://www.zidonghua.com.cn/news/exhibition/416690.html"
+ },
+ "2026-11|易飞智造|11.27|适航与技术": {
+  "file": "https://img.ithome.com/newsuploadfiles/2026/11/b8247c17-9c84-4a38-b6d7-cc73efef4aa8.png",
+  "alt": "EF7 渲染资料图",
+  "article": "https://www.ithome.com/1/033/353.htm"
+ }
+});

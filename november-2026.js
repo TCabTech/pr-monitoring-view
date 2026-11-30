@@ -44,7 +44,6 @@ const november2026 = (() => {
   aridgeExpoOriginal:'https://mp.weixin.qq.com/s/RPAmORbaXdqfbLwDDr4isg',
   aridgeTransitionOriginal:'https://mp.weixin.qq.com/s/KocnY3diLFzOD42pOCrR5g',
   aridgeTransition:'https://www.chinanews.com/gn/2026/11-22/10736018.shtml',
-  zeroBoundary:'https://www.36kr.com/p/4063336242549893'
  };
 
  const industry = [
@@ -100,20 +99,25 @@ const november2026 = (() => {
   '蓝色向量':[['11.02','订单与合作','宁德时代宣布与蓝色向量合作，将为 <strong>SKYLA V30</strong>定制航空动力电池，并担任独家电池合作伙伴。','宁德时代',links.blue]],
   '亿维特':[['11.12','订单与合作','亿维特与宁德时代达成<strong>独家航空动力电池合作</strong>，覆盖载人及载物 eVTOL。','宁德时代',links.eivto]],
   '御风未来':[['11.05–11.10','品牌传播','<strong>M1 载人 eVTOL 真机</strong>亮相进博会，展示航空器构型与低空出行场景。','上海证券报·中国证券网',links.vertax]],
-  '小鹏汇天':[['11.05–11.10','品牌传播','<strong>「陆地航母」</strong>亮相进博会，展示分体式飞行汽车方案。','华夏时报',links.aridge]]
+  '小鹏汇天':[['11.05–11.10','品牌传播','<strong>「陆地航母」</strong>亮相进博会，展示分体式飞行汽车方案。','华夏时报',links.aridge],
+   ['11.22','试飞进展','小鹏汇天披露<strong>A868 完成全倾转过渡试飞</strong>，样机由垂直起降状态转换至高速平飞。','中国新闻网',links.aridgeTransition]]
  };
 
  const media = [
   ['时的科技',[
+   ['36氪','https://www.36kr.com/p/4087446248831617'],
    ['东方日报','https://www.orientaldaily.com.my/news/central/2026/11/18/863890'],
    ['Media Selangor',links.selangor],
    ['星洲日报','https://pocketimes.sinchew.com.my/news/20261109/pocketimes/8050446']
   ],'东方日报和 Media Selangor 报道雪兰莪州行政议员介绍与时的科技的合作，聚焦 E20 商业化探索和东南亚业务布局。'],
   ['沃飞长空',[
+   ['36氪','https://www.36kr.com/p/4087446248831617'],
    ['川观新闻',links.aerofugia],
-   ['华夏时报','https://news.sohu.com/a/1101259437_122438197']
+   ['华夏时报','https://news.sohu.com/a/1101259437_122438197'],
+   ['科学网','https://news.sciencenet.cn/htmlnews/2026/11/575359.shtm']
   ],'川观新闻报道郭亮获四川省杰出青年科学技术创新奖，并介绍 AE200 研发和试飞进展。进博会低空专题报道提及沃飞长空参展。'],
   ['峰飞航空',[
+   ['36氪','https://www.36kr.com/p/4087446248831617'],
    ['央视网（11.09）','https://5g.cctv.com/2026/11/09/ARTI8oZ5DbFIIRqLh5KxXAOh261109.shtml'],
    ['中国证券报','https://www.cs.com.cn/ssgs/01/2026/11/04/detail_2026110410049804.html'],
    ['中国交通报','https://www.zgjtb.com/m/2026-11/06/content_543850.html'],
@@ -124,6 +128,7 @@ const november2026 = (() => {
    ['新浪科技','https://finance.sina.com.cn/tech/shenji/2026-11-05/doc-inixsezu8876804.shtml']
   ],'央视网、财经媒体和航空专业媒体报道昆山五机编队，关注多机型、跨吨级协同飞行。另有报道聚焦峰飞航空谢嘉谈大型 eVTOL 和全球化布局。'],
   ['沃兰特',[
+   ['36氪','https://www.36kr.com/p/4087446248831617'],
    ['人民网四川频道',links.volant]
   ],'人物报道聚焦天行 VE25-100 和沃兰特自贡研发团队。']
  ];
@@ -136,14 +141,14 @@ const november2026 = (() => {
  ];
 
  const judgment = {
-  headline:'海外聚焦适航与运营，国内试飞和电池合作活跃',
+  headline:'海外推进适航与运营准备，国内补齐低空飞行保障',
   regions:[
-   ['海外','欧洲和澳大利亚的监管机构推进 eVTOL 适航文件，泰国开展 AAM 运营监管准备。迪拜 Marina 垂直起降场完工，成为当地空中出租车网络第二个获证站点。'],
-   ['国内','主机厂频繁披露试飞进展，峰飞五机自主编队演示与小鹏汇天全倾转过渡试飞受到行业关注。试飞之外，航空动力电池合作集中披露，以宁德时代的配套与适航合作为代表。']
+   ['海外','欧洲和澳大利亚继续明确适航验证要求。迪拜 Marina 起降场获设施认证，SkyDrive 在韩国推进运营、维修和培训准备，在日本推进零部件量产合作。'],
+   ['国内','低空气象与通信部署细化到起降场、公共航路和重点区域。整机方面，小鹏汇天验证全倾转过渡，亿航发布消防机型，易飞智造完成 EF7 首架机总装。']
   ]
  };
 
- const highlights = [
+ const reviewedHighlights = [
   {
    id:'nov-easa', scope:'国际', category:'监管标准', date:'11.05', region:'欧洲', topic:'适航标准',
    title:'EASA 发布第五批 VTOL 适航符合性方法最终版',
@@ -207,24 +212,11 @@ const november2026 = (() => {
    sources:[['亿航智能','企业公告',links.fire],['温州日报','媒体报道','https://news.66wz.com/system/2026/11/05/105866999.shtml']],
   },
   {
-   id:'nov-zero-boundary-funding', scope:'零界航空', category:'资本与经营', date:'11.10', region:'中国', topic:'融资',
-   title:'零界航空完成千万元天使轮融资',
-   summary:'上海互翔独家投资，资金主要用于验证基地建设、运行体系和主机厂合作。',
-   details:[
-    '安徽天泽零界航空完成千万元天使轮融资，由上海互翔投资管理有限公司独家投资。资金主要用于推进验证基地建设和运营、完善运行体系、拓展主机厂合作，并建设数字化平台和专业团队。',
-    '零界航空提供 eVTOL 交易与运力服务，通过融资租赁对接整机厂、金融机构和使用方，并推动航空器在高时效物流等场景运行。此前，零界航空于 9 月与峰飞航空及皖江金租达成 30 架凯瑞鸥货运 eVTOL 的采购及融资租赁合作。',
-    '这轮融资的重点是把航空器交易与持续运营衔接起来，支持在实际飞行和租赁业务中积累运营成本、设备利用率及资产定价所需的数据。'
-   ],
-   funding:[['2026 年 11 月 10 日','天使轮','千万元','上海互翔投资管理有限公司（独家）',links.zeroBoundary]],
-   sources:[['36氪','首发报道',links.zeroBoundary]]
-  },
-  {
    id:'nov-aridge-a868-transition', scope:'小鹏汇天', category:'试飞进展', date:'11.22', region:'中国', topic:'试飞进展',
    title:'小鹏汇天 A868 完成全倾转过渡试飞',
    summary:'全尺寸样机由垂直起降状态转换至高速平飞，完成全倾转构型的关键飞行验证。',
    details:[
     '小鹏汇天于 11 月 22 日公布，A868 全尺寸样机近日成功完成倾转过渡试飞，从垂直起降状态完整转换至高速平飞。该机于 2025 年 11 月完成首次起降试飞，此次验证把试飞范围推进到了两种飞行状态之间的转换。',
-    '小鹏汇天的对外宣传口径为“中国第一家完成全尺寸样机倾转过渡飞行的企业。意味着中国在该技术领域，正式跨入全球第一梯队。”',
     'A868 采用全倾转构型，全部旋翼均可转动，分别为垂直起降和水平飞行提供所需动力。过渡阶段需要倾转机构与飞控协同工作，以维持航空器姿态和升力。',
     'A868 面向多人、中长途商务出行，与面向个人飞行体验的分体式「陆地航母」对应不同应用场景。本次试飞验证的是倾转过渡，试验性质处于型号研制阶段。'
    ],
@@ -301,7 +293,555 @@ const november2026 = (() => {
   }
  ];
 
- const detailedEvents = [...highlights,...earnings,...otherDetails];
+ const monthEndDetails = [
+ {
+  "id": "nov-eve-flybis",
+  "scope": "Eve",
+  "date": "11.04",
+  "category": "订单与合作",
+  "region": "巴西",
+  "title": "Eve 与 FlyBIS 签署含 2 架确认订单的协议",
+  "summary": "协议还包括 10 架额外购机权，拟用于巴西南部空中交通。",
+  "details": [
+   "双方于 2022 年签署意向书，11 月 4 日披露具约束力的协议。FlyBIS 初步计划在圣卡塔琳娜州和南里奥格兰德州部署航空器。"
+  ],
+  "sources": [
+   [
+    "Eve Air Mobility",
+    "企业公告",
+    "https://ir.eveairmobility.com/news-events/press-releases/detail/121/eve-air-mobility-and-flybis-sign-binding-agreement-for-up"
+   ]
+  ],
+  "topic": "订单与合作"
+ },
+ {
+  "id": "nov-skydrive-goyang",
+  "scope": "SkyDrive",
+  "date": "11.04",
+  "category": "海外进展",
+  "region": "韩国",
+  "title": "SkyDrive 与高阳市、Verty 签署三方备忘录",
+  "summary": "三方拟在高阳推进起降设施、试飞及商业运行准备。",
+  "details": [
+   "签署仪式在高阳市 KINTEX 举办的 DRONE-UAM EXPO 2026 期间举行。高阳是韩国首都圈城市空中交通示范基础设施的筹备地之一。"
+  ],
+  "sources": [
+   [
+    "SkyDrive",
+    "企业公告",
+    "https://skydrive.co.jp/en/news/73213/"
+   ]
+  ],
+  "topic": "海外进展"
+ },
+ {
+  "id": "nov-skydrive-tobu",
+  "scope": "SkyDrive",
+  "date": "11.12",
+  "category": "资本与经营",
+  "region": "日本",
+  "title": "SkyDrive 获东武铁道、东武 Top Tours 投资",
+  "summary": "两家东武集团企业认购 SkyDrive 定向增发股份，推进日本关东地区 eVTOL 商业化准备。",
+  "details": [
+   "东武铁道和东武 Top Tours 将利用关东地区交通及旅游资源探索起降设施和运营合作，之后也参与支付、保险和身份核验配套合作。"
+  ],
+  "sources": [
+   [
+    "SkyDrive",
+    "企业公告",
+    "https://skydrive.co.jp/en/news/73149/"
+   ]
+  ],
+  "topic": "资本与经营"
+ },
+ {
+  "id": "nov-skydrive-kyushu",
+  "scope": "SkyDrive",
+  "date": "11.18",
+  "category": "订单与合作",
+  "region": "日本",
+  "title": "SkyDrive 与九州电力签署综合合作协议",
+  "summary": "双方拟研究 eVTOL 在城市开发和新出行服务中的应用。",
+  "details": [
+   "九州电力是日本九州地区的电力企业，在项目中参与研究城市开发、新出行服务和相关业务机会，SkyDrive 提供航空器与应用方案。"
+  ],
+  "sources": [
+   [
+    "SkyDrive",
+    "企业公告",
+    "https://skydrive.co.jp/news/72523/"
+   ]
+  ],
+  "topic": "订单与合作"
+ },
+ {
+  "id": "nov-skydrive-platform",
+  "scope": "SkyDrive",
+  "date": "11.26",
+  "category": "订单与合作",
+  "region": "日本",
+  "title": "SkyDrive 与日本合作方探索 eVTOL 运营配套平台",
+  "summary": "五方研究整合运营方与起降场对接、支付、保险和身份核验。",
+  "details": [
+   "东武 Top Tours、东武铁道、GMO Internet Group 和东京海上日动火灾保险分别参与对接、身份核验、支付和保险方案的研究。"
+  ],
+  "sources": [
+   [
+    "SkyDrive",
+    "企业公告",
+    "https://skydrive.co.jp/en/news/72894/"
+   ]
+  ],
+  "topic": "订单与合作"
+ },
+ {
+  "id": "nov-skydrive-gmo",
+  "scope": "SkyDrive",
+  "date": "11.26",
+  "category": "资本与经营",
+  "region": "日本",
+  "title": "SkyDrive 获 GMO Internet Group 投资",
+  "summary": "日本 GMO Internet Group 认购 SkyDrive 定向增发股份。",
+  "details": [
+   "同日公布的运营配套合作还涉及把 GMO 的支付服务接入 eVTOL 运营流程。"
+  ],
+  "sources": [
+   [
+    "SkyDrive",
+    "企业公告",
+    "https://skydrive.co.jp/en/news/73160/"
+   ]
+  ],
+  "topic": "资本与经营"
+ },
+ {
+  "id": "nov-skydrive-korea",
+  "scope": "SkyDrive",
+  "date": "11.27",
+  "category": "海外进展",
+  "region": "韩国",
+  "title": "SkyDrive 签署韩国 eVTOL 运行、维修与培训备忘录",
+  "summary": "HeliKorea 和 Verty 将与 SkyDrive 筹备飞行演示、维修保障和人员培训。",
+  "details": [
+   "在 11 月初高阳市起降场和试飞合作基础上，三方把准备工作延伸至运行、维修与大修，以及飞行员和维修技术人员培训。"
+  ],
+  "sources": [
+   [
+    "SkyDrive",
+    "企业公告",
+    "https://skydrive.co.jp/en/news/73341/"
+   ],
+   [
+    "高阳市三方备忘录",
+    "前期合作",
+    "https://skydrive.co.jp/en/news/73213/"
+   ]
+  ],
+  "topic": "海外进展"
+ },
+ {
+  "id": "nov-skydrive-ryobi",
+  "scope": "SkyDrive",
+  "date": "11.30",
+  "category": "资本与经营",
+  "region": "日本",
+  "title": "SkyDrive 与 Ryobi 达成资本及业务合作",
+  "summary": "Ryobi 将认购定向增发股份，双方拟用压铸技术开发更轻且适合量产的机体部件。",
+  "details": [
+   "双方于 11 月 30 日公布投资和技术合作协议。Ryobi 拟派遣技术人员，双方共同开展部件选型、工艺评估、设计和原型验证。"
+  ],
+  "sources": [
+   [
+    "SkyDrive 与 Ryobi",
+    "联合公告",
+    "https://prtimes.jp/main/html/rd/p/000000265.000038857.html"
+   ],
+   [
+    "SkyDrive",
+    "企业公告",
+    "https://skydrive.co.jp/news/72618/"
+   ]
+  ],
+  "topic": "资本与量产"
+ },
+ {
+  "id": "nov-jiangsu",
+  "scope": "国内",
+  "date": "11.04",
+  "category": "地方政策",
+  "region": "中国",
+  "title": "江苏印发「十五五」综合交通运输体系发展规划",
+  "summary": "规划部署低空应用、基础设施和飞行服务保障建设。",
+  "details": [
+   "江苏省政府办公厅于 11 月 4 日印发规划，省政府 11 月 19 日召开发布会。低空经济纳入交通运输新质生产力相关任务。"
+  ],
+  "sources": [
+   [
+    "江苏省人民政府",
+    "规划原文",
+    "https://www.jiangsu.gov.cn/art/2026/11/18/art_46144_11861456.html"
+   ],
+   [
+    "江苏省交通运输厅",
+    "发布会实录",
+    "https://jtyst.jiangsu.gov.cn/col/col93860/index.html"
+   ]
+  ],
+  "topic": "地方政策"
+ },
+ {
+  "id": "nov-shenzhen-ports",
+  "scope": "国内",
+  "date": "11.11",
+  "category": "地方政策",
+  "region": "中国",
+  "title": "深圳口岸规划布局跨境低空物流试点",
+  "summary": "深圳拟在蛇口港、深圳湾、文锦渡等口岸及河套合作区探索无人机跨境物流。",
+  "details": [
+   "深圳市口岸办与市发展改革委于 11 月 11 日印发规划，低空部分也包括应急物资运输和深港澳联合搜救场景。"
+  ],
+  "sources": [
+   [
+    "深圳市人民政府",
+    "规划原文",
+    "https://www.sz.gov.cn/szzt2010/wgkzl/jcgk/jchgk/content/mpost_13074917.html"
+   ],
+   [
+    "河套深圳园区发展署",
+    "规划解读",
+    "https://www.sz.gov.cn/hdjl/ywzsk/htfzs/zczc/content/mpost_13085086.html"
+   ]
+  ],
+  "topic": "地方政策"
+ },
+ {
+  "id": "nov-low-altitude-comms",
+  "scope": "国内",
+  "date": "11.17",
+  "category": "中央政策",
+  "region": "中国",
+  "title": "三部门印发新一代通信网建设实施方案",
+  "summary": "方案将低空公共航路和重点区域的连续通信覆盖及感知纳入建设任务。",
+  "details": [
+   "工信部、国家网信办和国家发展改革委于 11 月 17 日印发方案，11 月 26 日公开。方案提出使用 5G、5G-A 和卫星互联网等系统支持连续通信覆盖与感知。"
+  ],
+  "sources": [
+   [
+    "工业和信息化部",
+    "通知原文",
+    "https://www.miit.gov.cn/jgsj/txs/wjfb/art/2026/art_a1d34268890a4de691214c7d808361db.html"
+   ],
+   [
+    "工业和信息化部",
+    "方案附件",
+    "https://www.miit.gov.cn/cms_files/demo/pdfjs/web/viewer.html?file=%2Fcms_files%2Ffilemanager%2F1226211233%2Fattach%2F202611%2Fcc0da0aab3d240a0a439d0b901eb4aed.pdf"
+   ]
+  ],
+  "topic": "中央政策"
+ },
+ {
+  "id": "nov-hunan",
+  "scope": "国内",
+  "date": "11.25",
+  "category": "地方政策",
+  "region": "中国",
+  "title": "湖南公布「十五五」低空经济发展规划",
+  "summary": "湖南力争到 2030 年实现低空经济规模超过 600 亿元，建设超过 500 公里低空公共航路。",
+  "details": [
+   "湖南省工信厅于 11 月 25 日披露规划，按「三纵五横」布局公共航路，提出 82 个重要起降设施和 700 万小时低空航空器年飞行总量目标。"
+  ],
+  "sources": [
+   [
+    "湖南省工业和信息化厅",
+    "官方解读",
+    "https://gxt.hunan.gov.cn/gxt/xxgk_71033/gzdt/rdjj/202611/t20261125_34111306.html"
+   ]
+  ],
+  "topic": "地方政策"
+ },
+ {
+  "id": "nov-caac-operator",
+  "scope": "国内",
+  "date": "11.25",
+  "category": "中央政策",
+  "region": "中国",
+  "title": "民航局就民用无人驾驶航空器操控员管理规定征求意见",
+  "summary": "草案拟完善操控员资质管理以及分级分类管理。",
+  "details": [
+   "民航局低空安全司 11 月 25 日发布通知，相关草案聚焦操控人员资质管理，征求意见截至 12 月 8 日。"
+  ],
+  "sources": [
+   [
+    "中国民航局",
+    "公告及征求意见稿",
+    "https://app.caac.gov.cn/HDJL/YJZJ/202611/t20261126_232134.html"
+   ]
+  ],
+  "topic": "中央政策"
+ },
+ {
+  "id": "nov-weather",
+  "scope": "国内",
+  "date": "11.26",
+  "category": "基础设施",
+  "region": "中国",
+  "title": "中国气象局发布低空气象基础设施指导意见",
+  "summary": "70 个重点城市将围绕起降场、公共航路和示范场景按需加密观测设施。",
+  "details": [
+   "中国气象局于 11 月 26 日在深圳同步发布基础设施指导意见、2026 年版低空经济气象标准体系和低空气象保障产品体系。指导意见涵盖观测、数据共享及预报预警，服务起降场、公共航路、公共飞行区域及示范场景。"
+  ],
+  "sources": [
+   [
+    "深圳市气象局",
+    "发布现场及图源",
+    "https://www.sz.gov.cn/szzt2010/szdkjj/dkzx/content/post_13085070.html"
+   ],
+   [
+    "新华社",
+    "指导意见报道",
+    "https://www3.xinhuanet.com/20261126/dffe515f64284f86afd937d4515fcbb2/c.html"
+   ]
+  ],
+  "topic": "飞行保障"
+ },
+ {
+  "id": "nov-longhua",
+  "scope": "国内",
+  "date": "11.27",
+  "category": "地方政策",
+  "region": "中国",
+  "title": "深圳龙华推出全区低空产业支持举措",
+  "summary": "措施涵盖产业空间、基金、基础设施、应用场景和产业协作。",
+  "details": [
+   "龙华区于 11 月 27 日公布举措，11 月 30 日披露详细安排。当地产业基金已扩募至 30 亿元，龙华机场、大浪低空综合起降场和低空智联网底座正在推进建设。"
+  ],
+  "sources": [
+   [
+    "深圳市人民政府",
+    "区级措施及现场图",
+    "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13089172.html"
+   ]
+  ],
+  "topic": "地方政策"
+ },
+ {
+  "id": "nov-aerofugia-forum",
+  "scope": "沃飞长空",
+  "date": "11.18–11.20",
+  "category": "品牌传播",
+  "region": "中国",
+  "title": "沃飞长空承办第二届 eVTOL 适航与运行技术论坛",
+  "summary": "论坛在成都举行，围绕试飞验证、运行安全和人才培养开展交流。",
+  "details": [
+   "论坛由中国民用航空飞行学院主办，沃飞长空承办，覆盖载人 eVTOL 的审定、制造、运行和培训，并安排试飞验证及运行安全专题研讨。"
+  ],
+  "sources": [
+   [
+    "沃飞长空",
+    "企业原文转载及现场图",
+    "https://www.zidonghua.com.cn/news/exhibition/416690.html"
+   ]
+  ],
+  "topic": "品牌传播"
+ },
+ {
+  "id": "nov-aerofugia-deyang",
+  "scope": "沃飞长空",
+  "date": "11.25",
+  "category": "品牌传播",
+  "region": "中国",
+  "title": "沃飞长空郭亮在德阳无人机创新应用大会分享低空出行观点",
+  "summary": "郭亮在大会主旨环节围绕低空出行发表演讲。",
+  "details": [
+   "第三届大会由国家无线电监测中心、四川省经济和信息化厅及德阳市人民政府共同主办。主旨环节还包括中国科学院院士李应红、中国工程院院士付梦印的报告。"
+  ],
+  "sources": [
+   [
+    "四川省贸促会",
+    "大会纪要",
+    "https://www.ccpit-sichuan.org/newshow.aspx?id=18211&mid=18"
+   ],
+   [
+    "科学网",
+    "独立媒体报道",
+    "https://news.sciencenet.cn/htmlnews/2026/11/575359.shtm"
+   ]
+  ],
+  "topic": "品牌传播"
+ },
+ {
+  "id": "nov-ef7",
+  "scope": "易飞智造",
+  "date": "11.27",
+  "category": "适航与技术",
+  "region": "中国",
+  "title": "易飞智造 EF7 首架机完成总装下线",
+  "summary": "该机将进入整机调试和后续试飞验证。",
+  "details": [
+   "EF7 于 7 月进入生产试制，11 月初机体结构和成品齐套后交付总装，11 月 27 日完成首架机总装下线。"
+  ],
+  "sources": [
+   [
+    "财联社",
+    "独立媒体报道",
+    "https://finance.eastmoney.com/a/202611273941587518.html"
+   ],
+   [
+    "IT之家",
+    "报道及图源",
+    "https://www.ithome.com/1/033/353.htm"
+   ]
+  ],
+  "topic": "适航与技术"
+ },
+ {
+  "id": "nov-wise-0",
+  "scope": "时的科技",
+  "date": "11.30",
+  "category": "品牌传播",
+  "region": "中国",
+  "title": "时的科技入选 WISE2026 低空经济领航企业名册",
+  "summary": "36氪将时的科技列入年度空天产业创新企业名册的低空经济「领航企业」类别。",
+  "details": [
+   "WISE2026「商业之王」年度空天产业创新企业名册由 36氪发布，分为商业航天和低空经济两个板块。本届从技术、商业和产业生态等方面考察企业。",
+   "同类别还有沃飞长空、峰飞航空、沃兰特。"
+  ],
+  "sources": [
+   [
+    "36氪",
+    "名册原文及图源",
+    "https://www.36kr.com/p/4087446248831617"
+   ]
+  ],
+  "topic": "年度名册"
+ },
+ {
+  "id": "nov-wise-1",
+  "scope": "沃飞长空",
+  "date": "11.30",
+  "category": "品牌传播",
+  "region": "中国",
+  "title": "沃飞长空入选 WISE2026 低空经济领航企业名册",
+  "summary": "36氪将沃飞长空列入年度空天产业创新企业名册的低空经济「领航企业」类别。",
+  "details": [
+   "WISE2026「商业之王」年度空天产业创新企业名册由 36氪发布，分为商业航天和低空经济两个板块。本届从技术、商业和产业生态等方面考察企业。",
+   "同类别还有时的科技、峰飞航空、沃兰特。"
+  ],
+  "sources": [
+   [
+    "36氪",
+    "名册原文及图源",
+    "https://www.36kr.com/p/4087446248831617"
+   ]
+  ],
+  "topic": "年度名册"
+ },
+ {
+  "id": "nov-wise-2",
+  "scope": "峰飞航空",
+  "date": "11.30",
+  "category": "品牌传播",
+  "region": "中国",
+  "title": "峰飞航空入选 WISE2026 低空经济领航企业名册",
+  "summary": "36氪将峰飞航空列入年度空天产业创新企业名册的低空经济「领航企业」类别。",
+  "details": [
+   "WISE2026「商业之王」年度空天产业创新企业名册由 36氪发布，分为商业航天和低空经济两个板块。本届从技术、商业和产业生态等方面考察企业。",
+   "同类别还有时的科技、沃飞长空、沃兰特。"
+  ],
+  "sources": [
+   [
+    "36氪",
+    "名册原文及图源",
+    "https://www.36kr.com/p/4087446248831617"
+   ]
+  ],
+  "topic": "年度名册"
+ },
+ {
+  "id": "nov-wise-3",
+  "scope": "沃兰特",
+  "date": "11.30",
+  "category": "品牌传播",
+  "region": "中国",
+  "title": "沃兰特入选 WISE2026 低空经济领航企业名册",
+  "summary": "36氪将沃兰特列入年度空天产业创新企业名册的低空经济「领航企业」类别。",
+  "details": [
+   "WISE2026「商业之王」年度空天产业创新企业名册由 36氪发布，分为商业航天和低空经济两个板块。本届从技术、商业和产业生态等方面考察企业。",
+   "同类别还有时的科技、沃飞长空、峰飞航空。"
+  ],
+  "sources": [
+   [
+    "36氪",
+    "名册原文及图源",
+    "https://www.36kr.com/p/4087446248831617"
+   ]
+  ],
+  "topic": "年度名册"
+ },
+ {
+  "id": "nov-wise-4",
+  "scope": "亿航智能",
+  "date": "11.30",
+  "category": "品牌传播",
+  "region": "中国",
+  "title": "亿航智能入选 WISE2026 低空经济领航企业名册",
+  "summary": "36氪将亿航智能列入年度空天产业创新企业名册的低空经济「领航企业」类别。",
+  "details": [
+   "WISE2026「商业之王」年度空天产业创新企业名册由 36氪发布，分为商业航天和低空经济两个板块。本届从技术、商业和产业生态等方面考察企业。",
+   "同类别还有时的科技、沃飞长空、峰飞航空。"
+  ],
+  "sources": [
+   [
+    "36氪",
+    "名册原文及图源",
+    "https://www.36kr.com/p/4087446248831617"
+   ]
+  ],
+  "topic": "年度名册"
+ },
+ {
+  "id": "nov-tcab-ip-shortlist",
+  "scope": "时的科技",
+  "date": "11.30",
+  "category": "资本与经营",
+  "region": "中国",
+  "title": "时的科技列入上海知识产权国际竞争力提升项目拟入围名单",
+  "summary": "上海市知识产权局公示 70 家拟入围单位，上海时的科技有限公司位列其中。",
+  "details": [
+   "项目由上海市知识产权局组织，评审涵盖专利工作基础、专利信息分析利用、海外专利布局和维权。公示期为 11 月 30 日至 12 月 4 日。"
+  ],
+  "sources": [
+   [
+    "上海市知识产权局",
+    "公示原文",
+    "https://sipa.sh.gov.cn/tzgg/20261130/8e576873eadd460aa9f313300c7a8d17.html"
+   ],
+   [
+    "上海市知识产权局",
+    "拟入围名单",
+    "https://sipa.sh.gov.cn/cmsres/18/18bae008fb28449fbb12eb57659e059a/f5f8d67d3894dcfab144eba9207dde73.docx"
+   ],
+   [
+    "上海市人民政府",
+    "申报及评审规则",
+    "https://www.shanghai.gov.cn/zscqsj/20260814/99ae8a43185542d9b509a15e0bba655b.html"
+   ]
+  ],
+  "topic": "项目公示"
+ }
+];
+ for (const event of monthEndDetails) {
+  const {scope,date,category,title,summary,sources}=event;
+  const [label,,url]=sources[0];
+  const copy='<strong>'+title+'</strong>。'+summary;
+  if(scope==='国内'||scope==='国际') industry.push([date,scope,category,copy,label,url]);
+  else (events[scope]??=[]).push([date,category,copy,label,url]);
+ }
+ const detailedEvents = [...reviewedHighlights,...earnings,...otherDetails,...monthEndDetails];
+ const highlights = [
+  'nov-easa','nov-dubai','nov-weather','nov-battery-lab',
+  'nov-archer','nov-skydrive-ryobi','nov-ehang-fire','nov-aridge-a868-transition'
+ ].map(id=>detailedEvents.find(event=>event.id===id));
  const detailBySource = Object.fromEntries(detailedEvents.map(event=>[
   `2026-11|${event.scope}|${event.date}|${event.category}`,event.id
  ]));
@@ -318,21 +858,21 @@ const november2026 = (() => {
 
  return {
   report:{
-   cutoff:'截至 11.25',
+   cutoff:'截至11月30日',
    metrics:[['国内品牌声量','1,409',''],['品牌声量占比','8.21%','','时的、沃飞、峰飞、沃兰特'],['媒体报道数量','203',''],['中性/敏感信息量','13 / 29','']],
    voiceSummary:'11 月峰飞航空声量居首，沃飞长空次之。时的科技录得 <strong>1,409 条</strong>，声量份额 <strong>8.21%</strong>，媒体内容量 203 条。',
-   voiceMentions:[["时的科技","可见简报抽查中，约六成是在适航路线对比、芜湖产业报道和中国 eVTOL 出海分析中作为案例被提及。马来西亚当地报道则继续跟进雪兰莪与时的科技的合作和 E20 商业化探索。",[["东方日报｜雪兰莪与时的科技合作","https://www.orientaldaily.com.my/news/central/2026/11/18/863890"],["Media Selangor｜马来西亚合作","https://mediaselangor.com/en/2026/11/407641"]]],
-    ['峰飞航空','昆山五机编队带来财经和航空媒体集中跟进。工作台收录的 8 篇峰飞代表报道中，至少 3 篇（约四成）以这次演示为主，聚焦跨吨级、多机型协同。另有《中国经营报》以谢嘉对大型 eVTOL 商业化的判断为主线做专题报道。',[
+   voiceMentions:[["时的科技","时的科技被纳入适航对比、芜湖产业和中国 eVTOL 出海报道。马来西亚当地媒体围绕雪兰莪与时的科技的合作单独成稿，36氪将其列入年度低空经济领航企业。",[["东方日报｜雪兰莪与时的科技合作","https://www.orientaldaily.com.my/news/central/2026/11/18/863890"],["Media Selangor｜马来西亚合作","https://mediaselangor.com/en/2026/11/407641"]]],
+    ['峰飞航空','昆山五机编队带来财经和航空媒体集中跟进。中证网、中国交通报和 Aviation International News 分别跟进，聚焦跨吨级、多机型协同。另有《中国经营报》以谢嘉对大型 eVTOL 商业化的判断为主线做专题报道。',[
      ['中证网｜五机编队','https://www.cs.com.cn/ssgs/01/2026/11/04/detail_2026110410049804.html'],
      ['中国经营报｜谢嘉专题','https://kandian.sina.cn/article_1650111241_625ab30902001ibs7.html?from=mil']
     ]],
-    ['沃飞长空','既有郭亮获奖后的人物报道，也出现在区域产业和创投报道里。德阳无人机创新应用大会的报道把沃飞放在四川低空产业中介绍。另有创投稿以华控基金募资为主线，在投资案例中提及沃飞。',[
+    ['沃飞长空','既有郭亮获奖后的人物报道，也出现在区域产业和创投报道里。德阳无人机创新应用大会的报道记录郭亮的低空出行主旨发言。另有创投稿以华控基金募资为主线，在投资案例中提及沃飞。',[
      ['川观新闻｜郭亮人物报道',links.aerofugia],
-     ['四川省贸促会｜德阳大会','https://www.ccpit-sichuan.org/newshow.aspx?id=18211&mid=18'],
+     ['科学网｜德阳大会','https://news.sciencenet.cn/htmlnews/2026/11/575359.shtm'],
      ['投资界｜华控基金募资','https://news.pedaily.cn/202611/572556.shtml']
     ]],
-    ['沃兰特','可见简报样本中，约 55% 将沃兰特作为行业或区域产业案例，或与其他主机厂横向比较，涉及技术路线、适航进度和整机制造。人民网四川则以杨苑斐和自贡团队为主角，单独报道天行 VE25-100 的制造与试飞。',[
-     ['今日头条｜适航路线对比','https://www.toutiao.com/i7713757921548468745/'],
+    ['沃兰特','沃兰特在行业和区域报道中作为技术路线、适航进度和整机制造案例出现，也入选 36氪年度低空企业名册。人民网四川则以杨苑斐和自贡团队为主角，单独报道天行 VE25-100 的制造与试飞。',[
+     ['36氪｜年度低空名册','https://www.36kr.com/p/4087446248831617'],
      ['人民网四川｜研发团队',links.volant]
     ]]
    ],
@@ -346,7 +886,7 @@ const november2026 = (() => {
   },
   media,social,judgment,highlights,earnings,detailedEvents,detailBySource,eventSources,
   edition:{
-   period:'2026 年 11 月 1–25 日',photo:'november-dubai.webp',photoAlt:'迪拜 Marina 垂直起降场',photoCredit:'迪拜道路与交通管理局',photoUrl:links.dubai,
+   period:'2026 年 11 月 · 截至11月30日',photo:'november-dubai.webp',photoAlt:'迪拜 Marina 垂直起降场',photoCredit:'迪拜道路与交通管理局',photoUrl:links.dubai,
    events:highlights
   }
  };
