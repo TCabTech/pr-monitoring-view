@@ -319,9 +319,15 @@ const november2026 = (() => {
  return {
   report:{
    cutoff:'截至 11.25',
-   metrics:[['国内品牌声量','—',''],['品牌声量占比','—','','时的、沃飞、峰飞、沃兰特'],['媒体报道数量','—',''],['中性/敏感信息量','—','']],
+   metrics:[['国内品牌声量','1,409',''],['品牌声量占比','8.21%','','时的、沃飞、峰飞、沃兰特'],['媒体报道数量','203',''],['中性/敏感信息量','—','']],
+   voiceSummary:'11 月时的科技监测内容量为 <strong>1,409 条</strong>，占四家声量的 <strong>8.21%</strong>，媒体内容量为 203 条。四份简报的统计截止时间均为 11 月 30 日，分别在 08:40 至 12:38。',
    summaries:judgment.regions.map(([region,copy])=>[region,region==='海外'?'industry':'competitorEvents',[['',copy]]]),
-   industry, events, stats:[]
+   industry, events, stats:[
+    ['时的科技','1,409','—','—','8.21%','203','—'],
+    ['沃飞长空','5,939','—','—','34.60%','1,712','—'],
+    ['峰飞航空','7,257','—','—','42.28%','1,671','—'],
+    ['沃兰特','2,560','—','—','14.91%','515','—']
+   ]
   },
   media,social,judgment,highlights,earnings,detailedEvents,detailBySource,eventSources,
   edition:{

@@ -220,11 +220,18 @@ Object.assign(eventPhotos, {
  '2026-11|亿航智能|11.04|适航与技术':{file:'event-photos/november-ehang.webp',article:'https://www.ehang.com/cn/news/1413.html'}
 });
 
+function briefEventSourceKey(event) {
+ const [scope,category,date=event.date]=briefEventRecords[event.id];
+ return sourceKey(scope,date,category);
+}
+
 function getBriefEvents(edition) {
  const ordered = briefEventOrder[month];
- if (!ordered) return edition.events;
- const events = new Map([...edition.events,...additionalBriefEvents[month],...briefingFunding[month]].map(event=>[event.id,event]));
- return ordered.map(id=>events.get(id));
+ const events = ordered
+  ? new Map([...edition.events,...additionalBriefEvents[month],...briefingFunding[month]].map(event=>[event.id,event]))
+  : null;
+ const selected = ordered ? ordered.map(id=>events.get(id)) : edition.events;
+ return selected.filter(event=>!eventIsHidden(briefEventSourceKey(event)));
 }
 
 function findBriefEvent(id) {
@@ -232,9 +239,8 @@ function findBriefEvent(id) {
  if (!edition) return;
  const events = month==='08'?august2026.detailedEvents:edition===november2026.edition?november2026.detailedEvents:getBriefEvents(edition);
  return events.find(event=>{
-  if(event.id===id)return true;
-  const [scope,category,date=event.date]=briefEventRecords[event.id];
-  return sourceKey(scope,date,category)===id;
+  const key=briefEventSourceKey(event);
+  return !eventIsHidden(key)&&(event.id===id||key===id);
  });
 }
 
@@ -420,6 +426,7 @@ function fundingTimeline(entries) {
 
 let activeBriefEvent='';
 function showBriefEvent(id) {
+ if(eventIsHidden(id))return;
  const original = findBriefEvent(id);
  const record = eventSourceIndex.get(id);
  const event = resolveBriefEvent(id,original);

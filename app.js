@@ -91,7 +91,7 @@ for (const [key, additional] of Object.entries(archiveAdditions)) {
 }
 const companies={domestic:['时的科技','沃飞长空','峰飞航空','沃兰特'],overseas:['Joby','Archer','Vertical','BETA'],others:['亿航智能','齐飞航空','广汽高域','追梦空天','览翌航空','零重力','奇瑞','蓝霄航空','蓝色向量','御风未来','小鹏汇天','亿维特','华羽先翔','倍飞智航']};
 const overseasOtherBrands = d => Object.keys(d.events).filter(brand =>
- d.events[brand].length && !Object.values(companies).some(brands => brands.includes(brand))
+ d.events[brand].some(([date,category])=>!eventIsHidden(sourceKey(brand,date,category))) && !Object.values(companies).some(brands => brands.includes(brand))
 );
 const order=['适航与技术','试飞进展','订单与合作','海外进展','品牌传播','资本与经营'];
 const $=id=>document.getElementById(id);
@@ -108,6 +108,8 @@ function segmented(label, action, all, selected) {
 }
 function heading(title,note=''){return '<div class="page-heading"><h1>'+title+'</h1>'+(note?'<p>'+note+'</p>':'')+'</div>'}
 const eventSourceIndex = new Map();
+let hiddenEvents = {};
+const eventIsHidden = key => hiddenEvents[key] === true;
 function sourceKey(scope, date, category) {
  const key = [monthKey(), scope, date, category].join('|');
  return eventKeyAliases[key] ?? key;
@@ -144,7 +146,7 @@ function overviewSummaries(d){
 function industry(d,selectedRegion=region,showControls=true){
  const regions=[['国际','海外'],['国内','国内']];
  const groups=regions.filter(([key])=>selectedRegion==='all'||key===selectedRegion).map(([key,label])=>{
-  const categories=Object.entries(Object.groupBy(d.industry.filter(row=>row[1]===key),row=>row[2]));
+  const categories=Object.entries(Object.groupBy(d.industry.filter(([date,scope,category])=>scope===key&&!eventIsHidden(sourceKey(scope,date,category))),row=>row[2]));
   return categories.length?'<section class="industry-region"><h2>'+label+'</h2>'+
    categories.map(([type,records])=>eventGroup(type,sortDate(records).map(([date,r,category,copy])=>[date,copy,category,r,'',showControls]))).join('')+'</section>':'';
  }).join('');
@@ -161,18 +163,19 @@ function comparison(d){
  if (!d.stats.length) return '<section class="card monitor-block" id="voice"><div class="card-head"><h2>声量对比</h2><span class="muted">—</span></div></section>';
  const isAugust=month==='08';
  const rows=(isAugust?d.stats.map(([brand,total,share])=>[brand,total,'','',share]):d.stats.filter(([brand])=>monitoredBrands.has(brand))).sort((a,b)=>numeric(b[4])-numeric(a[4]));
- const largestChange=Math.max(...Object.entries(data).filter(([edition])=>edition!=='08').flatMap(([,report])=>report.stats.map(row=>Math.abs(numeric(row[3])))));
+ const growthData=isAugust?[]:rows.filter(row=>Number.isFinite(numeric(row[3])));
+ const largestChange=Math.max(...Object.entries(data).filter(([edition])=>edition!=='08').flatMap(([,report])=>report.stats.map(row=>Math.abs(numeric(row[3]))).filter(Number.isFinite)));
  const limit=Math.ceil(largestChange/25)*25 || 25;
  const axis=(labels)=>'<div class="chart-axis" aria-hidden="true"><div>'+labels.map(label=>'<span>'+label+'</span>').join('')+'</div></div>';
  const shareRows=rows.map(row=>'<div class="bar-row'+(row[0]==='时的科技'?' own':'')+'"><span>'+esc(row[0])+'</span><div class="bar-track" aria-hidden="true"><i style="width:'+numeric(row[4])+'%"></i></div><strong>'+esc(row[4])+'</strong></div>').join('');
- const growthRows=(isAugust?[]:rows).map(row=>{
+ const growthRows=growthData.map(row=>{
   const value=numeric(row[3]);
   const width=Math.abs(value)/limit*50;
   return '<div class="bar-row"><span>'+esc(row[0])+'</span><div class="growth-track" aria-hidden="true"><i class="'+(value<0?'negative':'positive')+'" style="width:'+width+'%"></i></div><strong class="'+(value<0?'negative-text':'positive-text')+'">'+esc(row[3])+'</strong></div>';
  }).join('');
  return '<section class="card monitor-block" id="voice"><div class="card-head"><h2>声量对比</h2><span class="muted">'+(isAugust?'国内五品牌':'国内四品牌')+'</span></div>'+
  '<p class="voice-summary">'+d.voiceSummary+'</p>'+
- '<div class="voice-charts'+(isAugust?' voice-charts-single':'')+'"><figure><figcaption>声量份额</figcaption>'+shareRows+axis(['0%','50%','100%'])+'</figure>'+(isAugust?'':'<figure><figcaption>内容量环比</figcaption>'+growthRows+axis(['−'+limit+'%','0%','+'+limit+'%'])+'</figure>')+'</div>'+
+ '<div class="voice-charts'+(growthRows?'':' voice-charts-single')+'"><figure><figcaption>声量份额</figcaption>'+shareRows+axis(['0%','50%','100%'])+'</figure>'+(growthRows?'<figure><figcaption>内容量环比</figcaption>'+growthRows+axis(['−'+limit+'%','0%','+'+limit+'%'])+'</figure>':'')+'</div>'+
  '<details class="coverage"><summary>查看数据明细</summary>'+(isAugust?table(['品牌','监测内容量','声量份额','媒体内容量','媒体占全网内容量','敏感信息量'],d.stats):table(['品牌','监测内容量','相似文章合并后','环比','四家声量份额','媒体内容量','中性／敏感信息量'],rows))+'</details>'+
  '<p class="footnote">数据来源：新浪舆情通</p></section>';
 }
@@ -260,7 +263,7 @@ function otherDimension(category){
  return 'business';
 }
 function otherCompanyPage(d,filter=otherFilter,showFilter=true){
- const rows=sortDate(companies.others.flatMap(brand=>(d.events[brand]??[]).map(([date,category,copy])=>[date,copy,category,brand,brand,showFilter])));
+ const rows=sortDate(companies.others.flatMap(brand=>(d.events[brand]??[]).filter(([date,category])=>!eventIsHidden(sourceKey(brand,date,category))).map(([date,category,copy])=>[date,copy,category,brand,brand,showFilter])));
  const active=otherDimensions[filter];
  const selected=active ? rows.filter(row=>otherDimension(row[2])===filter) : rows;
  const filters=Object.entries({all:'全部分类',...otherDimensions}).map(([key,label])=>
@@ -277,7 +280,7 @@ function brandCards(brands){
   (brandLogos[brand]?'<img src="logos/'+brandLogos[brand]+'.png" alt="">':'')+'<span>'+esc(brand)+'</span></button>').join('')+'</div>';
 }
 function brandProgress(d,brand,interactive=false){
- const rows=sortDate(d.events[brand]??[]);
+ const rows=sortDate((d.events[brand]??[]).filter(([date,category])=>!eventIsHidden(sourceKey(brand,date,category))));
  const grouped=order.map(type=>[type,rows.filter(row=>row[1]===type).map(([date,kind,copy])=>[date,copy,kind,brand,'',interactive])]).filter(([,list])=>list.length);
  return '<section class="card"'+(interactive?' id="brand-progress"':'')+'>'+
   '<div class="brand-profile">'+(brandLogos[brand]?'<img src="logos/'+brandLogos[brand]+'.png" alt="">':'')+'<h2'+(interactive?' id="brand-focus" tabindex="-1"':'')+'>'+esc(brand)+'</h2></div>'+
@@ -305,7 +308,8 @@ function companyPage(d){
 const monitoringReports = {
  '2026-08': [['时的科技','tcab'],['沃飞长空','aerofugia'],['峰飞航空','autoflight'],['沃兰特','volant']],
  '2026-09': [['时的科技','tcab'],['沃飞长空','aerofugia'],['峰飞航空','autoflight'],['沃兰特','volant']],
- '2026-10': [['时的科技','tcab']]
+ '2026-10': [['时的科技','tcab']],
+ '2026-11': [['时的科技','tcab'],['沃飞长空','aerofugia'],['峰飞航空','autoflight'],['沃兰特','volant']]
 };
 
 function reportPdfLink(label, path, className, filename){
@@ -320,7 +324,7 @@ function reports(){
    const attachments=monitoringReports[key]||[];
    return '<section class="history-row"><div class="history-month"><h3>'+label+'</h3>'+
     '<div class="report-actions">'+btn('查看月报','report-month',m,'button report-view')+
-    reportPdfLink('下载月报 PDF',key+'.pdf?v='+(key==='2026-11'?'nov-priorities':'third-party-media'),'button upload-button report-download',key+'-舆情月报.pdf')+'</div></div>'+
+    reportPdfLink('下载月报 PDF',key+'.pdf?v='+(key==='2026-11'?'november-monitoring':'third-party-media'),'button upload-button report-download',key+'-舆情月报.pdf')+'</div></div>'+
     '<details class="monitoring-archive"><summary>新浪舆情通原始报告</summary>'+
     (attachments.length?'<ul>'+attachments.map(([brand,slug])=>{
      const path='yqt/'+key+'/'+slug+'.pdf';
@@ -417,6 +421,20 @@ document.addEventListener('error',({target})=>{
  if(media)media.outerHTML='<div class="event-photo detail-media">'+fallback+'</div>';
  else target.outerHTML=fallback;
 },true);
+async function refreshHiddenEvents(){
+ try {
+  const url=new URL('published-hidden-events.json',document.baseURI);
+  url.searchParams.set('refresh',String(Math.floor(Date.now()/30000)));
+  const response=await fetch(url,{cache:'no-store'});
+  if(!response.ok)return;
+  const manifest=await response.json();
+  if(!manifest||typeof manifest!=='object'||Array.isArray(manifest))return;
+  if(JSON.stringify(manifest)===JSON.stringify(hiddenEvents))return;
+  hiddenEvents=manifest;
+  if($('brief-detail').open)$('brief-detail').close();
+  render();
+ }catch{}
+}
 let currentSourceKey='';
 let publishedLinks={};
 function readSource(key){
@@ -586,3 +604,6 @@ if(typeof fetch==='function' && typeof document.baseURI==='string'){
   })
   .catch(()=>{});
 }
+
+void refreshHiddenEvents();
+window.addEventListener('focus',refreshHiddenEvents);
