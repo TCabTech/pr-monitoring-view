@@ -295,6 +295,47 @@ const november2026 = (() => {
 
  const monthEndDetails = [
  {
+  "id": "nov-caam-lae-consultation",
+  "scope": "国际",
+  "date": "11.24",
+  "category": "监管标准",
+  "region": "马来西亚",
+  "title": "马来西亚民航局公布低空经济框架公众咨询报告",
+  "summary": "报告汇总了 54 家相关方的反馈，民航局将据此完善风险分级监管、航空器登记识别及低空空域管理安排。",
+  "details": [
+   "马来西亚民航局（CAAM）于 11 月 24 日发布咨询报告，汇总政府机构、行业组织、企业及学界等相关方对拟议框架的意见。",
+   "民航局拟保留框架的总体方向，并细化监管要求及实施安排。框架仍在完善。"
+  ],
+  "sources": [
+   [
+    "马来西亚民航局",
+    "监管公告",
+    "https://www.caam.gov.my/wp-content/uploads/2026/11/AI-15_2026-Public-Consultation-Report-on-the-Proposed-Malaysia-Low-Altitude-Economy-LAE-Framework.pdf"
+   ]
+  ],
+  "topic": "监管进展"
+ },
+ {
+  "id": "nov-archer-la-piloted-flight",
+  "scope": "Archer",
+  "date": "11.30",
+  "category": "试飞进展",
+  "region": "美国",
+  "title": "Archer 披露 Midnight 在洛杉矶完成当地首次有人驾驶试飞",
+  "summary": "洛杉矶试飞由此启动，Archer 计划继续从霍索恩机场飞往周边机场。",
+  "details": [
+   "Archer 于 11 月 30 日公布这次试飞。公司将后续在洛杉矶地区的试飞用于筹备当地空中出租车网络，包括为 2028 年洛杉矶奥运会做准备。"
+  ],
+  "sources": [
+   [
+    "Archer Aviation",
+    "企业公告",
+    "https://www.investors.archer.com/news/news-details/2026/Archers-Midnight-Electric-Air-Taxi-Begins-Flying-in-Los-Angeles/default.aspx"
+   ]
+  ],
+  "topic": "试飞进展"
+ },
+ {
   "id": "nov-eve-flybis",
   "scope": "Eve",
   "date": "11.04",
@@ -789,7 +830,7 @@ const november2026 = (() => {
  }
  const detailedEvents = [...reviewedHighlights,...earnings,...otherDetails,...monthEndDetails];
  const highlights = [
-  'nov-easa','nov-dubai','nov-battery-lab',
+  'nov-caam-lae-consultation','nov-easa','nov-dubai','nov-battery-lab',
   'nov-archer','nov-formation','nov-ehang-fire','nov-aridge-a868-transition'
  ].map(id=>detailedEvents.find(event=>event.id===id));
  const detailBySource = Object.fromEntries(detailedEvents.map(event=>[
