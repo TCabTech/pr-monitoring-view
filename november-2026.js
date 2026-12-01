@@ -465,31 +465,6 @@ const november2026 = (() => {
   "topic": "资本与量产"
  },
  {
-  "id": "nov-jiangsu",
-  "scope": "国内",
-  "date": "11.04",
-  "category": "地方政策",
-  "region": "中国",
-  "title": "江苏印发「十五五」综合交通运输体系发展规划",
-  "summary": "规划部署低空应用、基础设施和飞行服务保障建设。",
-  "details": [
-   "江苏省政府办公厅于 11 月 4 日印发规划，省政府 11 月 19 日召开发布会。低空经济纳入交通运输新质生产力相关任务。"
-  ],
-  "sources": [
-   [
-    "江苏省人民政府",
-    "规划原文",
-    "https://www.jiangsu.gov.cn/art/2026/11/18/art_46144_11861456.html"
-   ],
-   [
-    "江苏省交通运输厅",
-    "发布会实录",
-    "https://jtyst.jiangsu.gov.cn/col/col93860/index.html"
-   ]
-  ],
-  "topic": "地方政策"
- },
- {
   "id": "nov-shenzhen-ports",
   "scope": "国内",
   "date": "11.11",
@@ -513,31 +488,6 @@ const november2026 = (() => {
    ]
   ],
   "topic": "地方政策"
- },
- {
-  "id": "nov-low-altitude-comms",
-  "scope": "国内",
-  "date": "11.17",
-  "category": "中央政策",
-  "region": "中国",
-  "title": "三部门印发新一代通信网建设实施方案",
-  "summary": "方案将低空公共航路和重点区域的连续通信覆盖及感知纳入建设任务。",
-  "details": [
-   "工信部、国家网信办和国家发展改革委于 11 月 17 日印发方案，11 月 26 日公开。方案提出使用 5G、5G-A 和卫星互联网等系统支持连续通信覆盖与感知。"
-  ],
-  "sources": [
-   [
-    "工业和信息化部",
-    "通知原文",
-    "https://www.miit.gov.cn/jgsj/txs/wjfb/art/2026/art_a1d34268890a4de691214c7d808361db.html"
-   ],
-   [
-    "工业和信息化部",
-    "方案附件",
-    "https://www.miit.gov.cn/cms_files/demo/pdfjs/web/viewer.html?file=%2Fcms_files%2Ffilemanager%2F1226211233%2Fattach%2F202611%2Fcc0da0aab3d240a0a439d0b901eb4aed.pdf"
-   ]
-  ],
-  "topic": "中央政策"
  },
  {
   "id": "nov-hunan",
