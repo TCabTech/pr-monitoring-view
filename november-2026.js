@@ -806,10 +806,24 @@ const november2026 = (() => {
   }
  }
 
+ const count = new Intl.NumberFormat('en-US');
+ const volume = [
+  ['时的科技',1457,857,212,18+62],
+  ['沃飞长空',6089,2299,1751,15+129],
+  ['峰飞航空',7407,2806,1730,31+137],
+  ['沃兰特',2651,1379,540,27+139],
+ ];
+ const total = volume.reduce((sum,[,amount])=>sum+amount,0);
+ const stats = volume.map(([brand,amount,merged,mediaCount,flagged])=>[
+  brand,count.format(amount),count.format(merged),'—',(amount/total*100).toFixed(2)+'%',
+  count.format(mediaCount),count.format(flagged)
+ ]);
+ const [brand,amount,,,share,mediaCount,flagged] = stats[0];
  return {
   report:{
-   metrics:[['国内品牌声量','1,409',''],['品牌声量占比','8.21%','','时的、沃飞、峰飞、沃兰特'],['媒体报道数量','203',''],['中性/敏感信息量','13 / 29','']],
-   voiceSummary:'11 月峰飞航空声量居首，沃飞长空次之。时的科技录得 <strong>1,409 条</strong>，声量份额 <strong>8.21%</strong>，媒体内容量 203 条。',
+   metrics:[['国内品牌声量',amount,''],['品牌声量占比',share,'','时的、沃飞、峰飞、沃兰特'],
+    ['媒体报道数量',mediaCount,''],['中性及敏感信息量',flagged,'']],
+   voiceSummary:'11 月峰飞航空声量居首，沃飞长空次之。'+brand+'录得 <strong>'+amount+' 条</strong>，声量份额 <strong>'+share+'</strong>，媒体内容量 '+mediaCount+' 条。',
    voiceMentions:[["时的科技","时的科技被纳入适航对比、芜湖产业和中国 eVTOL 出海报道。马来西亚当地媒体围绕雪兰莪与时的科技的合作单独成稿，36氪将其列入年度低空经济领航企业。",[["东方日报｜雪兰莪与时的科技合作","https://www.orientaldaily.com.my/news/central/2026/11/18/863890"],["Media Selangor｜马来西亚合作","https://mediaselangor.com/en/2026/11/407641"]]],
     ['峰飞航空','昆山五机编队带来财经和航空媒体集中跟进。中证网、中国交通报和 Aviation International News 分别跟进，聚焦跨吨级、多机型协同。另有《中国经营报》以谢嘉对大型 eVTOL 商业化的判断为主线做专题报道。',[
      ['中证网｜五机编队','https://www.cs.com.cn/ssgs/01/2026/11/04/detail_2026110410049804.html'],
@@ -826,12 +840,7 @@ const november2026 = (() => {
     ]]
    ],
    summaries:judgment.regions.map(([region,copy])=>[region,region==='海外'?'industry':'competitorEvents',[['',copy]]]),
-   industry, events, stats:[
-    ['时的科技','1,409','—','—','8.21%','203','13 / 29'],
-    ['沃飞长空','5,939','—','—','34.60%','1,712','—'],
-    ['峰飞航空','7,257','—','—','42.28%','1,671','—'],
-    ['沃兰特','2,560','—','—','14.91%','515','—']
-   ]
+   industry, events, stats
   },
   media,social,judgment,highlights,earnings,detailedEvents,detailBySource,eventSources,
   edition:{

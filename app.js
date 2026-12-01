@@ -3,7 +3,7 @@ const names={overview:'本月概览',industry:'行业动态',companies:'竞品�
 const data={
  '10': {
   voiceMentions:[["时的科技","海外报道集中在马来西亚 IOI City Mall 的 E20 静态展示及与 SIDEC 的合作。同一事件既进入马来西亚主流媒体的本地产业报道，也进入海外行业媒体对 E20 商业化的报道。",[["Digital News Asia｜E20 展示与 SIDEC 合作","https://www.digitalnewsasia.com/digital-economy/malaysians-get-first-look-five-seat-flying-taxi-sidec-and-tcab-tech-sign-mou"],["eVTOL Insights｜E20 商业化合作","https://evtolinsights.com/tcab-tech-and-sidec-sign-mou-to-explore-e20-evtol-commercialisation-in-malaysia/"]]],["峰飞航空","报道沿广交会和马来西亚合作两条线展开。国内媒体在展会现场报道中带出峰飞展台，航空媒体则单独跟进与双威集团探索试验、采购和分销，马来西亚财经媒体把峰飞放在双威的出行合作版图中。",[["人民日报｜广交会","https://paper.people.com.cn/rmrb/pc/content/202610/22/content_30187036.html"],["Urban Air Mobility News｜双威合作","https://www.urbanairmobilitynews.com/uam-infrastructure/autoflight-and-malaysian-real-estate-developer-sunway-group-link-to-develop-aam-programmes-in-malaysia/"]]],["沃飞长空","四川本地报道通过自贡低空经济产业发展大会带出沃飞，高管观点则形成单独稿件。《财富》中国 500 强论坛上，郭亮谈适航、规模化和商业化推进，随后被科技媒体跟进。",[["四川日报｜自贡产业大会","https://sc.people.com.cn/n2/2026/1015/c345167-41722084.html"],["新浪科技｜郭亮论坛发言","https://finance.sina.com.cn/tech/roll/2026-10-22/doc-iniwchpc5181676.shtml"]]],["沃兰特","川航低空采购是已收录媒体报道中的集中议题。财经与航空媒体以这笔协议单独成稿，报道也交代了 AC102 首飞及全转换试飞。采购分为 20 架确认订单与 30 架意向订单。",[["新华财经｜采购订单","https://www.cnfin.com/gs-lb/detail/20261015/4481118_1.html"],["Aviation News Online｜川航低空采购","https://www.aviationnews-online.com/article/sichuan-airlines-low-altitude-orders-upto-50-ve25-100-passenger-evtols-from-volant"]]]],
-  metrics:[['国内品牌声量','2,082',''],['品牌声量占比','8.0%','','时的、沃飞、峰飞、沃兰特'],['媒体报道数量','401',''],['中性/敏感信息量','163','']],
+  metrics:[['国内品牌声量','2,082',''],['品牌声量占比','8.0%','','时的、沃飞、峰飞、沃兰特'],['媒体报道数量','401',''],['中性及敏感信息量','163','']],
   summaries:[
    ['行业','industry',[
     ['国内','中央政策继续明确<strong>以安全为前提推动低空经济有序发展</strong>，同时强调因地制宜。民航局就飞行服务人员管理及培训征求意见，监管开始细化到谁来提供飞行服务、人员如何培训。'],
@@ -40,7 +40,7 @@ const data={
  },
  '09':{
   voiceMentions:[["时的科技","芜湖低空经济发展大会带来对 E20 和总装产线方案的现场报道，可见简报抽查中约两成在芜湖产业或当地展会的语境中提及。另有报道借马来西亚布局低空经济的议题介绍时的科技。",[["新华网｜芜湖大会","http://ah.news.cn/20260903/ecb804332247406389802815633eef96/c.html"],["界面新闻｜马来西亚低空经济","https://www.jiemian.com/article/15150184.html"]]],["峰飞航空","零界航空采购 30 架凯瑞鸥、皖江金租参与融资租赁，是财经媒体集中报道的同一笔合作。可见简报样本约四分之一提到这笔订单或租赁安排，其余也见展会及行业应用案例。",[["广州日报｜采购协议","https://huacheng.gz-cmc.com/pages/2026/09/11/958b5bbbccec4dd29e1ecea2ff51f470.html"],["中证网｜三方合作","https://www.cs.com.cn/ssgs/01/2026/09/11/detail_2026091110038606.html"]]],["沃飞长空","界面新闻以 AE200 为对象单独解析有人驾驶 eVTOL 安全。可见简报样本约四至五成来自成都科创、区域产业或行业、供应链报道，品牌多作为整机案例被带出。",[["界面新闻｜AE200 安全解析","https://www.jiemian.com/article/15149563.html"],["央广网｜成都未来产业先导区","http://sc.cnr.cn/scpd/hygc/20260901/t20260901_527800762.shtml"]]],["沃兰特","可见简报样本约一半把沃兰特放在低空投融资、适航或主机厂横向比较中。世界制造业大会和自贡产业报道，还通过四川馆或当地整机制造介绍天行 VE25-100。",[["安徽日报｜四川馆","http://fbh.anhuinews.com/waixuanxx/202609/t20260920_9600704.html"],["自贡日报｜整机制造","https://dp.zgm.cn/show/46398"]]]],
-  metrics:[['国内品牌声量','2,542',''],['品牌声量占比','15.3%','','时的、沃飞、峰飞、沃兰特'],['媒体报道数量','532',''],['中性/敏感信息量','62','']],
+  metrics:[['国内品牌声量','2,542',''],['品牌声量占比','15.3%','','时的、沃飞、峰飞、沃兰特'],['媒体报道数量','532',''],['中性及敏感信息量','62','']],
   summaries:[
    ['行业','industry',[
     ['国内','本月多地空域管控趋严，地方奖补政策也出现调整。北京修订无人机管理规定，多城公布国庆临时限飞措施。杭州就拟废止「低空21条」征求意见，广州天河暂停相关奖补政策并准备修订。'],
@@ -162,13 +162,37 @@ function table(columns, rows, label='声量数据明细'){
 }
 const brandLogos={'时的科技':'tcab','亿航智能':'ehang','峰飞航空':'autoflight','沃飞长空':'aerofugia','沃兰特':'volant',Joby:'joby',Archer:'archer',Vertical:'vertical',BETA:'beta'};
 const numeric = value => Number(value.replaceAll(',','').replace('%','').replace('−','-'));
+const volumeChangeFormatter = new Intl.NumberFormat('en-US',{
+ style:'percent', minimumFractionDigits:1, maximumFractionDigits:1, signDisplay:'exceptZero'
+});
+function volumeChanges(reportYear, reportMonth, stats){
+ const previous = new Date(Date.UTC(reportYear, Number(reportMonth)-2, 1));
+ const previousMonth = String(previous.getUTCMonth()+1).padStart(2,'0');
+ const previousTotals = new Map(reportData(previous.getUTCFullYear(),previousMonth).stats.map(([brand,total])=>[brand,numeric(total)]));
+ return stats.map(([brand,total])=>{
+  const baseline=previousTotals.get(brand);
+  const current=numeric(total);
+  return baseline>0 && Number.isFinite(current) && total.trim()!==''
+   ?volumeChangeFormatter.format((current-baseline)/baseline).replace('-','−'):'—';
+ });
+}
+function flaggedTotal(value){
+ const parts=value.split('/').map(part=>part.trim());
+ if(parts.length!==2||!parts.every(part=>/^\d[\d,]*$/.test(part)))return value;
+ return parts.reduce((sum,part)=>sum+numeric(part),0).toLocaleString('en-US');
+}
 function comparison(d){
  if (!d.stats.length) return '<section class="card monitor-block" id="voice"><div class="card-head"><h2>声量对比</h2><span class="muted">—</span></div></section>';
  const isAugust=month==='08';
  const voiceStats=d.stats.filter(([brand])=>monitoredBrands.has(brand));
- const rows=(isAugust?voiceStats.map(([brand,total,share])=>[brand,total,'','',share]):voiceStats).sort((a,b)=>numeric(b[4])-numeric(a[4]));
+ const changes = volumeChanges(year,month,voiceStats);
+ const rows=voiceStats.map((row,i)=>{
+  const [brand,total,merged,,share,mediaCount,flagged]=row;
+  if(isAugust)return [brand,total,'','',merged];
+  return [brand,total,merged,changes[i],share,mediaCount,flaggedTotal(flagged)];
+ }).sort((a,b)=>numeric(b[4])-numeric(a[4]));
  const growthData=isAugust?[]:rows.filter(row=>Number.isFinite(numeric(row[3])));
- const largestChange=Math.max(...Object.entries(data).filter(([edition])=>edition!=='08').flatMap(([,report])=>report.stats.map(row=>Math.abs(numeric(row[3]))).filter(Number.isFinite)));
+ const largestChange=Math.max(0,...Object.entries(data).flatMap(([edition,report])=>volumeChanges(year,edition,report.stats.filter(([brand])=>monitoredBrands.has(brand))).map(change=>Math.abs(numeric(change))).filter(Number.isFinite)));
  const limit=Math.ceil(largestChange/25)*25 || 25;
  const axis=(labels)=>'<div class="chart-axis" aria-hidden="true"><div>'+labels.map(label=>'<span>'+label+'</span>').join('')+'</div></div>';
  const shareRows=rows.map(row=>'<div class="bar-row'+(row[0]==='时的科技'?' own':'')+'"><span>'+esc(row[0])+'</span><div class="bar-track" aria-hidden="true"><i style="width:'+numeric(row[4])+'%"></i></div><strong>'+esc(row[4])+'</strong></div>').join('');
@@ -183,7 +207,7 @@ function comparison(d){
  return '<section class="card monitor-block" id="voice"><div class="card-head"><h2>声量对比</h2></div>'+
  (d.voiceSummary?'<p class="voice-summary">'+d.voiceSummary+'</p>':'')+
  '<div class="voice-charts'+(growthRows?'':' voice-charts-single')+'"><figure><figcaption>声量份额</figcaption>'+shareRows+axis(['0%','50%','100%'])+'</figure>'+(growthRows?'<figure><figcaption>内容量环比</figcaption>'+growthRows+axis(['−'+limit+'%','0%','+'+limit+'%'])+'</figure>':'')+'</div>'+
- '<details class="coverage"><summary>查看数据明细</summary>'+(isAugust?table(['品牌','监测内容量','声量份额','媒体内容量','媒体占全网内容量','敏感信息量'],voiceStats):table(['品牌','监测内容量','相似文章合并后','环比','声量份额','媒体内容量','中性／敏感信息量'],rows))+'</details>'+
+ '<details class="coverage"><summary>查看数据明细</summary>'+(isAugust?table(['品牌','监测内容量','声量份额','媒体内容量','媒体占全网内容量','敏感信息量'],voiceStats):table(['品牌','监测内容量','相似文章合并后','环比','声量份额','媒体内容量','中性及敏感信息量'],rows))+'</details>'+
  (mentions?'<h3>主要提及方式</h3><ul>'+mentions+'</ul>':'')+'</section>';
 }
 function articleLink(label,url,css=''){
@@ -331,10 +355,10 @@ function reports(){
    const attachments=monitoringReports[key]||[];
    return '<section class="history-row"><div class="history-month"><h3>'+label+'</h3>'+
     '<div class="report-actions">'+btn('查看月报','report-month',m,'button report-view')+
-    reportPdfLink('下载月报 PDF',key+'.pdf?v='+(m==='11'?'november-policy':'month-end-pdf'),'button upload-button report-download',key+'-舆情月报.pdf')+'</div></div>'+
+    reportPdfLink('下载月报 PDF',key+'.pdf?v='+(m==='11'?'november-stats':'month-end-pdf'),'button upload-button report-download',key+'-舆情月报.pdf')+'</div></div>'+
     '<details class="monitoring-archive"><summary>新浪舆情通原始报告</summary>'+
     (attachments.length?'<ul>'+attachments.map(([brand,slug])=>{
-     const path='yqt/'+key+'/'+slug+'.pdf';
+     const path='yqt/'+key+'/'+slug+'.pdf'+(m==='11'?'?v=november-stats':'');
      return '<li><span>'+esc(brand)+'</span><div>'+
       reportPdfLink('下载 PDF',path,'report-preview',key+'-'+brand+'-舆情通简报.pdf')+'</div></li>';
     }).join('')+'</ul>':'<p class="muted">暂无原始报告</p>')+'</details></section>';
@@ -342,10 +366,10 @@ function reports(){
 }
 const views={overview,industry,companies:companyPage,monitor:monitorPage,reports};
 const blankMonth={
- metrics:[['国内品牌声量','—','暂无数据'],['品牌声量占比','—','暂无数据','时的、沃飞、峰飞、沃兰特'],['媒体报道数量','—','暂无数据'],['中性/敏感信息量','—','暂无数据']],
+ metrics:[['国内品牌声量','—','暂无数据'],['品牌声量占比','—','暂无数据','时的、沃飞、峰飞、沃兰特'],['媒体报道数量','—','暂无数据'],['中性及敏感信息量','—','暂无数据']],
  summaries:[], industry:[], events:{}, stats:[]
 };
-const reportData=()=>year===2026&&data[month]?data[month]:blankMonth;
+const reportData=(reportYear=year,reportMonth=month)=>reportYear===2026?(data[reportMonth]??blankMonth):blankMonth;
 const monthKey=()=>String(year)+'-'+month;
 function setMonth(nextYear,nextMonth){
  year=nextYear;
