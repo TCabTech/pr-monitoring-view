@@ -269,11 +269,6 @@ function judgmentParagraphs(judgment){
  return judgment.regions.map(([region,copy])=>'<p><strong>'+esc(region)+'</strong> '+esc(copy)+'</p>').join('');
 }
 
-function overviewMetricsNote(hasData, edition) {
- if(edition==='08')return '数据来源：新浪舆情通<br>备注：品牌声量占比以时的科技、亿航智能、沃飞长空、峰飞航空和沃兰特五家品牌的总声量为分母。';
- return (hasData?'数据来源：新浪舆情通<br>':'')+'备注：品牌声量占比以时的科技、沃飞长空、峰飞航空和沃兰特四家品牌的总声量为分母。';
-}
-
 function overviewBriefing(d) {
  const edition = year === 2026 ? editions[month] : undefined;
  if (!edition) return overview(d);
@@ -287,14 +282,14 @@ function overviewBriefing(d) {
   '<div class="brief-judgment">'+judgmentParagraphs(judgment)+'</div></div>'+
   '<figure><img src="event-photos/'+esc(edition.photo)+'" alt="'+esc(edition.photoAlt)+'" width="640" height="360"><figcaption>'+articleLink('图源 · '+edition.photoCredit,edition.photoUrl)+'</figcaption></figure></section>'+
   '<div class="brief-columns"><section class="brief-events"><h2>本月重点事件</h2><ul>'+items+'</ul></section>'+
-  '<section class="brief-metrics"><h2>时的科技数据表现</h2><dl>'+d.metrics.map(([name,value])=>'<div><dt>'+esc(name)+'</dt><dd>'+esc(value)+'</dd></div>').join('')+'</dl>'+(month==='11'?'':'<p>'+overviewMetricsNote(d.stats.length,month)+'</p>')+'</section></div></div>';
+  '<section class="brief-metrics"><h2>时的科技数据表现</h2><dl>'+homepageMetrics(d).map(([name,value])=>'<div><dt>'+esc(name)+'</dt><dd>'+esc(value)+'</dd></div>').join('')+'</dl>'+'</section></div></div>';
 }
 
 function reportOverview(d) {
  const edition=editions[month];
  if(!edition)return overview(d);
  const judgment=monthlyJudgments[month];
- const metrics=d.metrics.map(([label,value,,note])=>'<tr><th>'+esc(label)+(note?'<small>'+esc(note)+'</small>':'')+'</th><td>'+esc(value)+'</td></tr>').join('');
+ const metrics=homepageMetrics(d).map(([label,value])=>'<tr><th>'+esc(label)+'</th><td>'+esc(value)+'</td></tr>').join('');
  const highlights=getBriefEvents(edition).map(event=>{
   const [scope,category,date=event.date]=briefEventRecords[event.id];
   const key=sourceKey(scope,date,category);
@@ -307,7 +302,7 @@ function reportOverview(d) {
  return '<h1>'+Number(month)+'月舆情概览</h1><p class="report-period">'+esc(edition.period)+'</p>'+
   '<div class="report-lead"><h2>'+esc(judgment.headline)+'</h2>'+judgmentParagraphs(judgment)+'</div>'+
   '<div class="report-cover"><img src="event-photos/'+esc(edition.photo)+'" width="450" alt="'+esc(edition.photoAlt)+'"><p>'+articleLink('图源 · '+edition.photoCredit,edition.photoUrl)+'</p></div>'+
-  '<section><h2>时的科技数据表现</h2><table class="report-metrics" width="100%"><tbody>'+metrics+'</tbody></table>'+(month==='08'?'<p>'+overviewMetricsNote(true,month)+'</p>':'')+'</section>'+
+  '<section><h2>时的科技数据表现</h2><table class="report-metrics" width="100%"><tbody>'+metrics+'</tbody></table>'+'</section>'+
   '<section class="report-highlights"><h2>本月重点事件</h2>'+highlights+'</section>';
 }
 

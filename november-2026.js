@@ -862,6 +862,8 @@ const november2026 = (() => {
  const [brand,amount,,,share,mediaCount,flagged] = stats[0];
  return {
   report:{
+   homepagePerformance:{volume:"1,457",media:"212",engagement:894306,influence:48396000},
+   keywordCloud:"event-photos/november-2026-tcab-keyword-cloud.webp",
    metrics:[['国内品牌声量',amount,''],['品牌声量占比',share,'','时的、沃飞、峰飞、沃兰特'],
     ['媒体报道数量',mediaCount,''],['中性及敏感信息量',flagged,'']],
    voiceSummary:'11 月峰飞航空声量居首，沃飞长空次之。'+brand+'录得 <strong>'+amount+' 条</strong>，声量份额 <strong>'+share+'</strong>，媒体内容量 '+mediaCount+' 条。',

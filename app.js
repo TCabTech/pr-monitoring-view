@@ -136,9 +136,21 @@ function eventGroup(title, rows) {
  return '<section class="event-group"><h3>'+esc(title)+'</h3><ul class="event-list">'+rows.map(row=>eventRow(...row)).join('')+'</ul></section>';
 }
 
+function homepageMetrics(report) {
+ const metrics = new Map(report.metrics.map(([label,value]) => [label,value]));
+ const performance = report.homepagePerformance;
+ const inTenThousands = value => Number.isFinite(value) ? (value / 10000).toFixed(2)+'万' : '—';
+ return [
+  ['国内品牌声量',performance?.volume ?? metrics.get('国内品牌声量') ?? '—'],
+  ['全网互动声量',inTenThousands(performance?.engagement)],
+  ['媒体报道数量',performance?.media ?? metrics.get('媒体报道数量') ?? '—'],
+  ['全网影响力值',inTenThousands(performance?.influence)],
+ ];
+}
+
 function overview(d){
  return '<div class="report-heading"><h1>'+Number(month)+'月舆情概览</h1><small>'+year+' 年 '+Number(month)+' 月'+(d.cutoff?' · '+esc(d.cutoff):'')+'</small></div>'+
- '<section class="overview-metrics" aria-labelledby="performance-heading"><h2 id="performance-heading">时的科技数据表现</h2><div class="metrics">'+d.metrics.map(([name,val,foot])=>'<article class="metric"><span>'+esc(name)+'</span><b>'+val+'</b><small>'+esc(foot)+'</small></article>').join('')+'</div>'+'<p class="footnote">'+overviewMetricsNote(d.stats.length,month)+'</p>'+'</section>'+overviewSummaries(d);
+ '<section class="overview-metrics" aria-labelledby="performance-heading"><h2 id="performance-heading">时的科技数据表现</h2><div class="metrics">'+homepageMetrics(d).map(([name,val])=>'<article class="metric"><span>'+esc(name)+'</span><b>'+esc(val)+'</b></article>').join('')+'</div></section>'+overviewSummaries(d);
 }
 function overviewSummaries(d){
  return '<div class="summary-grid">'+(d.summaries.length?d.summaries.map(([label,destination,paragraphs])=>
@@ -208,6 +220,7 @@ function comparison(d){
  (d.voiceSummary?'<p class="voice-summary">'+d.voiceSummary+'</p>':'')+
  '<div class="voice-charts'+(growthRows?'':' voice-charts-single')+'"><figure><figcaption>声量份额</figcaption>'+shareRows+axis(['0%','50%','100%'])+'</figure>'+(growthRows?'<figure><figcaption>内容量环比</figcaption>'+growthRows+axis(['−'+limit+'%','0%','+'+limit+'%'])+'</figure>':'')+'</div>'+
  '<details class="coverage"><summary>查看数据明细</summary>'+(isAugust?table(['品牌','监测内容量','声量份额','媒体内容量','媒体占全网内容量','敏感信息量'],voiceStats):table(['品牌','监测内容量','相似文章合并后','环比','声量份额','媒体内容量','中性及敏感信息量'],rows))+'</details>'+
+ (d.keywordCloud?'<section><h3>时的科技关键词云</h3><img src="'+esc(d.keywordCloud)+'" alt="时的科技品牌关键词云，上海、股份有限公司、科技有限公司、企业、科技和 eVTOL 是高频词" loading="lazy" width="1280" height="750" style="display:block;width:100%;max-width:50rem;height:auto;margin-inline:auto"></section>':'')+
  (mentions?'<h3>主要提及方式</h3><ul>'+mentions+'</ul>':'')+'</section>';
 }
 function articleLink(label,url,css=''){
