@@ -80,6 +80,29 @@ monthlyMedia['08'] = august2026.media;
 monthlySocial['08'] = august2026.social;
 Object.assign(eventSources, august2026.eventSources);
 data['11'] = november2026.report;
+const historicalHomepagePerformance = {
+ "08": {
+  "volume": "2,167",
+  "media": "438",
+  "engagement": 127533,
+  "influence": 113416078
+ },
+ "09": {
+  "volume": "2,496",
+  "media": "729",
+  "engagement": 480171,
+  "influence": 367751262
+ },
+ "10": {
+  "volume": "1,993",
+  "media": "341",
+  "engagement": 86891,
+  "influence": 75221802
+ }
+};
+for (const [reportMonth, homepagePerformance] of Object.entries(historicalHomepagePerformance)) {
+ Object.assign(data[reportMonth], {homepagePerformance, keywordCloud:'event-photos/2026-'+reportMonth+'-tcab-keyword-cloud.webp'});
+}
 monthlyMedia['11'] = november2026.media;
 monthlySocial['11'] = november2026.social;
 Object.assign(eventSources, november2026.eventSources);
@@ -216,11 +239,11 @@ function comparison(d){
  const mentions=d.voiceMentions?.map(([brand,copy,sources])=>
   '<li><strong>'+esc(brand)+'</strong>　'+esc(copy)+' '+sources.map(([label,url])=>articleLink(label,url)).join(' · ')+'</li>'
  ).join('');
- return '<section class="card monitor-block" id="voice"><div class="card-head"><h2>声量对比</h2></div>'+
+ const wordCloud = d.keywordCloud ? '<section style="margin-bottom:1.5rem"><h2>时的科技关键词云</h2><img src="'+esc(d.keywordCloud)+'" alt="时的科技当月品牌关键词云" loading="lazy" style="display:block;width:100%;max-width:50rem;height:auto;margin-inline:auto"></section>' : '';
+ return '<section class="card monitor-block" id="voice">'+wordCloud+'<div class="card-head"><h2>声量对比</h2></div>'+
  (d.voiceSummary?'<p class="voice-summary">'+d.voiceSummary+'</p>':'')+
  '<div class="voice-charts'+(growthRows?'':' voice-charts-single')+'"><figure><figcaption>声量份额</figcaption>'+shareRows+axis(['0%','50%','100%'])+'</figure>'+(growthRows?'<figure><figcaption>内容量环比</figcaption>'+growthRows+axis(['−'+limit+'%','0%','+'+limit+'%'])+'</figure>':'')+'</div>'+
- '<details class="coverage"><summary>查看数据明细</summary>'+(isAugust?table(['品牌','监测内容量','声量份额','媒体内容量','媒体占全网内容量','敏感信息量'],voiceStats):table(['品牌','监测内容量','相似文章合并后','环比','声量份额','媒体内容量','中性及敏感信息量'],rows))+'</details>'+
- (d.keywordCloud?'<section><h3>时的科技关键词云</h3><img src="'+esc(d.keywordCloud)+'" alt="时的科技品牌关键词云，上海、股份有限公司、科技有限公司、企业、科技和 eVTOL 是高频词" loading="lazy" width="1280" height="750" style="display:block;width:100%;max-width:50rem;height:auto;margin-inline:auto"></section>':'')+
+ '<details class="coverage" style="margin-bottom:1.25rem"><summary>查看数据明细</summary>'+(isAugust?table(['品牌','监测内容量','声量份额','媒体内容量','媒体占全网内容量','敏感信息量'],voiceStats):table(['品牌','监测内容量','相似文章合并后','环比','声量份额','媒体内容量','中性及敏感信息量'],rows))+'</details>'+
  (mentions?'<h3>主要提及方式</h3><ul>'+mentions+'</ul>':'')+'</section>';
 }
 function articleLink(label,url,css=''){
