@@ -839,8 +839,8 @@ const november2026 = (() => {
  }
  const detailedEvents = [...reviewedHighlights,...earnings,...otherDetails,...monthEndDetails];
  const highlights = [
-  'nov-easa','nov-dubai','nov-weather','nov-battery-lab',
-  'nov-archer','nov-skydrive-ryobi','nov-ehang-fire','nov-aridge-a868-transition'
+  'nov-easa','nov-dubai','nov-battery-lab',
+  'nov-archer','nov-formation','nov-ehang-fire','nov-aridge-a868-transition'
  ].map(id=>detailedEvents.find(event=>event.id===id));
  const detailBySource = Object.fromEntries(detailedEvents.map(event=>[
   `2026-11|${event.scope}|${event.date}|${event.category}`,event.id
@@ -858,7 +858,6 @@ const november2026 = (() => {
 
  return {
   report:{
-   cutoff:'截至11月30日',
    metrics:[['国内品牌声量','1,409',''],['品牌声量占比','8.21%','','时的、沃飞、峰飞、沃兰特'],['媒体报道数量','203',''],['中性/敏感信息量','13 / 29','']],
    voiceSummary:'11 月峰飞航空声量居首，沃飞长空次之。时的科技录得 <strong>1,409 条</strong>，声量份额 <strong>8.21%</strong>，媒体内容量 203 条。',
    voiceMentions:[["时的科技","时的科技被纳入适航对比、芜湖产业和中国 eVTOL 出海报道。马来西亚当地媒体围绕雪兰莪与时的科技的合作单独成稿，36氪将其列入年度低空经济领航企业。",[["东方日报｜雪兰莪与时的科技合作","https://www.orientaldaily.com.my/news/central/2026/11/18/863890"],["Media Selangor｜马来西亚合作","https://mediaselangor.com/en/2026/11/407641"]]],
@@ -886,7 +885,7 @@ const november2026 = (() => {
   },
   media,social,judgment,highlights,earnings,detailedEvents,detailBySource,eventSources,
   edition:{
-   period:'2026 年 11 月 · 截至11月30日',photo:'november-dubai.webp',photoAlt:'迪拜 Marina 垂直起降场',photoCredit:'迪拜道路与交通管理局',photoUrl:links.dubai,
+   period:'2026 年 11 月',photo:'november-dubai.webp',photoAlt:'迪拜 Marina 垂直起降场',photoCredit:'迪拜道路与交通管理局',photoUrl:links.dubai,
    events:highlights
   }
  };
