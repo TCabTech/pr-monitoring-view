@@ -162,12 +162,15 @@ function eventGroup(title, rows) {
 function homepageMetrics(report) {
  const metrics = new Map(report.metrics.map(([label,value]) => [label,value]));
  const performance = report.homepagePerformance;
- const inTenThousands = value => Number.isFinite(value) ? (value / 10000).toFixed(2)+'万' : '—';
+ const formatLargeMetric = value => {
+  if (!Number.isFinite(value)) return '—';
+  return value >= 100000000 ? (value / 100000000).toFixed(2)+'亿' : (value / 10000).toFixed(2)+'万';
+ };
  return [
   ['国内品牌声量',performance?.volume ?? metrics.get('国内品牌声量') ?? '—'],
-  ['全网互动声量',inTenThousands(performance?.engagement)],
+  ['全网互动声量',formatLargeMetric(performance?.engagement)],
   ['媒体报道数量',performance?.media ?? metrics.get('媒体报道数量') ?? '—'],
-  ['全网影响力值',inTenThousands(performance?.influence)],
+  ['全网影响力值',formatLargeMetric(performance?.influence)],
  ];
 }
 
