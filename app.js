@@ -135,16 +135,18 @@ function heading(title,note=''){return '<div class="page-heading"><h1>'+title+'<
 const eventSourceIndex = new Map();
 let hiddenEvents = {};
 const eventIsHidden = key => hiddenEvents[key] === true;
-function sourceKey(scope, date, category) {
- const key = [monthKey(), scope, date, category].join('|');
+function sourceKey(scope, date, category, keySuffix) {
+ const fields = [monthKey(), scope, date, category];
+ if(keySuffix)fields.push(keySuffix);
+ const key = fields.join('|');
  return eventKeyAliases[key] ?? key;
 }
 function eventDescription(html,source,detail) {
  if(detail)return '<button type="button" class="event-description" data-action="brief-event" data-value="'+esc(detail)+'">'+html+'</button>';
  return source?'<a class="event-description" href="'+esc(source.url)+'" target="_blank" rel="noopener noreferrer">'+html+'</a>':html;
 }
-function eventRow(date, html, category, scope, brand='', interactive=true){
- const key=sourceKey(scope,date,category);
+function eventRow(date, html, category, scope, brand='', interactive=true,keySuffix){
+ const key=sourceKey(scope,date,category,keySuffix);
  const source=readSource(key);
  eventSourceIndex.set(key,{scope,date,category,summary:html});
  const dateLabel=/^\d{2}\.\d{2}$/.test(date)?'<time datetime="'+year+'-'+date.replace('.','-')+'">'+esc(date)+'</time>':'<span class="event-date">'+esc(date)+'</span>';
@@ -187,9 +189,9 @@ function overviewSummaries(d){
 function industry(d,selectedRegion=region,showControls=true){
  const regions=[['国际','海外'],['国内','国内']];
  const groups=regions.filter(([key])=>selectedRegion==='all'||key===selectedRegion).map(([key,label])=>{
-  const categories=Object.entries(Object.groupBy(d.industry.filter(([date,scope,category])=>scope===key&&!eventIsHidden(sourceKey(scope,date,category))),row=>row[2]));
+  const categories=Object.entries(Object.groupBy(d.industry.filter(([date,scope,category,,,,keySuffix])=>scope===key&&!eventIsHidden(sourceKey(scope,date,category,keySuffix))),row=>row[2]));
   return categories.length?'<section class="industry-region"><h2>'+label+'</h2>'+
-   categories.map(([type,records])=>eventGroup(type,sortDate(records).map(([date,r,category,copy])=>[date,copy,category,r,'',showControls]))).join('')+'</section>':'';
+   categories.map(([type,records])=>eventGroup(type,sortDate(records).map(([date,r,category,copy,,,keySuffix])=>[date,copy,category,r,'',showControls,keySuffix]))).join('')+'</section>':'';
  }).join('');
  return heading('行业动态')+
  (showControls?'<div class="controls">'+segmented('地区','region',{all:'全部',国际:'海外',国内:'国内'},selectedRegion)+'</div>':'')+

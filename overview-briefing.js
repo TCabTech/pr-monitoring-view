@@ -222,7 +222,7 @@ Object.assign(eventPhotos, {
 
 function briefEventSourceKey(event) {
  const [scope,category,date=event.date]=briefEventRecords[event.id];
- return sourceKey(scope,date,category);
+ return sourceKey(scope,date,category,event.keySuffix);
 }
 
 function getBriefEvents(edition) {
@@ -260,8 +260,8 @@ function briefEventDetails(event) {
 }
 
 function briefEventPhoto(event) {
- const [scope,category,date=event.date] = briefEventRecords[event.id];
- const key = sourceKey(scope,date,category);
+ const [scope] = briefEventRecords[event.id];
+ const key = briefEventSourceKey(event);
  return renderEventPhoto(key,event.title,event.id);
 }
 
@@ -291,8 +291,7 @@ function reportOverview(d) {
  const judgment=monthlyJudgments[month];
  const metrics=homepageMetrics(d).map(([label,value])=>'<tr><th>'+esc(label)+'</th><td>'+esc(value)+'</td></tr>').join('');
  const highlights=getBriefEvents(edition).map(event=>{
-  const [scope,category,date=event.date]=briefEventRecords[event.id];
-  const key=sourceKey(scope,date,category);
+  const key=briefEventSourceKey(event);
   const source=event.sources?.[0]?.[2]||eventSources[key]?.url;
   return '<div class="report-highlight"><p class="report-event-meta">'+esc(event.date)+' · '+esc(event.region)+' · '+esc(event.topic||'融资')+'</p><h3>'+
    (source?articleLink(event.title,source):esc(event.title))+'</h3><p>'+esc(event.summary)+'</p>'+
@@ -430,7 +429,7 @@ function showBriefEvent(id) {
  const scrollTop = dialog.open ? dialog.scrollTop : 0;
  activeBriefEvent=event.id;
  const [scope,category,date=event.date] = original?briefEventRecords[original.id]:[record.scope,record.category,record.date];
- const key = original?sourceKey(scope,date,category):id;
+ const key = original?briefEventSourceKey(original):id;
  eventSourceIndex.set(key,{...eventSourceIndex.get(key),scope,date,category,showPhoto:true});
  $('brief-detail-heading').textContent = event.title;
  const funding = event.funding ? fundingTimeline(event.funding) : '';

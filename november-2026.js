@@ -616,6 +616,34 @@ const november2026 = (() => {
   "topic": "地方政策"
  },
  {
+  "id": "nov-minhang-evtol-policy",
+  "scope": "国内",
+  "date": "11.27",
+  "category": "地方政策",
+  "keySuffix": "闵行",
+  "region": "中国",
+  "title": "上海闵行就民用航空（低空经济）支持政策公开征求意见",
+  "summary": "征求意见稿将 eVTOL 新型气动构型列入关键技术攻关方向，拟按研发投入的 30% 给予支持，最高 3,000 万元。",
+  "details": [
+   "闵行区经委于 11 月 27 日公布征求意见稿，意见征集至 12 月 27 日。草案还将飞行控制系统、混合电推进与氢燃料动力纳入关键技术攻关方向。",
+   "草案拟对使用测试设施开展适航符合性验证、试飞测试等活动的企业，按项目给予 30% 支持，单个企业每年最高 100 万元。取证前试飞保险、产品责任险等拟按项目给予 50% 支持，最高 100 万元。",
+   "对建成后实际运营的低空基础设施，草案拟按项目给予 30% 支持，最高 1,000 万元，覆盖起降场、测试场以及充换电等设施。"
+  ],
+  "sources": [
+   [
+    "上海市闵行区经济委员会",
+    "征求意见稿原文",
+    "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/qzfgfxwj_wjca/content/a75edc0d-7fca-46a0-a8f2-d771a9e1a462.htm"
+   ],
+   [
+    "上海市闵行区经济委员会",
+    "征求意见公告",
+    "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/qzfgfxwj_wjca/content/0bc37a36-a651-4dd3-8071-6f3ef5dd5fde.htm"
+   ]
+  ],
+  "topic": "地方政策"
+ },
+ {
   "id": "nov-aerofugia-forum",
   "scope": "沃飞长空",
   "date": "11.18–11.20",
@@ -822,24 +850,29 @@ const november2026 = (() => {
  }
 ];
  for (const event of monthEndDetails) {
-  const {scope,date,category,title,summary,sources}=event;
+  const {scope,date,category,title,summary,sources,keySuffix}=event;
   const [label,,url]=sources[0];
   const copy='<strong>'+title+'</strong>。'+summary;
-  if(scope==='国内'||scope==='国际') industry.push([date,scope,category,copy,label,url]);
+  if(scope==='国内'||scope==='国际') industry.push([date,scope,category,copy,label,url,keySuffix]);
   else (events[scope]??=[]).push([date,category,copy,label,url]);
  }
  const detailedEvents = [...reviewedHighlights,...earnings,...otherDetails,...monthEndDetails];
  const highlights = [
-  'nov-caam-lae-consultation','nov-easa','nov-dubai','nov-battery-lab',
-  'nov-archer','nov-formation','nov-ehang-fire','nov-aridge-a868-transition'
+  'nov-caam-lae-consultation','nov-easa','nov-dubai','nov-minhang-evtol-policy','nov-battery-lab',
+  'nov-archer','nov-ehang-fire','nov-aridge-a868-transition'
  ].map(id=>detailedEvents.find(event=>event.id===id));
+ function eventKey(scope,date,category,keySuffix) {
+  const fields=['2026-11',scope,date,category];
+  if(keySuffix)fields.push(keySuffix);
+  return fields.join('|');
+ }
  const detailBySource = Object.fromEntries(detailedEvents.map(event=>[
-  `2026-11|${event.scope}|${event.date}|${event.category}`,event.id
+  eventKey(event.scope,event.date,event.category,event.keySuffix),event.id
  ]));
 
  const eventSources = {};
- for (const [date, region, category, , label, url] of industry) {
-  eventSources[`2026-11|${region}|${date}|${category}`] = {label,url};
+ for (const [date, region, category, , label, url, keySuffix] of industry) {
+  eventSources[eventKey(region,date,category,keySuffix)] = {label,url};
  }
  for (const [brand, rows] of Object.entries(events)) {
   for (const [date, category, , label, url] of rows) {

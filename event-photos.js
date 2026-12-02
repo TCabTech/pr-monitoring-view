@@ -350,6 +350,11 @@ Object.assign(eventPhotos, {
   "alt": "深圳龙华发布会现场",
   "article": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/gqdt/content/post_13089172.html"
  },
+ "2026-11|国内|11.27|地方政策|闵行": {
+  "file": "event-photos/november-minhang-evtol-policy.webp",
+  "alt": "上海闵行低空经济产业政策征求意见资料图",
+  "article": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/qzfgfxwj_wjca/content/a75edc0d-7fca-46a0-a8f2-d771a9e1a462.htm"
+ },
  "2026-11|沃飞长空|11.18–11.20|品牌传播": {
   "file": "event-photos/november-month-end-aerofugia-forum.webp",
   "alt": "第二届 eVTOL 适航与运行技术论坛合影",
