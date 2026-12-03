@@ -858,8 +858,8 @@ const november2026 = (() => {
  }
  const detailedEvents = [...reviewedHighlights,...earnings,...otherDetails,...monthEndDetails];
  const highlights = [
-  'nov-caam-lae-consultation','nov-easa','nov-dubai','nov-minhang-evtol-policy','nov-battery-lab',
-  'nov-archer','nov-ehang-fire','nov-aridge-a868-transition'
+  'nov-minhang-evtol-policy','nov-caam-lae-consultation','nov-archer','nov-dubai',
+  'nov-battery-lab','nov-formation','nov-ehang-fire','nov-aridge-a868-transition'
  ].map(id=>detailedEvents.find(event=>event.id===id));
  function eventKey(scope,date,category,keySuffix) {
   const fields=['2026-11',scope,date,category];
