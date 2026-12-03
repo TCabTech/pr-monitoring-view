@@ -261,6 +261,7 @@ const november2026 = (() => {
  ];
 
  const otherDetails = [
+  {"id":"nov-zero-boundary-funding","scope":"零界航空","category":"资本与经营","date":"11.10","region":"中国","topic":"融资","title":"零界航空完成千万元天使轮融资","summary":"上海互翔独家投资，资金主要用于验证基地建设、运行体系和主机厂合作。","details":["安徽天泽零界航空完成千万元天使轮融资，由上海互翔投资管理有限公司独家投资。资金主要用于推进验证基地建设和运营、完善运行体系、拓展主机厂合作，并建设数字化平台和专业团队。","零界航空提供 eVTOL 交易与运力服务，通过融资租赁对接整机厂、金融机构和使用方，并推动航空器在高时效物流等场景运行。此前，零界航空于 9 月与峰飞航空及皖江金租达成 30 架凯瑞鸥货运 eVTOL 的采购及融资租赁合作。"],"funding":[["2026 年 11 月 10 日","天使轮","千万元","上海互翔投资管理有限公司（独家）","https://www.36kr.com/p/4063336242549893"]],"sources":[["36氪","首发报道","https://www.36kr.com/p/4063336242549893"]]},
   {
    id:'nov-ascendance', scope:'Ascendance', category:'适航与技术', date:'11.19', region:'法国', topic:'样机发布',
    title:'Ascendance 发布全尺寸 ATEA 混合动力垂直起降样机',
@@ -859,7 +860,7 @@ const november2026 = (() => {
  const detailedEvents = [...reviewedHighlights,...earnings,...otherDetails,...monthEndDetails];
  const highlights = [
   'nov-dubai','nov-caam-lae-consultation','nov-minhang-evtol-policy','nov-archer',
-  'nov-formation','nov-ehang-fire','nov-aridge-a868-transition','nov-battery-lab'
+  'nov-formation','nov-ehang-fire','nov-zero-boundary-funding','nov-battery-lab'
  ].map(id=>detailedEvents.find(event=>event.id===id));
  function eventKey(scope,date,category,keySuffix) {
   const fields=['2026-11',scope,date,category];
