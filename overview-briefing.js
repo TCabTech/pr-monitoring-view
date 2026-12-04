@@ -208,6 +208,16 @@ editions['08'] = august2026.edition;
 monthlyJudgments['08'] = august2026.judgment;
 for(const event of august2026.detailedEvents)briefEventRecords[event.id]=[event.scope,event.category];
 Object.assign(eventPhotos,august2026.eventPhotos);
+editions['12'] = december2026.edition;
+monthlyJudgments['12'] = december2026.judgment;
+for (const event of december2026.detailedEvents) {
+ briefEventRecords[event.id] = [event.scope,event.category];
+}
+eventPhotos['2026-12|国际|12.01|国际协调'] = {
+ file:'event-photos/december-icao-bangkok.webp',
+ alt:'ICAO 曼谷先进空中交通研讨会官方海报',
+ article:december2026.edition.photoUrl
+};
 editions['11'] = november2026.edition;
 monthlyJudgments['11'] = november2026.judgment;
 for (const event of november2026.detailedEvents) {
@@ -237,7 +247,7 @@ function getBriefEvents(edition) {
 function findBriefEvent(id) {
  const edition = year === 2026 ? editions[month] : undefined;
  if (!edition) return;
- const events = month==='08'?august2026.detailedEvents:edition===november2026.edition?november2026.detailedEvents:getBriefEvents(edition);
+ const events = month==='08'?august2026.detailedEvents:edition===november2026.edition?november2026.detailedEvents:edition===december2026.edition?december2026.detailedEvents:getBriefEvents(edition);
  return events.find(event=>{
   const key=briefEventSourceKey(event);
   return !eventIsHidden(key)&&(event.id===id||key===id);

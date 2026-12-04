@@ -106,6 +106,10 @@ for (const [reportMonth, homepagePerformance] of Object.entries(historicalHomepa
 monthlyMedia['11'] = november2026.media;
 monthlySocial['11'] = november2026.social;
 Object.assign(eventSources, november2026.eventSources);
+data['12'] = december2026.report;
+monthlyMedia['12'] = december2026.media;
+monthlySocial['12'] = december2026.social;
+Object.assign(eventSources, december2026.eventSources);
 for (const [key, additional] of Object.entries(archiveAdditions)) {
  const report = data[key];
  report.industry.push(...additional.industry);
@@ -150,9 +154,9 @@ function eventRow(date, html, category, scope, brand='', interactive=true,keySuf
  const source=readSource(key);
  eventSourceIndex.set(key,{scope,date,category,summary:html});
  const dateLabel=/^\d{2}\.\d{2}$/.test(date)?'<time datetime="'+year+'-'+date.replace('.','-')+'">'+esc(date)+'</time>':'<span class="event-date">'+esc(date)+'</span>';
- const detail=august2026.detailBySource[key]||november2026.detailBySource[key]||key;
+ const detail=august2026.detailBySource[key]||november2026.detailBySource[key]||december2026.detailBySource[key]||key;
  const photo=interactive?renderEventPhoto(key,scope,detail):reportEventPhoto(key);
- const reportDetails=!interactive&&month==='11'?reportEventDetails(resolveBriefEvent(key),key):'';
+ const reportDetails=!interactive&&(month==='11'||month==='12')?reportEventDetails(resolveBriefEvent(key),key):'';
  return '<li'+(photo?' class="with-photo"':'')+'>'+photo+dateLabel+'<p>'+(brand?'<span class="event-brand">'+esc(brand)+'</span>':'')+
  eventDescription(html,source,interactive?detail:'')+'</p>'+
  (interactive?(source?btn('来源','source',key):''):reportDetails)+'</li>';
@@ -396,7 +400,7 @@ function reports(){
    const attachments=monitoringReports[key]||[];
    return '<section class="history-row"><div class="history-month"><h3>'+label+'</h3>'+
     '<div class="report-actions">'+btn('查看月报','report-month',m,'button report-view')+
-    reportPdfLink('下载月报 PDF',key+'.pdf?v='+(m==='11'?'november-stats':'month-end-pdf'),'button upload-button report-download',key+'-舆情月报.pdf')+'</div></div>'+
+    (m==='12'?'':reportPdfLink('下载月报 PDF',key+'.pdf?v='+(m==='11'?'november-stats':'month-end-pdf'),'button upload-button report-download',key+'-舆情月报.pdf'))+'</div></div>'+
     '<details class="monitoring-archive"><summary>新浪舆情通原始报告</summary>'+
     (attachments.length?'<ul>'+attachments.map(([brand,slug])=>{
      const path='yqt/'+key+'/'+slug+'.pdf'+(m==='11'?'?v=november-stats':'');
