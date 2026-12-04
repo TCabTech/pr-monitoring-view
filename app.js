@@ -118,7 +118,7 @@ for (const [key, additional] of Object.entries(archiveAdditions)) {
   (report.events[brand] ??= []).push(...rows);
  }
 }
-const companies={domestic:['时的科技','沃飞长空','峰飞航空','沃兰特'],overseas:['Joby','Archer','Vertical','BETA'],others:['亿航智能','齐飞航空','广汽高域','追梦空天','览翌航空','零重力','奇瑞','蓝霄航空','蓝色向量','御风未来','小鹏汇天','亿维特','华羽先翔','倍飞智航','易飞智造']};
+const companies={domestic:['时的科技','沃飞长空','峰飞航空','沃兰特'],overseas:['Joby','Archer','Vertical','BETA'],others:['亿航智能','齐飞航空','广汽高域','追梦空天','览翌航空','零重力','奇瑞','蓝霄航空','蓝色向量','御风未来','小鹏汇天','亿维特','华羽先翔','倍飞智航','易飞智造','天翎科','尚飞航空','巽飞航空']};
 const overseasOtherBrands = d => Object.keys(d.events).filter(brand =>
  d.events[brand].some(([date,category])=>!eventIsHidden(sourceKey(brand,date,category))) && !Object.values(companies).some(brands => brands.includes(brand))
 );

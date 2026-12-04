@@ -92,28 +92,90 @@ const december2026 = (() => {
     "details": []
   },
   {
-    "id": "dec-archer-wisk-close",
-    "scope": "Archer",
-    "date": "12.01",
-    "category": "资本与经营",
-    "region": "美国",
-    "topic": "资本与经营",
-    "title": "Archer 完成对波音旗下 Wisk、SkyGrid 和 Insitu 的收购",
-    "summary": "交易于 12 月 1 日交割，Archer 于 2 日公告。波音获 Archer 股份并成为其最大股东。",
+    "id": "dec-zhuhai-airshow-preview",
+    "scope": "国内",
+    "date": "12.04",
+    "category": "展会预告",
+    "region": "中国",
+    "topic": "展会预告",
+    "title": "珠海航展展前盘点：载人 eVTOL 集中在 12 号馆",
+    "summary": "第十六届中国航展将于 12 月 7–13 日举行。公开展位资料列出峰飞航空、沃飞长空、齐飞航空、览翌航空、天翎科、沃兰特、小鹏汇天、华羽先翔等企业。零重力、尚飞航空、巽飞航空和易飞智造已有可核的参展预告。",
     "sources": [
       [
-        "美国证券交易委员会",
-        "Archer 8-K",
-        "https://www.sec.gov/Archives/edgar/data/1824502/000110465926133615/tm2630902d1_8k.htm"
+        "低小空",
+        "参展商名录与展位",
+        "https://dixiaokong.cn/airshow-2026"
       ],
       [
-        "Archer Aviation",
-        "企业公告",
-        "https://investors.archer.com/news/news-details/2026/Archer-Closes-Acquisition-of-Boeings-Wisk-Insitu-and-SkyGrid-Adding-Significant-Revenue-Generating-Operations-to-Its-Business/default.aspx"
+        "科技区角",
+        "12 号馆展位梳理",
+        "https://m.x-techcon.com/article/212528.html"
+      ],
+      [
+        "天空之家",
+        "12 月 4 日展前报道",
+        "https://skyfamily.com.cn/news/2/5025.html"
+      ],
+      [
+        "零重力",
+        "企业预告",
+        "https://lzlair.com/news/172.html"
+      ],
+      [
+        "尚飞航空／自动化网",
+        "企业预告转载",
+        "https://www.zidonghua.com.cn/CECTF/ShowInME/423431.html"
+      ],
+      [
+        "人民网四川频道",
+        "巽飞航空参展预告",
+        "https://sc.people.com.cn/n2/2026/1201/c345167-41766786.html"
+      ],
+      [
+        "IT之家",
+        "易飞智造展品预告",
+        "https://www.ithome.com/1/033/353.htm"
       ]
     ],
     "details": [
-      "三项业务分别涉及自主飞行、数字空域管理和无人机系统。此次更新按 SEC 文件记载的交割日归档。"
+      "12 号馆已核展位：峰飞航空 H12W1、沃飞长空 H12E15、齐飞航空 H12E16、览翌航空 H12E17、天翎科 H12E18、零重力 H12W5、易飞智造 H12W6。公开展位资料另列沃兰特、小鹏汇天、华羽先翔和联合飞机。尚飞航空在 13 号馆 H13E2。",
+      "已有展品预告：尚飞航空拟静态展示 TX1000 等重载无人运输装备，巽飞航空拟展示全尺寸“文鳐”WY1600 验证机，易飞智造 11 月 27 日预告将携六座 EF20 参展。其他列名企业的展品、首发及动态演示安排待进一步核实。"
+    ]
+  },
+  {
+    "id": "dec-aridge-bali-garuda",
+    "scope": "小鹏汇天",
+    "date": "12.03",
+    "category": "海外进展",
+    "region": "印度尼西亚",
+    "topic": "海外进展",
+    "title": "小鹏汇天在巴厘岛完成飞行演示，与印尼鹰航签署备忘录",
+    "summary": "汇天“陆地航母”飞行器在巴厘岛新亚洲论坛完成公开演示。汇天同日与印尼鹰航签署合作备忘录，双方拟探索文旅、应急救援等应用。",
+    "sources": [
+      [
+        "印尼安塔拉通讯社",
+        "现场图片报道",
+        "https://www.antarafoto.com/view/2921303/demonstration-of-evtol-aircraft"
+      ],
+      [
+        "财新",
+        "签约现场报道",
+        "https://www.caixin.com/2026-12-03/102511479.html"
+      ],
+      [
+        "Bisnis Indonesia",
+        "印尼当地报道",
+        "https://market.bisnis.com/read/20261203/192/2026614/garuda-giaa-gaet-aridge-siapkan-teknologi-mobil-terbang-di-ri"
+      ],
+      [
+        "新能源时代",
+        "演示及海外布局报道",
+        "https://www.ne-time.cn/web/article/40484"
+      ]
+    ],
+    "details": [
+      "巴厘岛是汇天继中东之后的第二个海外布局站点，也是其东南亚首站。飞行在巴厘岛努沙杜瓦举行。",
+      "备忘录列出合作探索方向，包括应用场景和适配当地市场的产品。商业运行时间仍未确定。"
     ]
   },
   {
@@ -137,24 +199,98 @@ const december2026 = (() => {
     ]
   },
   {
-    "id": "dec-lanxiao-lx1",
-    "scope": "蓝霄航空",
-    "date": "12.02",
+    "id": "dec-volant-piloted-circuit",
+    "scope": "沃兰特",
+    "date": "12.01",
     "category": "试飞进展",
     "region": "中国",
     "topic": "试飞进展",
-    "title": "蓝霄航空披露 LX1 混动货运 eVTOL 初样机试飞进展",
-    "summary": "蓝霄航空在 WISE 大会上介绍，LX1 初样机已于 6 月完成全倾转软过渡试飞，自研航空增程器也已向部分早期客户销售。",
+    "title": "沃兰特 VE25-100 在自贡完成有人驾驶全转换五边航线飞行",
+    "summary": "试飞员驾驶“天行”适航验证机 AC102，从垂直起飞转入巡航，绕场完成转弯和进近，再转换回垂直飞行并降落。",
     "sources": [
       [
-        "36氪",
-        "主办方现场实录",
-        "https://ad.36kr.com/p/4094484997407494"
+        "沃兰特",
+        "企业公告",
+        "https://www.volantaerotech.com/news/inner/id/37.html"
+      ],
+      [
+        "自贡网",
+        "现场报道",
+        "https://www.zgm.cn/content/6b0eb5d4076e1"
       ]
     ],
     "details": [
-      "36氪于 12 月 2 日刊发圆桌实录。试飞发生在 6 月，当前记录归入 12 月披露。"
+      "本次试飞于 12 月 1 日完成，沃兰特于 12 月 2 日披露。下一步将继续实施大气校准和飞行包线扩展等试飞任务。"
     ]
+  },
+  {
+    "id": "dec-zero-gravity-zhuhai",
+    "scope": "零重力",
+    "date": "12.01",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "零重力发布珠海航展参展预告",
+    "summary": "零重力发布第十六届中国航展邀请，展位位于 12 号馆 H12W5。",
+    "sources": [
+      [
+        "零重力",
+        "企业官网预告",
+        "https://lzlair.com/news/172.html"
+      ],
+      [
+        "低小空",
+        "参展商名录与展位",
+        "https://dixiaokong.cn/airshow-2026"
+      ]
+    ],
+    "details": []
+  },
+  {
+    "id": "dec-shangfei-zhuhai",
+    "scope": "尚飞航空",
+    "date": "12.03",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "尚飞航空预告在珠海航展展示 TX1000 重载无人机",
+    "summary": "尚飞航空公布参展计划，拟在 13 号馆 H13E2 静态展示 TX1000 等重载无人运输装备。",
+    "sources": [
+      [
+        "尚飞航空／自动化网",
+        "企业预告转载",
+        "https://www.zidonghua.com.cn/CECTF/ShowInME/423431.html"
+      ],
+      [
+        "低小空",
+        "参展商名录与展位",
+        "https://dixiaokong.cn/airshow-2026"
+      ]
+    ],
+    "details": []
+  },
+  {
+    "id": "dec-xunfei-zhuhai",
+    "scope": "巽飞航空",
+    "date": "12.01",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "巽飞航空将携全尺寸“文鳐”WY1600 参加珠海航展",
+    "summary": "据青羊区公开消息，巽飞航空拟展出面向应急医疗救援的全尺寸 WY1600 验证机。上一届航展展出的是缩比样机。",
+    "sources": [
+      [
+        "人民网四川频道",
+        "青羊区参展消息",
+        "https://sc.people.com.cn/n2/2026/1201/c345167-41766786.html"
+      ],
+      [
+        "凤凰网四川",
+        "企业采访",
+        "https://news.ifeng.com/c/8yYRBQjqw0a"
+      ]
+    ],
+    "details": []
   },
   {
     "id": "dec-archer-midwest-zee",
@@ -173,6 +309,26 @@ const december2026 = (() => {
       ]
     ],
     "details": []
+  },
+  {
+    "id": "dec-inflync-bangkok-forum",
+    "scope": "天翎科",
+    "date": "11.30",
+    "category": "海外进展",
+    "region": "泰国",
+    "topic": "跨月补录",
+    "title": "天翎科联合创始人列入曼谷先进空中交通论坛议程",
+    "summary": "曼谷论坛周首日议程列出天翎科联合创始人兼首席营销官 Louise Lu，拟参加先进空中交通圆桌。该议程为追踪天翎科在东南亚的行业交流提供了线索。",
+    "sources": [
+      [
+        "NexAvian",
+        "主办方公开议程",
+        "https://nexavian.com/apac-aam-dialogue-bangkok-2026"
+      ]
+    ],
+    "details": [
+      "11 月 30 日的 APAC AAM Dialogue 是曼谷论坛周活动，按实际日期跨月补录。公开议程可核，实际出席及当地项目进展待企业或会后披露确认。"
+    ]
   }
 ];
  const industry = [];
@@ -189,12 +345,12 @@ const december2026 = (() => {
   if(scope==='国内'||scope==='国际') industry.push([date,scope,category,copy,label,url]);
   else (events[scope]??=[]).push([date,category,copy,label,url]);
  }
- const highlightIds=['dec-icao-bangkok','dec-chengdu-scenes','dec-archer-wisk-close','dec-skydrive-samui','dec-lanxiao-lx1'];
+ const highlightIds=['dec-icao-bangkok','dec-chengdu-scenes','dec-zhuhai-airshow-preview','dec-aridge-bali-garuda','dec-skydrive-samui','dec-volant-piloted-circuit'];
  const highlights=highlightIds.map(id=>detailedEvents.find(event=>event.id===id));
  return {
-  report:{cutoff:'截至 12.04 10:54（北京时间）',metrics:[],summaries:[],industry,events,stats:[]},
+  report:{cutoff:'截至 12.04 11:20（北京时间）',metrics:[],summaries:[],industry,events,stats:[]},
   media:[],social:[],eventSources,detailBySource,detailedEvents,
-  edition:{period:'2026 年 12 月 · 截至 12.04 10:54（北京时间）',photo:'december-icao-bangkok.webp',photoAlt:'ICAO 2026 曼谷先进空中交通研讨会官方海报',photoCredit:'国际民航组织',photoUrl:detailedEvents[0].sources[1][2],events:highlights},
-  judgment:{headline:'曼谷会议讨论空域协同，主机厂推进并购与航线研究',regions:[['海外','ICAO 曼谷会议提出协调监管标准和空域运行。Archer 完成收购，SkyDrive 披露泰国苏梅岛两种航线构想。'],['国内','成都公布涵盖低空经济的应用场景清单。蓝霄航空披露 LX1 初样机已于 6 月完成全倾转软过渡试飞。']]}
+  edition:{period:'2026 年 12 月 · 截至 12.04 11:20（北京时间）',photo:'december-icao-bangkok.webp',photoAlt:'ICAO 2026 曼谷先进空中交通研讨会官方海报',photoCredit:'国际民航组织',photoUrl:detailedEvents[0].sources[1][2],events:highlights},
+  judgment:{headline:'汇天在印尼完成飞行演示，珠海航展开幕在即',regions:[['海外','ICAO 曼谷会议提出协调监管与空域运行。汇天在巴厘岛飞行并签署合作备忘录，SkyDrive 正研究苏梅岛接驳和观光航线。'],['国内','成都发布涵盖低空经济的应用场景清单。沃兰特在自贡完成有人驾驶全转换五边飞行，多家 eVTOL 企业陆续披露珠海航展参展安排。']]}
  };
 })();
