@@ -319,20 +319,21 @@ const november2026 = (() => {
  {
   "id": "nov-archer-la-piloted-flight",
   "scope": "Archer",
-  "date": "11.30",
+  "date": "11.21",
   "category": "试飞进展",
   "region": "美国",
-  "title": "Archer 披露 Midnight 在洛杉矶完成当地首次有人驾驶试飞",
+  "title": "Archer Midnight 在洛杉矶完成当地首次有人驾驶试飞",
   "summary": "洛杉矶试飞由此启动，Archer 计划继续从霍索恩机场飞往周边机场。",
   "details": [
-   "Archer 于 11 月 30 日公布这次试飞。公司将后续在洛杉矶地区的试飞用于筹备当地空中出租车网络，包括为 2028 年洛杉矶奥运会做准备。"
+   "Midnight 原型机于 11 月 21 日在霍索恩市立机场飞行，Archer 于 11 月 30 日公告。公司将后续在洛杉矶地区的试飞用于筹备当地空中出租车网络，包括为 2028 年洛杉矶奥运会做准备。"
   ],
   "sources": [
    [
     "Archer Aviation",
     "企业公告",
     "https://www.investors.archer.com/news/news-details/2026/Archers-Midnight-Electric-Air-Taxi-Begins-Flying-in-Los-Angeles/default.aspx"
-   ]
+   ],
+   ["Aviation International News", "11 月 21 日实际飞行日期", "https://www.ainonline.com/aviation-news/futureflight/2026-12-01/archers-midnight-evtol-makes-first-flight-la"]
   ],
   "topic": "试飞进展"
  },
@@ -857,7 +858,85 @@ const november2026 = (() => {
   if(scope==='国内'||scope==='国际') industry.push([date,scope,category,copy,label,url,keySuffix]);
   else (events[scope]??=[]).push([date,category,copy,label,url]);
  }
- const detailedEvents = [...reviewedHighlights,...earnings,...otherDetails,...monthEndDetails];
+ const lateNovember = [
+  {
+    "id": "nov-ccar21-r6",
+    "scope": "国内",
+    "date": "11.30",
+    "category": "中央政策",
+    "region": "中国",
+    "topic": "中央政策",
+    "title": "交通运输部公开民用航空产品和零部件合格审定规定修订决定",
+    "summary": "修订明确生产许可申请人的设施条件，调整适航证有效期与续期程序，并规范特许飞行证申请及监督要求。",
+    "sources": [
+      [
+        "交通运输部",
+        "第 22 号部令",
+        "https://xxgk.mot.gov.cn/jigou/fgs/202611/t20261130_4228946.html"
+      ],
+      [
+        "交通运输部法制司",
+        "政策解读",
+        "https://www.mot.gov.cn/gongkai/zcjd/202611/t20261130_4228947.html"
+      ]
+    ],
+    "details": [
+      "修订于 11 月 30 日公开，2027 年 1 月 1 日起施行。适航证有效期调整至签发次年的 12 月 31 日。实行适航许可的中型和大型民用无人驾驶航空器同时纳入相关监督规定。"
+    ]
+  },
+  {
+    "id": "nov-inflync-bangkok-forum",
+    "scope": "天翎科",
+    "date": "11.30",
+    "category": "海外进展",
+    "region": "泰国",
+    "topic": "海外进展",
+    "title": "天翎科联合创始人列入曼谷先进空中交通论坛议程",
+    "summary": "主办方列出天翎科联合创始人兼首席营销官 Louise Lu，拟参与 APAC AAM Dialogue 的行业人才圆桌。",
+    "sources": [
+      [
+        "NexAvian",
+        "主办方议程",
+        "https://nexavian.com/apac-aam-dialogue-bangkok-2026"
+      ]
+    ],
+    "details": [
+      "APAC AAM Dialogue 由 NexAvian 在曼谷组织，围绕东南亚先进空中交通发展展开。该场圆桌讨论女性从业者面临的机会和挑战。"
+    ]
+  },
+  {
+    "id": "nov-yifei-ef20-zhuhai",
+    "scope": "易飞智造",
+    "date": "11.27",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "易飞智造计划在珠海航展展出六座载人 eVTOL EF20",
+    "summary": "易飞智造拟在第十六届中国航展展示 EF20。该机采用混合动力全倾转方案，面向城际出行和空港接驳。",
+    "sources": [
+      [
+        "IT之家",
+        "企业展品计划报道",
+        "https://www.ithome.com/1/033/353.htm"
+      ],
+      [
+        "低小空",
+        "展商名录与展位",
+        "https://dixiaokong.cn/airshow-2026"
+      ]
+    ],
+    "details": [
+      "公开展商资料列示易飞智造展位为 12 号馆 H12W6。EF20 是展出计划中的载人机型，与同日总装下线的 EF7 是两个型号。"
+    ]
+  }
+];
+ for (const {scope,date,category,title,summary,sources} of lateNovember) {
+  const [label,,url]=sources[0];
+  const copy='<strong>'+title+'</strong>。'+summary;
+  if(scope==='国内') industry.push([date,scope,category,copy,label,url]);
+  else (events[scope]??=[]).push([date,category,copy,label,url]);
+ }
+ const detailedEvents = [...reviewedHighlights,...earnings,...otherDetails,...monthEndDetails,...lateNovember];
  const highlights = [
   'nov-dubai','nov-caam-lae-consultation','nov-minhang-evtol-policy','nov-archer',
   'nov-formation','nov-ehang-fire','nov-zero-boundary-funding','nov-battery-lab'

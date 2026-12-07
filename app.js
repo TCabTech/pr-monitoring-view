@@ -118,7 +118,7 @@ for (const [key, additional] of Object.entries(archiveAdditions)) {
   (report.events[brand] ??= []).push(...rows);
  }
 }
-const companies={domestic:['时的科技','沃飞长空','峰飞航空','沃兰特'],overseas:['Joby','Archer','Vertical','BETA'],others:['亿航智能','齐飞航空','广汽高域','追梦空天','览翌航空','零重力','奇瑞','蓝霄航空','蓝色向量','御风未来','小鹏汇天','亿维特','华羽先翔','倍飞智航','易飞智造','天翎科','尚飞航空','巽飞航空']};
+const companies={domestic:['时的科技','沃飞长空','峰飞航空','沃兰特'],overseas:['Joby','Archer','Vertical','BETA'],others:['亿航智能','齐飞航空','广汽高域','追梦空天','览翌航空','零重力','奇瑞','蓝霄航空','蓝色向量','御风未来','小鹏汇天','亿维特','华羽先翔','倍飞智航','易飞智造','天翎科','尚飞航空','巽飞航空','蜻蜓翼行']};
 const overseasOtherBrands = d => Object.keys(d.events).filter(brand =>
  d.events[brand].some(([date,category])=>!eventIsHidden(sourceKey(brand,date,category))) && !Object.values(companies).some(brands => brands.includes(brand))
 );
@@ -400,7 +400,7 @@ function reports(){
    const attachments=monitoringReports[key]||[];
    return '<section class="history-row"><div class="history-month"><h3>'+label+'</h3>'+
     '<div class="report-actions">'+btn('查看月报','report-month',m,'button report-view')+
-    (m==='12'?'':reportPdfLink('下载月报 PDF',key+'.pdf?v='+(m==='11'?'november-stats':'month-end-pdf'),'button upload-button report-download',key+'-舆情月报.pdf'))+'</div></div>'+
+    reportPdfLink('下载月报 PDF',key+'.pdf?v='+(['11','12'].includes(m)?'december-07':'month-end-pdf'),'button upload-button report-download',key+'-舆情月报.pdf')+'</div></div>'+
     '<details class="monitoring-archive"><summary>新浪舆情通原始报告</summary>'+
     (attachments.length?'<ul>'+attachments.map(([brand,slug])=>{
      const path='yqt/'+key+'/'+slug+'.pdf'+(m==='11'?'?v=november-stats':'');

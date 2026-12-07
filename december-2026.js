@@ -66,7 +66,9 @@ const december2026 = (() => {
         "https://www.huaihua.gov.cn/huaihua/c101112/202612/f841310b83ab4e90965614f7b4151760.shtml"
       ]
     ],
-    "details": []
+    "details": [
+      "推介会在北京举办，面向低空产业企业和机构介绍怀化可供对接的应用场景及产业配套。"
+    ]
   },
   {
     "id": "dec-yuhang-matchmaking",
@@ -89,57 +91,8 @@ const december2026 = (() => {
         "https://www.evtol.bj.cn/news/571.html"
       ]
     ],
-    "details": []
-  },
-  {
-    "id": "dec-zhuhai-airshow-preview",
-    "scope": "国内",
-    "date": "12.04",
-    "category": "展会预告",
-    "region": "中国",
-    "topic": "展会预告",
-    "title": "珠海航展展前盘点：载人 eVTOL 集中在 12 号馆",
-    "summary": "第十六届中国航展将于 12 月 7–13 日举行。公开展位资料列出峰飞航空、沃飞长空、齐飞航空、览翌航空、天翎科、沃兰特、小鹏汇天、华羽先翔等企业。零重力、尚飞航空、巽飞航空和易飞智造已有可核的参展预告。",
-    "sources": [
-      [
-        "低小空",
-        "参展商名录与展位",
-        "https://dixiaokong.cn/airshow-2026"
-      ],
-      [
-        "科技区角",
-        "12 号馆展位梳理",
-        "https://m.x-techcon.com/article/212528.html"
-      ],
-      [
-        "天空之家",
-        "12 月 4 日展前报道",
-        "https://skyfamily.com.cn/news/2/5025.html"
-      ],
-      [
-        "零重力",
-        "企业预告",
-        "https://lzlair.com/news/172.html"
-      ],
-      [
-        "尚飞航空／自动化网",
-        "企业预告转载",
-        "https://www.zidonghua.com.cn/CECTF/ShowInME/423431.html"
-      ],
-      [
-        "人民网四川频道",
-        "巽飞航空参展预告",
-        "https://sc.people.com.cn/n2/2026/1201/c345167-41766786.html"
-      ],
-      [
-        "IT之家",
-        "易飞智造展品预告",
-        "https://www.ithome.com/1/033/353.htm"
-      ]
-    ],
     "details": [
-      "12 号馆已核展位：峰飞航空 H12W1、沃飞长空 H12E15、齐飞航空 H12E16、览翌航空 H12E17、天翎科 H12E18、零重力 H12W5、易飞智造 H12W6。公开展位资料另列沃兰特、小鹏汇天、华羽先翔和联合飞机。尚飞航空在 13 号馆 H13E2。",
-      "已有展品预告：尚飞航空拟静态展示 TX1000 等重载无人运输装备，巽飞航空拟展示全尺寸“文鳐”WY1600 验证机，易飞智造 11 月 27 日预告将携六座 EF20 参展。其他列名企业的展品、首发及动态演示安排待进一步核实。"
+      "活动以供需对接为主，现场展示区包含城市治理、应急救援和物流投送等场景。"
     ]
   },
   {
@@ -230,8 +183,8 @@ const december2026 = (() => {
     "category": "品牌传播",
     "region": "中国",
     "topic": "品牌传播",
-    "title": "零重力发布珠海航展参展预告",
-    "summary": "零重力发布第十六届中国航展邀请，展位位于 12 号馆 H12W5。",
+    "title": "零重力将在珠海航展 12 号馆参展",
+    "summary": "零重力将参加第十六届中国航展，展位位于 12 号馆 H12W5。",
     "sources": [
       [
         "零重力",
@@ -244,7 +197,9 @@ const december2026 = (() => {
         "https://dixiaokong.cn/airshow-2026"
       ]
     ],
-    "details": []
+    "details": [
+      "零重力是国内 eVTOL 研制商，本届航展在珠海金湾主展区设置专门的 eVTOL 展馆。"
+    ]
   },
   {
     "id": "dec-shangfei-zhuhai",
@@ -253,7 +208,7 @@ const december2026 = (() => {
     "category": "品牌传播",
     "region": "中国",
     "topic": "品牌传播",
-    "title": "尚飞航空预告在珠海航展展示 TX1000 重载无人机",
+    "title": "尚飞航空拟在珠海航展展示 TX1000 重载运输装备",
     "summary": "尚飞航空公布参展计划，拟在 13 号馆 H13E2 静态展示 TX1000 等重载无人运输装备。",
     "sources": [
       [
@@ -267,7 +222,9 @@ const december2026 = (() => {
         "https://dixiaokong.cn/airshow-2026"
       ]
     ],
-    "details": []
+    "details": [
+      "本届航展设主展区及专题展区，尚飞展位在金湾主展区。参展预告安排的是静态展示。"
+    ]
   },
   {
     "id": "dec-xunfei-zhuhai",
@@ -290,7 +247,9 @@ const december2026 = (() => {
         "https://news.ifeng.com/c/8yYRBQjqw0a"
       ]
     ],
-    "details": []
+    "details": [
+      "巽飞航空是成都 eVTOL 研制商，WY1600 的应急医疗方案包括医护人员和担架病员的舱内布置。"
+    ]
   },
   {
     "id": "dec-archer-midwest-zee",
@@ -308,26 +267,513 @@ const december2026 = (() => {
         "https://www.investors.archer.com/news/news-details/2026/Midwest-ATC-to-Arm-Its-Air-Traffic-Controllers-with-Enhanced-Airspace-Intelligence-Powered-by-Archers-ZEE-AI-Model/default.aspx"
       ]
     ],
-    "details": []
+    "details": [
+      "Midwest ATC 是美国的空中交通管制服务商。ZEE 拟用于为管制员检索历史通信和训练提供辅助。"
+    ]
   },
   {
-    "id": "dec-inflync-bangkok-forum",
-    "scope": "天翎科",
-    "date": "11.30",
-    "category": "海外进展",
-    "region": "泰国",
-    "topic": "跨月补录",
-    "title": "天翎科联合创始人列入曼谷先进空中交通论坛议程",
-    "summary": "曼谷论坛周首日议程列出天翎科联合创始人兼首席营销官 Louise Lu，拟参加先进空中交通圆桌。该议程为追踪天翎科在东南亚的行业交流提供了线索。",
+    "id": "dec-shunde-verification-fund",
+    "scope": "国内",
+    "date": "12.04",
+    "category": "产业基础设施",
+    "region": "中国",
+    "topic": "产业基础设施",
+    "title": "顺德启动低空适航验证产业培育基金",
+    "summary": "三批产业项目集中签约，总投资 6 亿元。顺德超低空飞行器适航验证产业园同步启动产业培育基金。",
     "sources": [
       [
-        "NexAvian",
-        "主办方公开议程",
-        "https://nexavian.com/apac-aam-dialogue-bangkok-2026"
+        "佛山市人民政府",
+        "政务报道",
+        "https://www.foshan.gov.cn/zwgk/zwdt/wqdt/sdq/content/post_7367358.html"
+      ],
+      [
+        "21世纪经济报道",
+        "现场报道",
+        "https://m.21jingji.com/article/20261204/herald/39fe6c888cf3f3c0bac9b357d8a2d4dc.html"
       ]
     ],
     "details": [
-      "11 月 30 日的 APAC AAM Dialogue 是曼谷论坛周活动，按实际日期跨月补录。公开议程可核，实际出席及当地项目进展待企业或会后披露确认。"
+      "产业园 7 月揭牌，规划飞行跑道、机库、适航验证和研发制造等功能。此次披露的 6 亿元为集中签约项目总投资。"
+    ]
+  },
+  {
+    "id": "dec-cafuc-flight-test-training",
+    "scope": "国内",
+    "date": "12.03",
+    "category": "产业基础设施",
+    "region": "中国",
+    "topic": "产业基础设施",
+    "title": "中飞院将载人 eVTOL 试飞纳入试飞人才培养和验证布局",
+    "summary": "中国民用航空飞行学院在 2026 大学校长论坛介绍，以民航试飞学院为平台，推进试飞人才培养、试验验证和标准研究。",
+    "sources": [
+      [
+        "人民网四川频道",
+        "论坛报道",
+        "https://sc.people.com.cn/n2/2026/1203/c345167-41769078.html"
+      ]
+    ],
+    "details": [
+      "中飞院已于 2025 年 4 月开展首期 eVTOL 试飞员培训。课程涉及理论、实操、报告和考核，学院拟利用现有机场与训练体系继续推进。"
+    ]
+  },
+  {
+    "id": "dec-ehang-vt35-bangkok",
+    "scope": "亿航智能",
+    "date": "12.01–12.03",
+    "category": "品牌传播",
+    "region": "泰国",
+    "topic": "品牌传播",
+    "title": "亿航 VT35 在曼谷首次海外公开展示",
+    "summary": "亿航在国际民航组织先进空中交通研讨会静态展示 VT35 长航程无人驾驶载人航空器，同时展出 EH216-S 和 EH216-L。",
+    "sources": [
+      [
+        "亿航智能",
+        "活动回顾及现场图片",
+        "https://www.ehang.com/cn/news/1422.html"
+      ],
+      [
+        "国际民航组织",
+        "会议议程",
+        "https://www.icao.int/events/second-advanced-air-mobility-symposium-aam-2026"
+      ]
+    ],
+    "details": [
+      "VT35 是亿航面向城际出行的复合翼机型。第二届先进空中交通研讨会由国际民航组织在曼谷举办。"
+    ]
+  },
+  {
+    "id": "dec-ehang-eh216-bangkok",
+    "scope": "亿航智能",
+    "date": "12.02",
+    "category": "试飞进展",
+    "region": "泰国",
+    "topic": "试飞进展",
+    "title": "亿航 EH216-S 在曼谷先进空中交通研讨会演示飞行",
+    "summary": "EH216-S 在会场进行飞行演示，国际民航组织理事会主席和泰国副总理兼交通部长现场观摩。",
+    "sources": [
+      [
+        "亿航智能",
+        "活动回顾及现场图片",
+        "https://www.ehang.com/cn/news/1422.html"
+      ],
+      [
+        "国际民航组织",
+        "会议议程",
+        "https://www.icao.int/events/second-advanced-air-mobility-symposium-aam-2026"
+      ]
+    ],
+    "details": [
+      "现场飞行使用 EH216-S。VT35 在同届会议参加静态展示。"
+    ]
+  },
+  {
+    "id": "dec-ehang-alaire-spain",
+    "scope": "亿航智能",
+    "date": "12.03",
+    "category": "试飞进展",
+    "region": "西班牙",
+    "topic": "试飞进展",
+    "title": "亿航 EH216-S 在西班牙参加空中应急撤离演练",
+    "summary": "瓦伦西亚理工大学在利里亚模拟工业火灾，使用 EH216-S 演练空中撤离伤员，并测试与其他无人机协同。",
+    "sources": [
+      [
+        "瓦伦西亚理工大学",
+        "项目方活动报道",
+        "https://www.upv.es/noticias-upv/noticia-16203-la-upv-ensaya-es.html"
+      ],
+      [
+        "亿航智能",
+        "12 月 6 日披露及现场照片",
+        "https://www.ehang.com/cn/news/1426.html"
+      ],
+      [
+        "Cadena SER",
+        "当地现场报道",
+        "https://cadenaser.com/comunitat-valenciana/2026/12/03/la-upv-ensaya-por-primera-vez-el-uso-de-un-aerotaxi-en-emergencias-radio-valencia/?outputType=amp"
+      ]
+    ],
+    "details": [
+      "ALAIRE 由瓦伦西亚理工大学的无人机系统研究团队协调，研究如何把不同无人航空器接入欧洲 U-space 低空空域管理体系。演练还包括寻找热源、通知公众与运送物资。"
+    ]
+  },
+  {
+    "id": "dec-skydrive-lodd-mou",
+    "scope": "SkyDrive",
+    "date": "12.01–12.03",
+    "category": "订单与合作",
+    "region": "日本／阿联酋",
+    "topic": "订单与合作",
+    "title": "SkyDrive 与 LODD 签署备忘录，探索日本和阿联酋客货运市场",
+    "summary": "双方在曼谷签署备忘录，以 SkyDrive 的客运 SD-05 和 LODD 的货运 Hili 为基础，评估两地应用与商业合作机会。",
+    "sources": [
+      [
+        "SkyDrive",
+        "12 月 4 日联合公告及签约图片",
+        "https://skydrive.co.jp/en/news/73380/"
+      ]
+    ],
+    "details": [
+      "SkyDrive 是日本 eVTOL 研制商。LODD Autonomous 总部位于阿联酋阿布扎比，研制用于货运的无人驾驶混合电动垂直起降航空器。合作现处于市场及应用评估阶段。"
+    ]
+  },
+  {
+    "id": "dec-skydrive-dusit-mou",
+    "scope": "SkyDrive",
+    "date": "12.02",
+    "category": "订单与合作",
+    "region": "泰国",
+    "topic": "订单与合作",
+    "title": "SkyDrive 与都喜酒店集团签署备忘录，研究泰国文旅接驳",
+    "summary": "双方拟研究酒店、度假区与其他旅游目的地之间的空中通达性，并评估起降点条件、客户需求和运营可行性。",
+    "sources": [
+      [
+        "SkyDrive",
+        "12 月 4 日公告及 12 月 2 日签约图片",
+        "https://skydrive.co.jp/en/news/73392/"
+      ]
+    ],
+    "details": [
+      "双方 12 月 2 日在曼谷签约。此次研究与 SkyDrive 和曼谷航空的苏梅岛航线研究并行。"
+    ]
+  },
+  {
+    "id": "dec-skydrive-miami-lois",
+    "scope": "SkyDrive",
+    "date": "12.04",
+    "category": "海外进展",
+    "region": "美国",
+    "topic": "海外进展",
+    "title": "SkyDrive 与迈阿密地区三家运营商签署合作意向书",
+    "summary": "三家运营商拟以佛罗里达州布劳沃德县机场为基地，研究使用 SD-05 执行观光飞行，具体运行有待机场和 FAA 批准。",
+    "sources": [
+      [
+        "SkyDrive",
+        "企业公告",
+        "https://skydrive.co.jp/en/news/73423/"
+      ]
+    ],
+    "details": [
+      "合作方 EnvySky、MAKO Global 和 Wave Helicopters 均为迈阿密地区航空运营商。合作文件为意向书，拟在当地机场探索停放、补能和维护保障。"
+    ]
+  },
+  {
+    "id": "dec-lodd-hili-doa",
+    "scope": "LODD Autonomous",
+    "date": "12.03",
+    "category": "适航与技术",
+    "region": "阿联酋",
+    "topic": "适航与技术",
+    "title": "阿联酋民航总局批准 LODD 的航空器设计组织资质",
+    "summary": "该批准认可 LODD 的设计能力及管理流程，支持其在批准范围内开展 Hili 货运航空器的设计工作。",
+    "sources": [
+      [
+        "LODD Autonomous",
+        "企业披露",
+        "https://ae.linkedin.com/posts/lodd-autonomous_we-are-proud-to-announce-that-we-have-received-activity-7534178629833056256-KguX"
+      ],
+      [
+        "Khaleej Times",
+        "当地媒体报道",
+        "https://www.khaleejtimes.com/business/lodd-becomes-first-uae-company-to-secure-approval-to-design-complete-aircraft"
+      ],
+      [
+        "Aviation Defence Universe",
+        "12 月 3 日企业公告",
+        "https://www.aviation-defence-universe.com/lodd-becomes-first-uae-company-to-receive-gcaa-approval-to-design-a-complete-aircraft/"
+      ]
+    ],
+    "details": [
+      "LODD 是总部位于阿布扎比的航空器研制商，Hili 采用混合电动方案，面向无人货运。此次核发的是设计组织批准（DOA），Hili 的航空器型号审定仍需完成。"
+    ]
+  },
+  {
+    "id": "dec-dragonfly-shunde-base",
+    "scope": "蜻蜓翼行",
+    "date": "12.04",
+    "category": "订单与合作",
+    "region": "中国",
+    "topic": "订单与合作",
+    "title": "蜻蜓翼行签约在顺德建设华南飞行基地",
+    "summary": "华南飞行基地项目拟布局大湾区研发、试飞与适航验证、场景应用及培训。",
+    "sources": [
+      [
+        "佛山市人民政府",
+        "政务报道",
+        "https://www.foshan.gov.cn/zwgk/zwdt/wqdt/sdq/content/post_7367358.html"
+      ],
+      [
+        "21世纪经济报道",
+        "现场报道",
+        "https://m.21jingji.com/article/20261204/herald/39fe6c888cf3f3c0bac9b357d8a2d4dc.html"
+      ]
+    ],
+    "details": [
+      "蜻蜓翼行以全倾转构型 eVTOL 为核心业务。这次签约为基地建设及试飞资源布局，签约活动同期还启动了顺德适航验证产业培育基金。"
+    ]
+  },
+  {
+    "id": "dec-govy-aircab-zhuhai",
+    "scope": "广汽高域",
+    "date": "12.06",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "广汽高域 GAC-A6 列入珠海航展飞行演示计划",
+    "summary": "GOVY AirCab（GAC-A6）拟在莲洲展区展示起降和绕场飞行，演示计划于 12 月 6 日公开。",
+    "sources": [
+      [
+        "广州日报",
+        "航展前瞻",
+        "https://huacheng.gz-cmc.com/pages/2026/12/06/99b510d5891841d9819b19e00557c8e7.html"
+      ],
+      [
+        "高域科技",
+        "机型资料",
+        "https://www.govyair.com/cn/"
+      ]
+    ],
+    "details": [
+      "GAC-A6 是高域的多旋翼载人 eVTOL。莲洲与金湾主展区分开安排，莲洲展区同时设置动态演示、室内及室外展示。"
+    ]
+  },
+  {
+    "id": "dec-autoflight-zhuhai-booth",
+    "scope": "峰飞航空",
+    "date": "12.07",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "峰飞航空列入珠海航展 12 号馆展商名录",
+    "summary": "本届中国航展的展位资料列有峰飞航空，展位位于 12 号馆 H12W1。",
+    "sources": [
+      [
+        "低小空",
+        "展商名录与展位",
+        "https://dixiaokong.cn/airshow-2026"
+      ],
+      [
+        "科技区角",
+        "展位图梳理",
+        "https://m.x-techcon.com/article/212528.html"
+      ],
+      [
+        "中国航展集团",
+        "航展日期",
+        "https://www.airshow.com.cn/category_1205/index.aspx"
+      ]
+    ],
+    "details": [
+      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。"
+    ]
+  },
+  {
+    "id": "dec-aerofugia-zhuhai-booth",
+    "scope": "沃飞长空",
+    "date": "12.07",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "沃飞长空列入珠海航展 12 号馆展商名录",
+    "summary": "本届中国航展的展位资料列有沃飞长空，展位位于 12 号馆 H12E15。",
+    "sources": [
+      [
+        "低小空",
+        "展商名录与展位",
+        "https://dixiaokong.cn/airshow-2026"
+      ],
+      [
+        "科技区角",
+        "展位图梳理",
+        "https://m.x-techcon.com/article/212528.html"
+      ],
+      [
+        "中国航展集团",
+        "航展日期",
+        "https://www.airshow.com.cn/category_1205/index.aspx"
+      ]
+    ],
+    "details": [
+      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。"
+    ]
+  },
+  {
+    "id": "dec-qifei-zhuhai-booth",
+    "scope": "齐飞航空",
+    "date": "12.07",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "齐飞航空列入珠海航展 12 号馆展商名录",
+    "summary": "本届中国航展的展位资料列有齐飞航空，展位位于 12 号馆 H12E16。",
+    "sources": [
+      [
+        "低小空",
+        "展商名录与展位",
+        "https://dixiaokong.cn/airshow-2026"
+      ],
+      [
+        "科技区角",
+        "展位图梳理",
+        "https://m.x-techcon.com/article/212528.html"
+      ],
+      [
+        "中国航展集团",
+        "航展日期",
+        "https://www.airshow.com.cn/category_1205/index.aspx"
+      ]
+    ],
+    "details": [
+      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。"
+    ]
+  },
+  {
+    "id": "dec-lanyy-zhuhai-booth",
+    "scope": "览翌航空",
+    "date": "12.07",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "览翌航空列入珠海航展 12 号馆展商名录",
+    "summary": "本届中国航展的展位资料列有览翌航空，展位位于 12 号馆 H12E17。",
+    "sources": [
+      [
+        "低小空",
+        "展商名录与展位",
+        "https://dixiaokong.cn/airshow-2026"
+      ],
+      [
+        "科技区角",
+        "展位图梳理",
+        "https://m.x-techcon.com/article/212528.html"
+      ],
+      [
+        "中国航展集团",
+        "航展日期",
+        "https://www.airshow.com.cn/category_1205/index.aspx"
+      ]
+    ],
+    "details": [
+      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。"
+    ]
+  },
+  {
+    "id": "dec-inflync-zhuhai-booth",
+    "scope": "天翎科",
+    "date": "12.07",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "天翎科列入珠海航展 12 号馆展商名录",
+    "summary": "本届中国航展的展位资料列有天翎科，展位位于 12 号馆 H12E18。",
+    "sources": [
+      [
+        "低小空",
+        "展商名录与展位",
+        "https://dixiaokong.cn/airshow-2026"
+      ],
+      [
+        "科技区角",
+        "展位图梳理",
+        "https://m.x-techcon.com/article/212528.html"
+      ],
+      [
+        "中国航展集团",
+        "航展日期",
+        "https://www.airshow.com.cn/category_1205/index.aspx"
+      ]
+    ],
+    "details": [
+      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。"
+    ]
+  },
+  {
+    "id": "dec-volant-zhuhai-booth",
+    "scope": "沃兰特",
+    "date": "12.07",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "沃兰特列入珠海航展 12 号馆展商名录",
+    "summary": "本届中国航展的展位资料列有沃兰特，展位位于 12 号馆。",
+    "sources": [
+      [
+        "低小空",
+        "展商名录与展位",
+        "https://dixiaokong.cn/airshow-2026"
+      ],
+      [
+        "科技区角",
+        "展位图梳理",
+        "https://m.x-techcon.com/article/212528.html"
+      ],
+      [
+        "中国航展集团",
+        "航展日期",
+        "https://www.airshow.com.cn/category_1205/index.aspx"
+      ]
+    ],
+    "details": [
+      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。"
+    ]
+  },
+  {
+    "id": "dec-aridge-zhuhai-booth",
+    "scope": "小鹏汇天",
+    "date": "12.07",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "小鹏汇天列入珠海航展 12 号馆展商名录",
+    "summary": "本届中国航展的展位资料列有小鹏汇天，展位位于 12 号馆。",
+    "sources": [
+      [
+        "低小空",
+        "展商名录与展位",
+        "https://dixiaokong.cn/airshow-2026"
+      ],
+      [
+        "科技区角",
+        "展位图梳理",
+        "https://m.x-techcon.com/article/212528.html"
+      ],
+      [
+        "中国航展集团",
+        "航展日期",
+        "https://www.airshow.com.cn/category_1205/index.aspx"
+      ]
+    ],
+    "details": [
+      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。"
+    ]
+  },
+  {
+    "id": "dec-huayu-zhuhai-booth",
+    "scope": "华羽先翔",
+    "date": "12.07",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "华羽先翔列入珠海航展 12 号馆展商名录",
+    "summary": "本届中国航展的展位资料列有华羽先翔，展位位于 12 号馆。",
+    "sources": [
+      [
+        "低小空",
+        "展商名录与展位",
+        "https://dixiaokong.cn/airshow-2026"
+      ],
+      [
+        "科技区角",
+        "展位图梳理",
+        "https://m.x-techcon.com/article/212528.html"
+      ],
+      [
+        "中国航展集团",
+        "航展日期",
+        "https://www.airshow.com.cn/category_1205/index.aspx"
+      ]
+    ],
+    "details": [
+      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。"
     ]
   }
 ];
@@ -345,12 +791,106 @@ const december2026 = (() => {
   if(scope==='国内'||scope==='国际') industry.push([date,scope,category,copy,label,url]);
   else (events[scope]??=[]).push([date,category,copy,label,url]);
  }
- const highlightIds=['dec-icao-bangkok','dec-chengdu-scenes','dec-zhuhai-airshow-preview','dec-aridge-bali-garuda','dec-skydrive-samui','dec-volant-piloted-circuit'];
+ const highlightIds=["dec-icao-bangkok", "dec-lodd-hili-doa", "dec-chengdu-scenes", "dec-shunde-verification-fund", "dec-aridge-bali-garuda", "dec-skydrive-samui", "dec-ehang-vt35-bangkok", "dec-volant-piloted-circuit"];
+ const voiceMentions=[
+  [
+    "时的科技",
+    "在 E20 安全设计专题中作为单一研究对象，文章讨论飞控冗余、动力和电池配置以及工程验证。",
+    [
+      [
+        "挖贝网｜E20 安全设计专题",
+        "https://www.wabei.cn/Home/APPNews/370537"
+      ]
+    ]
+  ],
+  [
+    "沃飞长空",
+    "在珠海航展前瞻中以 12 号馆整机展商身份被提及，报道聚焦参展企业和场馆分布。",
+    [
+      [
+        "科技区角｜航展前瞻",
+        "https://m.x-techcon.com/article/212528.html"
+      ],
+      [
+        "天空之家｜展位梳理",
+        "https://skyfamily.com.cn/news/2/5025.html"
+      ]
+    ]
+  ],
+  [
+    "峰飞航空",
+    "在珠海航展前瞻中作为 12 号馆整机展商被提及，报道用峰飞等企业的展位面积比较参展布局。",
+    [
+      [
+        "天空之家｜展位梳理",
+        "https://skyfamily.com.cn/news/2/5025.html"
+      ]
+    ]
+  ],
+  [
+    "沃兰特",
+    "自贡网和上海证券报围绕 VE25-100 有人驾驶五边航线试飞单独成稿。航展前瞻则将沃兰特列入 12 号馆参展阵容。",
+    [
+      [
+        "自贡网｜自贡五边航线试飞",
+        "https://www.zgm.cn/content/6b0eb5d4076e1"
+      ],
+      [
+        "上海证券报｜试飞进展",
+        "https://finance.eastmoney.com/a/202612023945623882.html"
+      ],
+      [
+        "天空之家｜展位梳理",
+        "https://skyfamily.com.cn/news/2/5025.html"
+      ]
+    ]
+  ]
+];
+ const media=[
+  [
+    "沃飞长空",
+    [
+      [
+        "天空之家｜珠海航展展位梳理",
+        "https://skyfamily.com.cn/news/2/5025.html"
+      ]
+    ],
+    "珠海航展前瞻将沃飞长空列为 12 号馆参展企业，讨论的重点是场馆布置与展位规模。"
+  ],
+  [
+    "峰飞航空",
+    [
+      [
+        "天空之家｜珠海航展展位梳理",
+        "https://skyfamily.com.cn/news/2/5025.html"
+      ]
+    ],
+    "珠海航展前瞻按公开展位图比较参展布局，峰飞航空被列为 12 号馆大展位之一。"
+  ],
+  [
+    "沃兰特",
+    [
+      [
+        "自贡网｜五边航线试飞",
+        "https://www.zgm.cn/content/6b0eb5d4076e1"
+      ],
+      [
+        "上海证券报｜试飞进展",
+        "https://finance.eastmoney.com/a/202612023945623882.html"
+      ],
+      [
+        "天空之家｜珠海航展展位梳理",
+        "https://skyfamily.com.cn/news/2/5025.html"
+      ]
+    ],
+    "自贡本地媒体及财经媒体聚焦 VE25-100 的试飞进展，航展前瞻另提及沃兰特展位。"
+  ]
+];
  const highlights=highlightIds.map(id=>detailedEvents.find(event=>event.id===id));
  return {
-  report:{cutoff:'截至 12.04 11:20（北京时间）',metrics:[],summaries:[],industry,events,stats:[]},
-  media:[],social:[],eventSources,detailBySource,detailedEvents,
-  edition:{period:'2026 年 12 月 · 截至 12.04 11:20（北京时间）',photo:'december-icao-bangkok.webp',photoAlt:'ICAO 2026 曼谷先进空中交通研讨会官方海报',photoCredit:'国际民航组织',photoUrl:detailedEvents[0].sources[1][2],events:highlights},
-  judgment:{headline:'汇天在印尼完成飞行演示，珠海航展开幕在即',regions:[['海外','ICAO 曼谷会议提出协调监管与空域运行。汇天在巴厘岛飞行并签署合作备忘录，SkyDrive 正研究苏梅岛接驳和观光航线。'],['国内','成都发布涵盖低空经济的应用场景清单。沃兰特在自贡完成有人驾驶全转换五边飞行，多家 eVTOL 企业陆续披露珠海航展参展安排。']]}
+  report:{cutoff:'截至12月7日',metrics:[],summaries:[],industry,events,stats:[],voiceMentions},
+  media,social:[],eventSources,detailBySource,detailedEvents,
+  edition:{period:'2026 年 12 月 · 截至12月7日',photo:'december-icao-bangkok.webp',photoAlt:'ICAO 2026 曼谷先进空中交通研讨会官方海报',photoCredit:'国际民航组织',photoUrl:detailedEvents[0].sources[1][2],events:highlights},
+  judgment:{headline:'海外验证转向接驳和应急，国内补齐试飞保障',regions:[['海外','曼谷会议讨论监管协同。汇天在巴厘岛完成演示并与印尼鹰航签约，亿航在泰国静态展出 VT35，在西班牙参加应急撤离演练。'],['国内','成都开放应用场景，顺德启动适航验证产业培育基金。沃兰特完成有人驾驶全转换五边航线飞行。']]}
  };
 })();

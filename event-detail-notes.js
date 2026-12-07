@@ -195,3 +195,44 @@ const eventOrganizationProfiles = {
  '2026-11|SkyDrive|11.17|海外进展':['skyDrive','goldCoastHelitours'],
  '2026-11|Ascendance|11.19|适航与技术':['ascendance']
 };
+
+Object.assign(organizationProfiles, {
+  "decGaruda": [
+    "Garuda Indonesia（印尼鹰航）",
+    "印度尼西亚载旗航空公司。这次与汇天签署备忘录，负责共同探索印尼及周边市场的应用场景。",
+    "https://www.caixin.com/2026-12-03/102511479.html"
+  ],
+  "decLodd": [
+    "LODD Autonomous",
+    "总部位于阿联酋阿布扎比，研制面向物流运输的无人航空器。Hili 是其混合电动垂直起降货运机型。",
+    "https://skydrive.co.jp/en/news/73380/"
+  ],
+  "decDusit": [
+    "Dusit International（都喜国际）",
+    "泰国酒店集团。双方将把酒店和度假区的旅客接驳需求纳入 eVTOL 可行性研究。",
+    "https://skydrive.co.jp/en/news/73392/"
+  ],
+  "decUpv": [
+    "瓦伦西亚理工大学（UPV）",
+    "西班牙公立大学，其无人机系统研究团队负责协调 ALAIRE 项目的飞行验证。",
+    "https://www.upv.es/noticias-upv/noticia-16203-la-upv-ensaya-es.html"
+  ]
+});
+
+Object.assign(eventOrganizationProfiles, {
+  "2026-12|小鹏汇天|12.03|海外进展": [
+    "decGaruda"
+  ],
+  "2026-12|SkyDrive|12.01–12.03|订单与合作": [
+    "decLodd"
+  ],
+  "2026-12|SkyDrive|12.02|订单与合作": [
+    "decDusit"
+  ],
+  "2026-12|LODD Autonomous|12.03|适航与技术": [
+    "decLodd"
+  ],
+  "2026-12|亿航智能|12.03|试飞进展": [
+    "decUpv"
+  ]
+});

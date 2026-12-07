@@ -391,3 +391,46 @@ Object.assign(eventPhotos, {
   "article": "https://www.36kr.com/p/4087446248831617"
  }
 });
+
+Object.assign(eventPhotos, {
+  "2026-12|小鹏汇天|12.03|海外进展": {
+    "file": "event-photos/december-aridge-bali.webp",
+    "alt": "小鹏汇天在巴厘岛展示飞行",
+    "article": "https://www.antarafoto.com/view/2921303/demonstration-of-evtol-aircraft"
+  },
+  "2026-12|沃兰特|12.01|试飞进展": {
+    "file": "event-photos/december-volant-piloted-circuit.webp",
+    "alt": "沃兰特 VE25-100 在自贡试飞",
+    "article": "https://www.zgm.cn/content/6b0eb5d4076e1"
+  },
+  "2026-12|亿航智能|12.01–12.03|品牌传播": {
+    "file": "event-photos/december-ehang-vt35-bangkok.webp",
+    "alt": "亿航 VT35 在曼谷研讨会静态展示",
+    "article": "https://www.ehang.com/cn/news/1422.html"
+  },
+  "2026-12|亿航智能|12.02|试飞进展": {
+    "file": "event-photos/december-ehang-eh216-bangkok.webp",
+    "alt": "EH216-S 曼谷演示的现场观摩",
+    "article": "https://www.ehang.com/cn/news/1422.html"
+  },
+  "2026-12|亿航智能|12.03|试飞进展": {
+    "file": "event-photos/december-ehang-alaire-spain.webp",
+    "alt": "亿航参与西班牙 ALAIRE 演练",
+    "article": "https://www.ehang.com/news/1427.html"
+  },
+  "2026-12|SkyDrive|12.01–12.03|订单与合作": {
+    "file": "event-photos/december-skydrive-lodd.webp",
+    "alt": "SkyDrive 与 LODD 在曼谷签署备忘录",
+    "article": "https://skydrive.co.jp/en/news/73380/"
+  },
+  "2026-12|SkyDrive|12.02|订单与合作": {
+    "file": "event-photos/december-skydrive-dusit.webp",
+    "alt": "SkyDrive 与都喜集团签约合影",
+    "article": "https://skydrive.co.jp/en/news/73392/"
+  },
+  "2026-12|LODD Autonomous|12.03|适航与技术": {
+    "file": "event-photos/december-lodd-hili.webp",
+    "alt": "LODD Hili 航空器资料图",
+    "article": "https://gulfnews.com/business/aviation/uaes-homegrown-cargo-drone-moves-closer-to-take-off-as-lodd-secures-key-aviation-approval-1.500771171"
+  }
+});
