@@ -51,51 +51,6 @@ const december2026 = (() => {
     "details": []
   },
   {
-    "id": "dec-huaihua-promotion",
-    "scope": "国内",
-    "date": "12.01",
-    "category": "招商推介",
-    "region": "中国",
-    "topic": "招商推介",
-    "title": "怀化在北京举行低空经济产业招商推介会",
-    "summary": "怀化市城发集团介绍当地应用场景和产业配套，近 30 家企业和机构代表参加。",
-    "sources": [
-      [
-        "怀化市人民政府",
-        "政府门户报道",
-        "https://www.huaihua.gov.cn/huaihua/c101112/202612/f841310b83ab4e90965614f7b4151760.shtml"
-      ]
-    ],
-    "details": [
-      "推介会在北京举办，面向低空产业企业和机构介绍怀化可供对接的应用场景及产业配套。"
-    ]
-  },
-  {
-    "id": "dec-yuhang-matchmaking",
-    "scope": "国内",
-    "date": "12.01–12.02",
-    "category": "产业活动",
-    "region": "中国",
-    "topic": "产业活动",
-    "title": "杭州余杭举办民用无人机供需对接活动",
-    "summary": "无人机企业现场展示巡检、救援和物流投送等应用，天目山实验室与多家机构签署合作。",
-    "sources": [
-      [
-        "余杭发布",
-        "媒体转载",
-        "https://www.gkzhan.com/news/detail/198142.html"
-      ],
-      [
-        "北创大为低空经济",
-        "行业报道",
-        "https://www.evtol.bj.cn/news/571.html"
-      ]
-    ],
-    "details": [
-      "活动以供需对接为主，现场展示区包含城市治理、应急救援和物流投送等场景。"
-    ]
-  },
-  {
     "id": "dec-aridge-bali-garuda",
     "scope": "小鹏汇天",
     "date": "12.03",
@@ -791,7 +746,7 @@ const december2026 = (() => {
   if(scope==='国内'||scope==='国际') industry.push([date,scope,category,copy,label,url]);
   else (events[scope]??=[]).push([date,category,copy,label,url]);
  }
- const highlightIds=["dec-icao-bangkok", "dec-lodd-hili-doa", "dec-chengdu-scenes", "dec-shunde-verification-fund", "dec-aridge-bali-garuda", "dec-skydrive-samui", "dec-ehang-vt35-bangkok", "dec-volant-piloted-circuit"];
+ const highlightIds=["dec-icao-bangkok", "dec-chengdu-scenes", "dec-shunde-verification-fund", "dec-aridge-bali-garuda", "dec-skydrive-samui", "dec-ehang-vt35-bangkok", "dec-volant-piloted-circuit"];
  const voiceMentions=[
   [
     "时的科技",
@@ -891,6 +846,6 @@ const december2026 = (() => {
   report:{cutoff:'截至12月7日',metrics:[],summaries:[],industry,events,stats:[],voiceMentions},
   media,social:[],eventSources,detailBySource,detailedEvents,
   edition:{period:'2026 年 12 月 · 截至12月7日',photo:'december-icao-bangkok.webp',photoAlt:'ICAO 2026 曼谷先进空中交通研讨会官方海报',photoCredit:'国际民航组织',photoUrl:detailedEvents[0].sources[1][2],events:highlights},
-  judgment:{headline:'海外验证转向接驳和应急，国内补齐试飞保障',regions:[['海外','曼谷会议讨论监管协同。汇天在巴厘岛完成演示并与印尼鹰航签约，亿航在泰国静态展出 VT35，在西班牙参加应急撤离演练。'],['国内','成都开放应用场景，顺德启动适航验证产业培育基金。沃兰特完成有人驾驶全转换五边航线飞行。']]}
+  judgment:{headline:'SkyDrive 拓展泰国和阿联酋合作，国内推进试飞验证',regions:[['海外','海外主机厂继续拓展东南亚和中东市场。以日本 SkyDrive 为例，公司在泰国与曼谷航空、都喜国际分别研究机场接驳和文旅应用，并与阿联酋 LODD 签署备忘录，探索日本与阿联酋的客货运市场。中国厂商在东南亚也有新动作，汇天在巴厘岛完成演示并与印尼鹰航签约，亿航在曼谷完成 VT35 海外首次静态展示。'],['国内','成都开放应用场景，顺德启动适航验证产业培育基金。沃兰特完成有人驾驶全转换五边航线飞行。']]}
  };
 })();
