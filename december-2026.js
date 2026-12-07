@@ -846,6 +846,6 @@ const december2026 = (() => {
   report:{cutoff:'截至12月7日',metrics:[],summaries:[],industry,events,stats:[],voiceMentions},
   media,social:[],eventSources,detailBySource,detailedEvents,
   edition:{period:'2026 年 12 月 · 截至12月7日',photo:'december-icao-bangkok.webp',photoAlt:'ICAO 2026 曼谷先进空中交通研讨会官方海报',photoCredit:'国际民航组织',photoUrl:detailedEvents[0].sources[1][2],events:highlights},
-  judgment:{headline:'SkyDrive 拓展泰国和阿联酋合作，国内推进试飞验证',regions:[['海外','海外主机厂继续拓展东南亚和中东市场。以日本 SkyDrive 为例，公司在泰国与曼谷航空、都喜国际分别研究机场接驳和文旅应用，并与阿联酋 LODD 签署备忘录，探索日本与阿联酋的客货运市场。中国厂商在东南亚也有新动作，汇天在巴厘岛完成演示并与印尼鹰航签约，亿航在曼谷完成 VT35 海外首次静态展示。'],['国内','成都开放应用场景，顺德启动适航验证产业培育基金。沃兰特完成有人驾驶全转换五边航线飞行。']]}
+  judgment:{headline:'SkyDrive 拓展泰国和阿联酋合作，国内推进试飞验证',regions:[['海外','SkyDrive 在泰国研究机场接驳与文旅应用，并与阿联酋 LODD 探索客货运合作，推进东南亚和中东布局。'],['国内','珠海航展开幕，12 号馆集中展示 eVTOL。成都开放低空应用场景，顺德启动适航验证产业培育基金，沃兰特完成有人驾驶全转换五边航线试飞。']]}
  };
 })();
