@@ -434,3 +434,16 @@ Object.assign(eventPhotos, {
     "article": "https://gulfnews.com/business/aviation/uaes-homegrown-cargo-drone-moves-closer-to-take-off-as-lodd-secures-key-aviation-approval-1.500771171"
   }
 });
+
+Object.assign(eventPhotos, {
+  "2026-12|SkyDrive|12.03|海外进展": {
+    "file": "event-photos/december-skydrive-samui.webp",
+    "alt": "SkyDrive 与曼谷航空在 ICAO 先进空中交通研讨会现场合影",
+    "article": "https://skydrive.co.jp/en/news/73403/"
+  },
+  "2026-12|SkyDrive|12.04|海外进展": {
+    "file": "event-photos/december-skydrive-miami.webp",
+    "alt": "SkyDrive 迈阿密观光飞行概念示意资料图",
+    "article": "https://skydrive.co.jp/en/news/73423/"
+  }
+});
