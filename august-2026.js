@@ -2,7 +2,7 @@
 
 const august2026 = (() => {
  const items = [
-  ['archer','08.10','Archer','资本与经营','Archer 宣布拟收购 Wisk、SkyGrid 和 Insitu','交易采用股票对价，涉及自主飞行与数字空域管理。','Archer 于 8 月 9 日签署协议，次日披露。本次交易涵盖 Wisk 的自主飞行技术与 SkyGrid 的空域集成能力，波音拟通过交易成为 Archer 的股东。','SEC','https://www.sec.gov/Archives/edgar/data/1824502/000110465926093056/tm2622394d1_8k.htm'],
+  ['archer','08.10','Archer','资本与经营','Archer 宣布拟收购 Wisk、SkyGrid 和 Insitu','交易采用股票对价，涉及自主飞行与数字空域管理。','Archer 于 8 月 9 日签署协议，次日披露。本次交易涵盖 Wisk 的自主飞行技术与 SkyGrid 的空域集成能力，波音拟通过交易成为 Archer 的股东。该笔交易已于 2026 年 12 月 1 日交割，Archer 于 12 月 2 日披露。','SEC','https://www.sec.gov/Archives/edgar/data/1824502/000110465926093056/tm2622394d1_8k.htm'],
   ['joby','08.11','Joby','资本与经营','Joby 宣布拟以约 5 亿美元收购 Resonant Sciences','Joby 将通过此次交易扩展国防业务。','Resonant Sciences 已为美国国防客户提供技术与制造服务。Joby 在公告中表示，原有电动空中出租车业务继续推进取证及商业化。','Joby','https://www.jobyaviation.com/news/joby-aviation-to-scale-defense-business-through-acquisition-of-resonant-sciences'],
   ['joby-atoms','08.04','Joby','订单与合作','Joby 携手 Atoms 推进美国垂直起降场网络','双方计划收购并开发多模式交通枢纽，首批市场覆盖佛罗里达州、纽约州、得克萨斯州与加州。','Atoms 由 Uber 联合创始人 Travis Kalanick 创办。合作拟把空中出租车、自动驾驶汽车、网约车和充电设施接入同一枢纽。佛罗里达、纽约和得克萨斯也是 Joby 参与 eIPP 的早期市场。','Joby','https://www.jobyaviation.com/news/atoms-and-joby-aviation-form-strategic-partnership-to-build-americas-vertiport-network'],
   ['joby-q2','08.05','Joby','资本与经营','Joby 二季度财报披露 FAA 最终阶段进展','公司称这是 FAA 型号合格证第五阶段进度最快的一个季度，已有 5 架飞机在飞、12 架在产。','在产飞机包括首架 FAA 符合性试验飞机。公司当时计划 9 月在得州启动 eIPP 飞行、争取 2026 年内载客，后来 Q3 披露将美国载客重心转向 2027 年。与丰田成立合资企业为规模化生产做准备。Blade 贡献 3,620 万美元营收，全年营收指引上调至 1.15 亿–1.25 亿美元。截至 6 月底现金及短期投资约 23 亿美元，下半年现金消耗指引为 3.85 亿–4.15 亿美元。','Joby','https://www.jobyaviation.com/news/joby-reports-second-quarter-2026-financial-results'],
@@ -45,6 +45,7 @@ const august2026 = (() => {
  const articlePhotos=['archer-lalive', 'joby', 'eve-test', 'eve-thai', 'industry', 'tcab-soi'];
  const eventSources={}, eventPhotos={}, detailBySource={}, events={}, industry=[];
  const supplementalSources={
+  'archer':[["美国证交会 8-K","12 月 1 日交割记录","https://www.sec.gov/Archives/edgar/data/1824502/000110465926133615/tm2630902d1_8k.htm"]],
   'joby-atoms':[['Flying','媒体报道','https://www.flyingmag.com/joby-ex-uber-ceo-electric-air-taxi-vertiports/']],
   'joby-q2':[
    ['Joby 股东信','PDF','https://cdn.sanity.io/files/h5mp19kq/production/82d946860e0adebf49ea181a8d19463a98c412a9.pdf'],

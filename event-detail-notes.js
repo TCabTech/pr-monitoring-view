@@ -236,3 +236,47 @@ Object.assign(eventOrganizationProfiles, {
     "decUpv"
   ]
 });
+
+Object.assign(organizationProfiles, {
+  "decBndes": [
+    "巴西国家开发银行（BNDES）",
+    "巴西的国家开发性金融机构，为 Eve 电动垂直起降航空器项目提供融资支持，并参加本次工程样机试飞观摩。",
+    "https://agenciadenoticias.bndes.gov.br/noticia/BNDES-visita-Eve-durante-demonstracao-de-voo-do-carro-voador/"
+  ],
+  "decAamg": [
+    "Ambitious Air Mobility Group（AAMG）",
+    "荷兰先进空中交通企业，在本次合作中是 50 架 L600P 客运 eVTOL 的购买方。",
+    "https://www.thepaper.cn/newsDetail_forward_34674396"
+  ],
+  "decCsga": [
+    "南航通用航空股份有限公司",
+    "中国通用航空运营商，开展直升机应急救援和电力巡线等业务。在本次框架协议中参与适航、应用验证和行业标准合作。",
+    "https://huacheng.gz-cmc.com/pages/2026/12/10/46cd3e19a3d84e0ea66048761cc9bc6c.html"
+  ],
+  "decGlydways": [
+    "Glydways",
+    "总部位于美国加利福尼亚州的自动驾驶交通技术企业，在本次说明会上介绍小型自动驾驶地面交通方案。",
+    "https://skydrive.co.jp/en/news/73455/"
+  ],
+  "decSuzuki": [
+    "铃木汽车",
+    "总部位于日本静冈县的汽车制造商，与 SkyDrive 和 Glydways 联合举办本次说明会。",
+    "https://skydrive.co.jp/en/news/73455/"
+  ]
+});
+
+Object.assign(eventOrganizationProfiles, {
+  "2026-12|Eve|12.08|试飞进展": [
+    "decBndes"
+  ],
+  "2026-12|天翎科|12.08|订单与合作": [
+    "decAamg"
+  ],
+  "2026-12|小鹏汇天|12.09|订单与合作": [
+    "decCsga"
+  ],
+  "2026-12|SkyDrive|12.10|品牌传播": [
+    "decGlydways",
+    "decSuzuki"
+  ]
+});

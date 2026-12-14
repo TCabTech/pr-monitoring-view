@@ -226,7 +226,11 @@ function flaggedTotal(value){
  return parts.reduce((sum,part)=>sum+numeric(part),0).toLocaleString('en-US');
 }
 function comparison(d){
- if (!d.stats.length) return '<section class="card monitor-block" id="voice"><div class="card-head"><h2>声量对比</h2><span class="muted">—</span></div></section>';
+ const mentions=d.voiceMentions?.filter(([brand])=>monitoredBrands.has(brand)).map(([brand,copy,sources])=>
+  '<li><strong>'+esc(brand)+'</strong>　'+esc(copy)+' '+sources.map(([label,url])=>articleLink(label,url)).join(' · ')+'</li>'
+ ).join('');
+ if (!d.stats.length) return '<section class="card monitor-block" id="voice"><div class="card-head"><h2>声量对比</h2></div>'+
+  (mentions?'<h3>主要提及方式</h3><ul>'+mentions+'</ul>':'')+'</section>';
  const isAugust=month==='08';
  const voiceStats=d.stats.filter(([brand])=>monitoredBrands.has(brand));
  const changes = volumeChanges(year,month,voiceStats);
@@ -245,9 +249,6 @@ function comparison(d){
   const width=Math.abs(value)/limit*50;
   return '<div class="bar-row"><span>'+esc(row[0])+'</span><div class="growth-track" aria-hidden="true"><i class="'+(value<0?'negative':'positive')+'" style="width:'+width+'%"></i></div><strong class="'+(value<0?'negative-text':'positive-text')+'">'+esc(row[3])+'</strong></div>';
  }).join('');
- const mentions=d.voiceMentions?.map(([brand,copy,sources])=>
-  '<li><strong>'+esc(brand)+'</strong>　'+esc(copy)+' '+sources.map(([label,url])=>articleLink(label,url)).join(' · ')+'</li>'
- ).join('');
  const wordCloud = d.keywordCloud ? '<section style="margin-bottom:1.5rem"><h2>时的科技关键词云</h2><img src="'+esc(d.keywordCloud)+'" alt="时的科技当月品牌关键词云" loading="lazy" style="display:block;width:100%;max-width:50rem;height:auto;margin-inline:auto"></section>' : '';
  return '<section class="card monitor-block" id="voice">'+wordCloud+'<div class="card-head"><h2>声量对比</h2></div>'+
  (d.voiceSummary?'<p class="voice-summary">'+d.voiceSummary+'</p>':'')+
@@ -296,7 +297,7 @@ function socialCoverage(reportMonth){
   return '<tr><th scope="row">'+esc(brand)+'</th>'+fields.map(value=>'<td class="heat-cell">'+(!value?'<span class="muted" aria-label="无发文或暂无统计">—</span>':'<strong style="--heat:'+(0.07+Number(value)/max*0.23).toFixed(3)+'">'+esc(value)+'</strong>')+'</td>').join('')+'<td>'+esc(theme)+'</td></tr>';
  }).join('');
  return '<section class="card monitor-block" id="social"><div class="card-head"><h2>社媒发文</h2><span class="muted">2026 年 '+Number(reportMonth)+' 月</span></div>'+
-  '<div class="table-wrap" tabindex="0" role="region" aria-label="社媒发文数据"><table class="social-table"><thead><tr>'+columns.map(label=>'<th scope="col">'+esc(label)+'</th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table></div>'+(reportMonth==='11'?'':'<p class="footnote">— 表示无发文或暂无统计。主要内容根据当月品牌动态归纳。</p>')+'</section>';
+  '<div class="table-wrap" tabindex="0" role="region" aria-label="社媒发文数据"><table class="social-table"><thead><tr>'+columns.map(label=>'<th scope="col">'+esc(label)+'</th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table></div>'+(['11','12'].includes(reportMonth)?'':'<p class="footnote">— 表示无发文或暂无统计。主要内容根据当月品牌动态归纳。</p>')+'</section>';
 }
 function augustGeo(){
  const rows=[['提及率','37.50%','66.18%'],['平均排名','6.60','4.71'],['Top 1','0%','13.24%'],['Top 3','5%','30.88%'],['Top 10','32.50%','61.76%']];
@@ -400,7 +401,7 @@ function reports(){
    const attachments=monitoringReports[key]||[];
    return '<section class="history-row"><div class="history-month"><h3>'+label+'</h3>'+
     '<div class="report-actions">'+btn('查看月报','report-month',m,'button report-view')+
-    reportPdfLink('下载月报 PDF',key+'.pdf?v='+(m==='12'?'december-skydrive-photos':m==='11'?'december-07':'month-end-pdf'),'button upload-button report-download',key+'-舆情月报.pdf')+'</div></div>'+
+    reportPdfLink('下载月报 PDF',key+'.pdf?v='+(m==='12'||m==='08'?'december-14':m==='11'?'december-07':'month-end-pdf'),'button upload-button report-download',key+'-舆情月报.pdf')+'</div></div>'+
     '<details class="monitoring-archive"><summary>新浪舆情通原始报告</summary>'+
     (attachments.length?'<ul>'+attachments.map(([brand,slug])=>{
      const path='yqt/'+key+'/'+slug+'.pdf'+(m==='11'?'?v=november-stats':'');

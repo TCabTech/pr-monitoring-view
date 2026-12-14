@@ -447,3 +447,36 @@ Object.assign(eventPhotos, {
     "article": "https://skydrive.co.jp/en/news/73423/"
   }
 });
+
+Object.assign(eventPhotos, {
+  "2026-12|国内|12.11|监管标准": {
+    "file": "event-photos/dec14-caac.webp",
+    "alt": "民航局《低空飞行高度描述与转换规范》征求意见稿封面截图",
+    "article": "https://www.caac.gov.cn/HDJL/YJZJ/202612/P020261211619988680137.pdf"
+  },
+  "2026-12|峰飞航空|12.08|适航与技术": {
+    "file": "event-photos/dec14-v5000.webp",
+    "alt": "珠海航展现场的 V5000 天际龙载人构型",
+    "article": "https://jsnews.jschina.com.cn/jsyw/202612/t20261208_s6b17a750e4b0024bc6f1722b.shtml"
+  },
+  "2026-12|天翎科|12.08|订单与合作": {
+    "file": "event-photos/dec14-inflync-photo.webp",
+    "alt": "天翎科珠海航展现场的 L600",
+    "article": "https://www.thepaper.cn/newsDetail_forward_34674396"
+  },
+  "2026-12|零重力|12.08|订单与合作": {
+    "file": "event-photos/dec14-zero.webp",
+    "alt": "零重力珠海展台的 ZG-T6",
+    "article": "https://huacheng.gz-cmc.com/pages/2026/12/12/c7d23867d68243f9afb69d16fa416f11.html"
+  },
+  "2026-12|小鹏汇天|12.09|订单与合作": {
+    "file": "event-photos/dec14-aridge.webp",
+    "alt": "小鹏汇天与南航通航在珠海签约",
+    "article": "https://huacheng.gz-cmc.com/pages/2026/12/10/46cd3e19a3d84e0ea66048761cc9bc6c.html"
+  },
+  "2026-12|SkyDrive|12.10|品牌传播": {
+    "file": "event-photos/dec14-suzuki.webp",
+    "alt": "SkyDrive、铃木和 Glydways 联合说明会现场",
+    "article": "https://skydrive.co.jp/en/news/73455/"
+  }
+});
