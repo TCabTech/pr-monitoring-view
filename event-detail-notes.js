@@ -280,3 +280,39 @@ Object.assign(eventOrganizationProfiles, {
     "decSuzuki"
   ]
 });
+
+Object.assign(organizationProfiles, {
+  decRta: [
+    "迪拜道路与交通管理局（RTA）",
+    "迪拜负责道路和公共交通体系的政府机构，是当地空中出租车项目的牵头方，并与 Joby、Skyports 及航空监管和空管机构协调运行验证。",
+    "https://rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports"
+  ],
+  decGans: [
+    "Global Air Navigation Services（GANS）",
+    "总部位于阿联酋的空中导航服务商，为当地民用和军用航空提供空中交通管理、航空工程及管制培训。本次负责组织管制员和教员评估 ZEE。",
+    "https://gans.aero/uaes-leading-air-traffic-control-provider-gans-selects-archers-zee-ai-to-launch-pilot-program-across-abu-dhabi/"
+  ],
+  decBlackgate: [
+    "黑翼资产（Blackgate）",
+    "中国私募股权投资机构，重点关注低空经济、航空航天和高端制造。本次牵头外部投资方，通过专项载体参与亿航智能境内运营主体增资。",
+    "https://www.ehang.com/news/1432.html"
+  ],
+  decAutoflight: [
+    "AutoFlightX 与峰飞航空（苏州）股份有限公司",
+    "AutoFlightX 是峰飞航空原有的开曼群岛控股主体。新设的峰飞航空（苏州）股份有限公司用于承接原股东按比例平移的境内权益，并拟收购境内运营主体。",
+    "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80583210&gather=1&id=12768890"
+  ],
+  decCatl: [
+    "宁德时代",
+    "中国动力电池企业及峰飞航空股东。此次作为上市公司披露并审议参股企业的股权重组，宁德时代及关联方重组前后合计权益比例均为 30.40%。",
+    "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80583210&gather=1&id=12768890"
+  ]
+});
+
+Object.assign(eventOrganizationProfiles, {
+  "2026-12|Joby|12.14|试飞进展": ["decRta","skyports"],
+  "2026-12|Vertical|12.17|订单与合作": ["ita"],
+  "2026-12|Archer|12.16|海外进展": ["decGans"],
+  "2026-12|亿航智能|12.11|资本与经营": ["decBlackgate"],
+  "2026-12|峰飞航空|12.17|资本与经营": ["decAutoflight","decCatl"]
+});

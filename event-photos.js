@@ -480,3 +480,21 @@ Object.assign(eventPhotos, {
     "article": "https://skydrive.co.jp/en/news/73455/"
   }
 });
+
+Object.assign(eventPhotos, {
+  "2026-12|国内|12.16–12.17|产业标准": {
+    "file": "event-photos/dec21-low-altitude-conference.webp",
+    "alt": "2026 低空装备产业创新发展大会现场",
+    "article": "https://www.miit-eidc.org.cn/art/2026/12/18/art_1644_13062.html"
+  },
+  "2026-12|Joby|12.14|试飞进展": {
+    "file": "event-photos/dec21-joby-dubai.webp",
+    "alt": "Joby 电动空中出租车在迪拜运行验证飞行",
+    "article": "https://www.jobyaviation.com/news/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports"
+  },
+  "2026-12|Vertical|12.14|适航与技术": {
+    "file": "event-photos/vertical-design-review.webp",
+    "alt": "Vertical Valo 原型机资料图",
+    "article": "https://www.ainonline.com/aviation-news/futureflight/2026-12-14/vertical-completes-critical-design-review-valo-evtol"
+  }
+});

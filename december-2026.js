@@ -1151,6 +1151,229 @@ const december2026 = (() => {
     "details": [
       "M1 是御风未来的载人 eVTOL 机型。该公司在航展介绍了应急救援等场景的合作探索。"
     ]
+  },
+  {
+    "id": "dec-low-altitude-equipment-standards",
+    "scope": "国内",
+    "date": "12.16–12.17",
+    "category": "产业标准",
+    "region": "中国",
+    "topic": "产业标准",
+    "title": "低空装备产业大会发布标准、安全和网联体系成果",
+    "summary": "工业和信息化部装备工业发展中心等单位在杭州主办产业大会，现场发布低空装备产业标准体系建设思路、低空智能网联体系参考架构、低空装备安全技术体系架构和产业人才研究报告。",
+    "sources": [
+      [
+        "工业和信息化部装备工业发展中心",
+        "12 月 18 日大会通报",
+        "https://www.miit-eidc.org.cn/art/2026/12/18/art_1644_13062.html"
+      ],
+      [
+        "杭州网",
+        "12 月 18 日现场报道",
+        "https://hznews.hangzhou.com.cn/jingji/content/2026-12/18/content_9438826.htm"
+      ]
+    ],
+    "details": [
+      "大会由工业和信息化部装备工业发展中心、浙江省经济和信息化厅、杭州市人民政府共同主办，12 月 16 日至 17 日在杭州举行。四项成果分别面向标准、低空智能网联、安全技术和人才体系。",
+      "标准体系文件属于研究成果发布，不等同于强制性国家标准或正式监管规章。浙江交通集团同时提出依托省内高速公路和服务区开展低空起降场、廊道及技术验证。"
+    ]
+  },
+  {
+    "id": "dec-joby-dubai-vertiport-flight",
+    "scope": "Joby",
+    "date": "12.14",
+    "category": "试飞进展",
+    "region": "阿联酋",
+    "topic": "试飞进展",
+    "title": "Joby 完成迪拜机场至迪拜码头起降场运行验证飞行",
+    "summary": "Joby 的有人驾驶电动空中出租车首次在迪拜国际机场与迪拜码头两座已认证垂直起降场之间飞行，航程约 10 分钟，验证充电、地面周转和空管协同。",
+    "sources": [
+      [
+        "迪拜道路与交通管理局",
+        "12 月 14 日官方通报",
+        "https://rta.ae/wps/portal/rta/ae/home/news-and-media/all-news/NewsDetails/conducting-the-first-operational-test-flight-between-airport-and-dubai-marina-vertiports"
+      ],
+      [
+        "Joby Aviation",
+        "12 月 14 日公司公告",
+        "https://www.jobyaviation.com/news/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports"
+      ],
+      [
+        "Aviation International News",
+        "独立行业报道",
+        "https://www.ainonline.com/aviation-news/futureflight/2026-12-14/joby-flies-first-evtol-route-between-dubai-vertiports"
+      ]
+    ],
+    "details": [
+      "两座起降场由 Skyports Infrastructure 建设，均已取得阿联酋民航总局针对商业 eVTOL 运行的设施认证。这次是运行验证飞行，不是付费客运航线开通。",
+      "飞行前完成一周现场测试，涉及乘客流程模拟、地勤周转、高速充电和应急程序。商业载客仍需完成航空器审定及相关运行批准。"
+    ]
+  },
+  {
+    "id": "dec-vertical-valo-cdr",
+    "scope": "Vertical",
+    "date": "12.14",
+    "category": "适航与技术",
+    "region": "英国",
+    "topic": "适航与技术",
+    "title": "Vertical 完成 Valo 飞机级关键设计评审",
+    "summary": "关键设计评审确认 Valo 的整机设计基线达到进入认证构型飞机制造阶段所需的成熟度，覆盖机体、飞控、航电、电池、电推进和螺旋桨等主要系统。",
+    "sources": [
+      [
+        "Vertical Aerospace",
+        "12 月 14 日公司公告",
+        "https://vertical-aerospace.com/wp-content/uploads/2026/12/20261214-CDR-Press-Release_v1.pdf"
+      ],
+      [
+        "Aviation International News",
+        "独立行业报道",
+        "https://www.ainonline.com/aviation-news/futureflight/2026-12-14/vertical-completes-critical-design-review-valo-evtol"
+      ]
+    ],
+    "details": [
+      "Vertical 表示将据此于 2027 年在英国科茨沃尔德机场开始制造认证构型飞机。完成关键设计评审是工程成熟度里程碑，不等同于取得型号合格证。",
+      "该项目已于 12 月 8 日由英国 CAA 与 EASA 确立联合审定基础，英国 CAA 主导型号审定，EASA 并行验证。"
+    ]
+  },
+  {
+    "id": "dec-vertical-ita-mou",
+    "scope": "Vertical",
+    "date": "12.17",
+    "category": "订单与合作",
+    "region": "意大利",
+    "topic": "订单与合作",
+    "title": "Vertical 与 ITA Airways 签署意大利先进空中交通合作备忘录",
+    "summary": "双方拟制定联合路线图，评估 Valo 机场至市区接驳和混合动力区域航程，筛选优先区域、客运场景和商业模式。",
+    "sources": [
+      [
+        "Vertical Aerospace",
+        "12 月 17 日合作公告",
+        "https://vertical-aerospace.com/wp-content/uploads/2026/12/20261207-ITA-MoU-Press-Release_v5.pdf"
+      ],
+      [
+        "路透社",
+        "独立报道",
+        "https://www.reuters.com/business/aerospace-defense/vertical-aerospace-partners-with-ita-airways-explore-italian-air-taxi-market-2026-12-17/"
+      ]
+    ],
+    "details": [
+      "合作文件是探索性质的备忘录，未披露航空器采购承诺。双方计划与监管机构、机场及其他伙伴沟通，并研究端到端旅客行程的试点项目。",
+      "ITA Airways 提供航空公司网络、旅客和运营经验。全电 Valo 面向机场至市区连接，混合动力方案用于评估更长的区域航程。"
+    ]
+  },
+  {
+    "id": "dec-archer-gans-zee",
+    "scope": "Archer",
+    "date": "12.16",
+    "category": "海外进展",
+    "region": "阿联酋",
+    "topic": "海外进展",
+    "title": "GANS 在阿布扎比试用 Archer 航空空管人工智能模型",
+    "summary": "阿联酋空中导航服务商 GANS 启动试点，由管制员和教员在模拟及实际环境中测试 Archer 的 ZEE 模型，用于通信复盘、培训和运行辅助评估。",
+    "sources": [
+      [
+        "Archer Aviation",
+        "12 月 16 日公司公告",
+        "https://investors.archer.com/news/news-details/2026/UAEs-Leading-Air-Traffic-Control-Provider-GANS-Selects-Archers-ZEE-AI-to-Launch-Pilot-Program-Across-Abu-Dhabi/default.aspx"
+      ],
+      [
+        "Global Air Navigation Services",
+        "合作方公告",
+        "https://gans.aero/uaes-leading-air-traffic-control-provider-gans-selects-archers-zee-ai-to-launch-pilot-program-across-abu-dhabi/"
+      ]
+    ],
+    "details": [
+      "试点评估把管制通话、ADS-B、航空器、天气和导航数据关联起来，重点测试通话转写、回放和训练应用。公告未把试点描述为已部署的运行安全系统。",
+      "GANS 负责阿联酋民用和军用空中交通管理，并参与先进空中交通融入当地空域。ZEE 属于 Archer 的航空运行技术业务。"
+    ]
+  },
+  {
+    "id": "dec-ehang-intelligent-financing",
+    "scope": "亿航智能",
+    "date": "12.11",
+    "category": "资本与经营",
+    "region": "中国",
+    "topic": "资本与经营",
+    "title": "亿航智能境内运营主体签署 11.7 亿元增资协议",
+    "summary": "黑翼资产领投方及亿航管理层拟通过专项载体向亿航智能设备增资 11.7 亿元。交易完成后，上市公司预计间接持有境内主体 60.07% 权益并继续并表。",
+    "sources": [
+      [
+        "亿航智能",
+        "12 月 15 日公司公告",
+        "https://www.ehang.com/news/1432.html"
+      ],
+      [
+        "亿航投资者关系",
+        "公告索引",
+        "https://ir.ehang.com/news-releases"
+      ],
+      [
+        "澎湃新闻",
+        "独立财经报道",
+        "https://m.thepaper.cn/newsDetail_forward_34707051"
+      ]
+    ],
+    "details": [
+      "增资协议于 12 月 11 日签署，12 月 15 日对外披露。11.7 亿元包括黑翼资产领投方的 7.7 亿元和管理层投资方的 4 亿元，交割预计在 2027 年 1 月前后完成，仍取决于融资安排等条件。",
+      "协议设置三年内合格上市或退出安排。若条件未实现，专项载体可要求通过现金回购或与上市公司股份交换的方式退出。签约、交割和后续上市安排分别表述。"
+    ]
+  },
+  {
+    "id": "dec-ehang-q3-results",
+    "scope": "亿航智能",
+    "date": "12.15",
+    "category": "资本与经营",
+    "region": "中国",
+    "topic": "资本与经营",
+    "title": "亿航智能披露 2026 年第三季度业绩",
+    "summary": "第三季度收入 1507.5 万元，同比下降 85.1%；交付 3 架 EH216 系列航空器，归属普通股股东的净亏损为 1.31 亿元。",
+    "sources": [
+      [
+        "亿航投资者关系",
+        "12 月 15 日财报",
+        "https://ir.ehang.com/news-releases"
+      ],
+      [
+        "澎湃新闻",
+        "独立财经报道",
+        "https://m.thepaper.cn/newsDetail_forward_34707051"
+      ]
+    ],
+    "details": [
+      "公司披露期末现金及现金等价物、短期投资和理财投资合计 8.447 亿元。财报所列收入和交付对应截至 9 月 30 日的季度。",
+      "公司在业绩说明中表示，广州和合肥现阶段仍以邀请制试飞、人员培训和常规运行准备为主，面向公众的付费载人服务仍需相应监管批准。"
+    ]
+  },
+  {
+    "id": "dec-autoflight-red-chip-restructuring",
+    "scope": "峰飞航空",
+    "date": "12.17",
+    "category": "资本与经营",
+    "region": "中国",
+    "topic": "资本与经营",
+    "title": "峰飞航空启动红筹架构重组",
+    "summary": "宁德时代董事会审议峰飞境外控股主体 AutoFlightX 的股权重组，全体股东拟按原比例将权益镜像平移至境内新设的峰飞航空（苏州）股份有限公司。",
+    "sources": [
+      [
+        "宁德时代",
+        "12 月 17 日交易公告",
+        "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80583210&gather=1&id=12768890"
+      ],
+      [
+        "财新",
+        "12 月 18 日独立报道",
+        "https://companies.caixin.com/2026-12-18/102516863.html"
+      ],
+      [
+        "澎湃新闻",
+        "12 月 18 日独立报道",
+        "https://www.thepaper.cn/newsDetail_forward_34731481"
+      ]
+    ],
+    "details": [
+      "公告列出的步骤包括设立峰飞股份、原股东或关联方增资、峰飞股份收购峰飞香港所持境内运营主体 100% 股权，以及 AutoFlight 回购原股东所持境外股份。",
+      "重组前后，宁德时代及关联方合计权益比例均为 30.40%。公告将交易目的表述为满足业务发展需要，未宣布上市申请或上市时间表。"
+    ]
   }
 ];
  const industry = [];
@@ -1167,7 +1390,7 @@ const december2026 = (() => {
   if(scope==='国内'||scope==='国际') industry.push([date,scope,category,copy,label,url]);
   else (events[scope]??=[]).push([date,category,copy,label,url]);
  }
- const highlightIds=["dec-vertical-valo-cri","dec-icao-bangkok","dec-skydrive-samui","dec-caac-height-consultation","dec-shunde-verification-fund","dec-volant-piloted-circuit","dec-autoflight-v5000-cabin","dec-inflync-l600-order"];
+ const highlightIds=["dec-vertical-valo-cri","dec-icao-bangkok","dec-joby-dubai-vertiport-flight","dec-vertical-valo-cdr","dec-caac-height-consultation","dec-low-altitude-equipment-standards","dec-shunde-verification-fund","dec-autoflight-v5000-cabin"];
  const voiceMentions=[
   [
     "时的科技",
@@ -1199,7 +1422,7 @@ const december2026 = (() => {
   ],
   [
     "峰飞航空",
-    "V5000 的 1+9 座构型发布形成单独报道。界面新闻的航展报道同时引用峰飞高管对构型定位和大型 eVTOL 运营经济性的分析。",
+    "V5000 的 1+9 座构型发布形成单独报道。随后独立财经媒体围绕峰飞红筹架构重组、股东权益平移和境内经营数据分别成稿。",
     [
       [
         "证券时报｜V5000 载人构型",
@@ -1212,6 +1435,14 @@ const december2026 = (() => {
       [
         "界面新闻｜珠海航展签约",
         "https://www.jiemian.com/article/15433456.html"
+      ],
+      [
+        "财新｜峰飞航空红筹架构重组",
+        "https://companies.caixin.com/2026-12-18/102516863.html"
+      ],
+      [
+        "澎湃新闻｜峰飞航空股权重组",
+        "https://www.thepaper.cn/newsDetail_forward_34731481"
       ]
     ]
   ],
@@ -1277,9 +1508,17 @@ const december2026 = (() => {
       [
         "界面新闻｜珠海航展签约",
         "https://www.jiemian.com/article/15433456.html"
+      ],
+      [
+        "财新｜峰飞航空红筹架构重组",
+        "https://companies.caixin.com/2026-12-18/102516863.html"
+      ],
+      [
+        "澎湃新闻｜峰飞航空股权重组",
+        "https://www.thepaper.cn/newsDetail_forward_34731481"
       ]
     ],
-    "V5000 的 1+9 座构型发布形成单独报道。界面新闻的航展报道同时引用峰飞高管对构型定位和大型 eVTOL 运营经济性的分析。"
+    "V5000 的 1+9 座构型发布形成单独报道。随后独立财经媒体围绕峰飞红筹架构重组、股东权益平移和境内经营数据分别成稿。"
   ],
   [
     "沃兰特",
@@ -1302,9 +1541,9 @@ const december2026 = (() => {
 ];
  const highlights=highlightIds.map(id=>detailedEvents.find(event=>event.id===id));
  return {
-  report:{cutoff:'截至12月14日',metrics:[],summaries:[],industry,events,stats:[],voiceMentions},
+  report:{cutoff:'截至12月21日',metrics:[],summaries:[],industry,events,stats:[],voiceMentions},
   media,social:[],eventSources,detailBySource,detailedEvents,
-  edition:{period:'2026 年 12 月 · 截至12月14日',photo:'december-icao-bangkok.webp',photoAlt:'ICAO 2026 曼谷先进空中交通研讨会官方海报',photoCredit:'国际民航组织',photoUrl:detailedEvents[0].sources[1][2],events:highlights},
-  judgment:{"headline":"英欧推进联合审定，珠海航展聚焦载人构型与量产配套","regions":[["海外","英国 CAA 与 EASA 确立 Valo 联合审定基础。SkyDrive 在泰国研究机场接驳与观光方案，并与阿联酋 LODD 签署市场探索备忘录。"],["国内","民航局就低空飞行高度规范征求意见。珠海航展上，峰飞发布 V5000 载人构型，沃飞签约完善 AE200 量产配套，天翎科签署 L600P 付款确认订单。"]]}
+  edition:{period:'2026 年 12 月 · 截至12月21日',photo:'dec21-joby-dubai.webp',photoAlt:'Joby 电动空中出租车在迪拜运行验证飞行',photoCredit:'Joby Aviation',photoUrl:'https://www.jobyaviation.com/news/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports',events:highlights},
+  judgment:{"headline":"海外推进审定与运行验证，国内补齐标准和资本安排","regions":[["海外","英国 CAA 与 EASA 确立 Valo 联合审定基础，Vertical 随后完成飞机级关键设计评审。Joby 在迪拜两座已认证垂直起降场之间完成有人驾驶运行验证飞行，商业载客仍待航空器审定和运行批准。"],["国内","民航局就低空飞行高度规范征求意见，杭州产业大会发布标准、安全和网联体系成果。珠海航展集中披露载人构型和量产配套后，亿航智能公布境内主体增资安排，峰飞启动红筹架构重组。"]]}
  };
 })();
