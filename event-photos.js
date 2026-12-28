@@ -511,3 +511,135 @@ Object.assign(eventPhotos, {
     "article": "https://www.ainonline.com/aviation-news/futureflight/2026-12-14/vertical-completes-critical-design-review-valo-evtol"
   }
 });
+
+Object.assign(eventPhotos,{
+  "2026-12|国内|12.01|场景开放": {
+    "file": "event-photos/dec-chengdu-scenes-21.webp",
+    "alt": "成都应用场景机会清单发布现场",
+    "article": "https://www.nbd.com.cn/articles/2026-12-01/4664493.html"
+  },
+  "2026-12|零重力|12.01|品牌传播": {
+    "file": "event-photos/dec-zero-gravity-zhuhai-21.webp",
+    "alt": "零重力 ZG-ONE 珠海展品资料图",
+    "article": "https://m.x-techcon.com/article/217801.html"
+  },
+  "2026-12|Archer|12.01|订单与合作": {
+    "file": "event-photos/dec-archer-midwest-zee-21.webp",
+    "alt": "Midwest ATC 合作公告中的机场跑道资料图",
+    "article": "https://www.atctower.com/news/midwest-atc-archer-zee-ai"
+  },
+  "2026-12|国内|12.04|产业基础设施": {
+    "file": "event-photos/dec-shunde-verification-fund-21.webp",
+    "alt": "顺德超低空飞行器产业合作推进会",
+    "article": "https://m.21jingji.com/article/20261204/herald/39fe6c888cf3f3c0bac9b357d8a2d4dc.html"
+  },
+  "2026-11|国内|11.27|产业基础设施": {
+    "file": "event-photos/nov-cafuc-flight-test-training-21.webp",
+    "alt": "人民网 2026 大学校长论坛交流现场",
+    "article": "https://news.cafuc.edu.cn/info/1012/80940.htm"
+  },
+  "2026-12|沃飞长空|12.07|品牌传播": {
+    "file": "event-photos/dec-aerofugia-zhuhai-booth-21.webp",
+    "alt": "沃飞长空珠海展台的 AE200 与应急医疗舱段",
+    "article": "https://m.x-techcon.com/article/217801.html"
+  },
+  "2026-12|览翌航空|12.07|品牌传播": {
+    "file": "event-photos/dec-lanyy-zhuhai-booth-21.webp",
+    "alt": "览翌航空在珠海航展展出的 LE200",
+    "article": "https://m.x-techcon.com/article/217801.html"
+  },
+  "2026-12|天翎科|12.07|品牌传播": {
+    "file": "event-photos/dec-inflync-zhuhai-booth-21.webp",
+    "alt": "珠海航展天翎科 L600 展示机",
+    "article": "https://www.thepaper.cn/newsDetail_forward_34674396"
+  },
+  "2026-12|Archer|12.01|适航与技术": {
+    "file": "event-photos/dec-archer-gcaa-doa-21.webp",
+    "alt": "Archer 设计组织批准公告截图",
+    "article": "https://s206.q4cdn.com/823642595/files/doc_news/Archer-Receives-First-of-its-kind-Design-Organization-Approval-from-the-GCAA-the-UAEs-Aviation-Regulator-2026.pdf"
+  },
+  "2026-12|Eve|12.08|试飞进展": {
+    "file": "event-photos/dec-eve-bndes-test-21.webp",
+    "alt": "巴西国家开发银行代表与 Eve 工程样机",
+    "article": "https://www.luftfahrtmagazin.de/en/drones/eve-air-mobility-showcases-evtol-prototype-during-bndes-visit-in-brazil-296367.html"
+  },
+  "2026-12|沃飞长空|12.08|订单与合作": {
+    "file": "event-photos/dec-aerofugia-ae200-supply-21.webp",
+    "alt": "沃飞长空与机载设备供应商签约现场",
+    "article": "https://www.aerofugia.com/news/2131232121675882498"
+  },
+  "2026-12|览翌航空|12.07|订单与合作": {
+    "file": "event-photos/dec-lanyii-le200-purchase-21.webp",
+    "alt": "珠海航展览翌航空 LE200 展台",
+    "article": "https://www.dikongjingji.com.cn/expo/7548.html"
+  },
+  "2026-12|追梦空天|12.08|适航与技术": {
+    "file": "event-photos/dec-dream-df3000-21.webp",
+    "alt": "追梦空天 DF3000 旗舰概念机",
+    "article": "https://m.sfccn.com/2026/12-11/0MMDE0MDdfMjMzNTE0Mg.html"
+  },
+  "2026-12|华羽先翔|12.07|品牌传播": {
+    "file": "event-photos/dec-huayu-honghu-21.webp",
+    "alt": "鸿鹄 AS300 倾转旋翼组件",
+    "article": "https://www.cndkw.com/qiye/2728/"
+  },
+  "2026-12|天翎科|12.08|订单与合作": {
+    "file": "event-photos/dec-inflync-l600-order-21.webp",
+    "alt": "天翎科与荷兰 AAMG 在珠海签约",
+    "article": "https://www.thepaper.cn/newsDetail_forward_34674396"
+  },
+  "2026-12|齐飞航空|12.08|订单与合作": {
+    "file": "event-photos/dec-qifei-w280-21.webp",
+    "alt": "齐飞航空珠海展台 W280",
+    "article": "https://f.sdnews.com.cn/xx/202612/t20261217_5342032.htm"
+  },
+  "2026-12|广汽高域|12.08|订单与合作": {
+    "file": "event-photos/dec-govy-aircab-partnerships-21.webp",
+    "alt": "广汽高域珠海航展签约活动",
+    "article": "https://huacheng.gz-cmc.com/pages/2026/12/08/c9515ee8d0c84af1bada1cddcb5e1e3f.html"
+  },
+  "2026-12|广汽高域|12.08|试飞进展": {
+    "file": "event-photos/dec-govy-aircab-demonstration-21.webp",
+    "alt": "高域 AirCab 在珠海莲洲公开飞行演示",
+    "article": "https://static.cdsb.com/micropub/Articles/202612/7b116cbdaf8c862a661148d647875a76.html"
+  },
+  "2026-12|蓝色向量|12.08|订单与合作": {
+    "file": "event-photos/dec-skyla-v30-preorders-21.webp",
+    "alt": "蓝色向量 SKYLA V30 珠海航展展台",
+    "article": "https://m.sohu.com/a/1113407687_313745"
+  },
+  "2026-12|御风未来|12.07|品牌传播": {
+    "file": "event-photos/article-062-00.webp",
+    "alt": "御风未来 M1 上海进博会资料图",
+    "article": "https://finance.eastmoney.com/a/202611103927292697.html"
+  },
+  "2026-12|Vertical|12.17|订单与合作": {
+    "file": "event-photos/vertical-valo-suppliers.webp",
+    "alt": "Vertical Valo 机型资料图",
+    "article": "https://www.airframer.com/news/release/vertical-aerospace-strengthens-supplier-network-with-anh-structure-and-northrop"
+  },
+  "2026-12|Archer|12.16|海外进展": {
+    "file": "event-photos/dec-archer-gans-zee-21.webp",
+    "alt": "GANS 与 Archer 阿布扎比合作现场",
+    "article": "https://gans.aero/uaes-leading-air-traffic-control-provider-gans-selects-archers-zee-ai-to-launch-pilot-program-across-abu-dhabi/"
+  },
+  "2026-12|亿航智能|12.11|资本与经营": {
+    "file": "event-photos/dec-ehang-intelligent-financing-21.webp",
+    "alt": "亿航智能设备增资协议公告截图",
+    "article": "https://www.sec.gov/Archives/edgar/data/1759783/000119312526496760/d138481dex992.htm"
+  },
+  "2026-12|亿航智能|12.15|资本与经营": {
+    "file": "event-photos/dec-ehang-q3-results-21.webp",
+    "alt": "亿航第三季度财报收入表截图",
+    "article": "https://m.thepaper.cn/newsDetail_forward_34707051"
+  },
+  "2026-12|峰飞航空|12.17|资本与经营": {
+    "file": "event-photos/dec-autoflight-red-chip-restructuring-21.webp",
+    "alt": "宁德时代关于参股公司股权重组暨关联交易的公告截图",
+    "article": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-17/9178ACBFF9-26AADEF73386E2F311FB7D963164AB9E.PDF"
+  }
+});
+
+eventPhotos['2026-12|Joby|12.15|适航与技术']={file:'event-photos/dec28-joby-n549jx.webp',alt:'N549JX 悬停试飞资料图',article:'https://avweb.com/aviation-news/joby-hover-test-planned-passenger-aircraft/'};
+
+Object.assign(eventPhotos,{"2026-12|国际|12.21|国家战略": {"file": "event-photos/australia-aam-2026.webp", "alt": "澳大利亚国家先进空中交通战略封面", "article": "https://www.drones.gov.au/sites/default/files/documents/National%20Advanced%20Air%20Mobility%20Strategy%C2%A0Dec%202026.pdf"}, "2026-12|华羽先翔|12.23|试飞进展": {"file": "event-photos/honghu-as300-dec23.jpg", "alt": "鸿鹄 AS300 新一代样机首飞", "article": "https://finance.sina.com.cn/roll/2026-12-24/doc-inkffsni7538876.shtml"}});

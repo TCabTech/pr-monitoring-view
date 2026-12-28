@@ -293,9 +293,9 @@ Object.assign(organizationProfiles, {
     "https://gans.aero/uaes-leading-air-traffic-control-provider-gans-selects-archers-zee-ai-to-launch-pilot-program-across-abu-dhabi/"
   ],
   decBlackgate: [
-    "黑翼资产（Blackgate）",
+    "上海黑门股权投资基金有限公司（Blackgate）",
     "中国私募股权投资机构，重点关注低空经济、航空航天和高端制造。本次牵头外部投资方，通过专项载体参与亿航智能境内运营主体增资。",
-    "https://www.ehang.com/news/1432.html"
+    "https://www.sec.gov/Archives/edgar/data/1759783/000119312526496760/d138481dex992.htm"
   ],
   decAutoflight: [
     "AutoFlightX 与峰飞航空（苏州）股份有限公司",
@@ -315,4 +315,15 @@ Object.assign(eventOrganizationProfiles, {
   "2026-12|Archer|12.16|海外进展": ["decGans"],
   "2026-12|亿航智能|12.11|资本与经营": ["decBlackgate"],
   "2026-12|峰飞航空|12.17|资本与经营": ["decAutoflight","decCatl"]
+});
+
+Object.assign(organizationProfiles,{
+ zfAvionics:['柘飞航空','总部位于上海张江，研发飞行控制、飞行管理与能源管理系统。本轮融资由这家公司获得，DF3000 项目中负责飞控技术支持。','https://news.pedaily.cn/202612/572873.shtml'],
+ zfAviage:['昂际智航','昂际航电在成都设立的子公司，面向低空航空器研发航电及飞控产品，参与 DF3000 机载电子系统概念设计。','https://www.aamshanghai.com/exhibitor/%E6%98%82%E9%99%85%E8%88%AA%E7%94%B5'],
+ zfOperator:['安徽天泽零界航空','安徽低空航空运营企业，作为采购合作方与追梦空天签署两款机型的战略合作协议。','https://www.taibo.cn/newsflashes/33451272'],
+ zfLead:['中网投','中国互联网投资基金，本轮融资的领投方。','https://www.bbtnews.com.cn/2026/1207/613364.shtml']
+});
+Object.assign(eventOrganizationProfiles,{
+ '2026-12|国内|12.07|供应链':['zfAvionics','zfLead'],
+ '2026-12|追梦空天|12.08|订单与合作':['zfAvionics','zfAviage','zfOperator']
 });

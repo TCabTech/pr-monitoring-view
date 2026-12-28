@@ -216,7 +216,7 @@ for (const event of december2026.detailedEvents) {
 eventPhotos['2026-12|国际|12.01|国际协调'] = {
  file:'event-photos/december-icao-bangkok.webp',
  alt:'ICAO 曼谷先进空中交通研讨会官方海报',
- article:december2026.edition.photoUrl
+ article:'https://www.icao.int/events/second-advanced-air-mobility-symposium-aam-2026'
 };
 editions['11'] = november2026.edition;
 monthlyJudgments['11'] = november2026.judgment;

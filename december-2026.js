@@ -159,37 +159,6 @@ const december2026 = (() => {
     ]
   },
   {
-    "id": "dec-xunfei-zhuhai",
-    "scope": "巽飞航空",
-    "date": "12.01",
-    "category": "品牌传播",
-    "region": "中国",
-    "topic": "品牌传播",
-    "title": "巽飞航空将携全尺寸“文鳐”WY1600 参加珠海航展",
-    "summary": "据青羊区公开消息，巽飞航空拟展出面向应急医疗救援的全尺寸 WY1600 验证机。上一届航展展出的是缩比样机。",
-    "sources": [
-      [
-        "人民网四川频道",
-        "青羊区参展消息",
-        "https://sc.people.com.cn/n2/2026/1201/c345167-41766786.html"
-      ],
-      [
-        "凤凰网四川",
-        "企业采访",
-        "https://news.ifeng.com/c/8yYRBQjqw0a"
-      ],
-      [
-        "红星新闻",
-        "华西医院与巽飞航空联合发布",
-        "https://static.cdsb.com/micropub/Articles/202612/3a90ce113d978a8da19bc041841d3f7e.html"
-      ]
-    ],
-    "details": [
-      "巽飞航空是成都 eVTOL 研制商，WY1600 的应急医疗方案包括医护人员和担架病员的舱内布置。",
-      "巽飞航空随后在珠海航展与四川大学华西医院联合发布全尺寸 WY1600。华西医院是位于成都的综合性医院，在此次联合发布中参与应急医疗救援应用。"
-    ]
-  },
-  {
     "id": "dec-archer-midwest-zee",
     "scope": "Archer",
     "date": "12.01",
@@ -199,6 +168,11 @@ const december2026 = (() => {
     "title": "Midwest ATC 计划引入 Archer 的空域信息工具",
     "summary": "Midwest ATC 拟用 Archer 的 ZEE 工具辅助通话检索、事件分析和训练。",
     "sources": [
+      [
+        "Midwest ATC",
+        "合作方公告",
+        "https://www.atctower.com/news/midwest-atc-archer-zee-ai"
+      ],
       [
         "Archer Aviation",
         "联合公告",
@@ -232,26 +206,6 @@ const december2026 = (() => {
     ],
     "details": [
       "产业园 7 月揭牌，规划飞行跑道、机库、适航验证和研发制造等功能。此次披露的 6 亿元为集中签约项目总投资。"
-    ]
-  },
-  {
-    "id": "dec-cafuc-flight-test-training",
-    "scope": "国内",
-    "date": "12.03",
-    "category": "产业基础设施",
-    "region": "中国",
-    "topic": "产业基础设施",
-    "title": "中飞院将载人 eVTOL 试飞纳入试飞人才培养和验证布局",
-    "summary": "中国民用航空飞行学院在 2026 大学校长论坛介绍，以民航试飞学院为平台，推进试飞人才培养、试验验证和标准研究。",
-    "sources": [
-      [
-        "人民网四川频道",
-        "论坛报道",
-        "https://sc.people.com.cn/n2/2026/1203/c345167-41769078.html"
-      ]
-    ],
-    "details": [
-      "中飞院已于 2025 年 4 月开展首期 eVTOL 试飞员培训。课程涉及理论、实操、报告和考核，学院拟利用现有机场与训练体系继续推进。"
     ]
   },
   {
@@ -425,72 +379,6 @@ const december2026 = (() => {
     ]
   },
   {
-    "id": "dec-dragonfly-shunde-base",
-    "scope": "蜻蜓翼行",
-    "date": "12.04",
-    "category": "订单与合作",
-    "region": "中国",
-    "topic": "订单与合作",
-    "title": "蜻蜓翼行签约在顺德建设华南飞行基地",
-    "summary": "华南飞行基地项目拟布局大湾区研发、试飞与适航验证、场景应用及培训。",
-    "sources": [
-      [
-        "佛山市人民政府",
-        "政务报道",
-        "https://www.foshan.gov.cn/zwgk/zwdt/wqdt/sdq/content/post_7367358.html"
-      ],
-      [
-        "21世纪经济报道",
-        "现场报道",
-        "https://m.21jingji.com/article/20261204/herald/39fe6c888cf3f3c0bac9b357d8a2d4dc.html"
-      ]
-    ],
-    "details": [
-      "蜻蜓翼行以全倾转构型 eVTOL 为核心业务。这次签约为基地建设及试飞资源布局，签约活动同期还启动了顺德适航验证产业培育基金。"
-    ]
-  },
-  {
-    "id": "dec-autoflight-zhuhai-booth",
-    "scope": "峰飞航空",
-    "date": "12.07",
-    "category": "品牌传播",
-    "region": "中国",
-    "topic": "品牌传播",
-    "title": "峰飞在珠海航展展示 V5000 载人构型",
-    "summary": "峰飞在金湾主展区 12 号馆 H12W1 展出天际龙 1+9 座载人构型。",
-    "sources": [
-      [
-        "低小空",
-        "展商名录与展位",
-        "https://dixiaokong.cn/airshow-2026"
-      ],
-      [
-        "科技区角",
-        "展位图梳理",
-        "https://m.x-techcon.com/article/212528.html"
-      ],
-      [
-        "中国航展集团",
-        "航展日期",
-        "https://www.airshow.com.cn/category_1205/index.aspx"
-      ],
-      [
-        "新华社",
-        "航展现场图",
-        "https://news.ifeng.com/c/8yhACaV3oNG"
-      ],
-      [
-        "交汇点新闻",
-        "现场报道",
-        "https://jsnews.jschina.com.cn/jsyw/202612/t20261208_s6b17a750e4b0024bc6f1722b.shtml"
-      ]
-    ],
-    "details": [
-      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。",
-      "天际龙载人构型于 12 月 8 日发布。"
-    ]
-  },
-  {
     "id": "dec-aerofugia-zhuhai-booth",
     "scope": "沃飞长空",
     "date": "12.07",
@@ -500,6 +388,11 @@ const december2026 = (() => {
     "title": "沃飞长空在珠海航展展示 AE200 模拟舱和医疗舱段",
     "summary": "沃飞长空在金湾主展区 12 号馆 H12E15 展出 AE200 全尺寸飞行模拟舱、应急医疗构型舱段和移动充电设备。",
     "sources": [
+      [
+        "川观新闻",
+        "展品与现场体验",
+        "https://cbgc.scol.com.cn/news/8208080"
+      ],
       [
         "低小空",
         "展商名录与展位",
@@ -524,6 +417,11 @@ const december2026 = (() => {
         "21世纪经济报道",
         "12 月 11 日现场报道",
         "https://finance.eastmoney.com/news/11134,202612113953458629.html"
+      ],
+      [
+        "21世纪经济报道",
+        "展台现场",
+        "https://m.sfccn.com/2026/12-11/0MMDE0MDdfMjMzNTE0Mg.html"
       ]
     ],
     "details": [
@@ -538,9 +436,14 @@ const december2026 = (() => {
     "category": "品牌传播",
     "region": "中国",
     "topic": "品牌传播",
-    "title": "览翌航空列入珠海航展 12 号馆展商名录",
-    "summary": "本届中国航展的展位资料列有览翌航空，展位位于 12 号馆 H12E17。",
+    "title": "览翌航空在珠海航展展出 LE200",
+    "summary": "览翌在 12 号馆 H12E17 展出复合翼载人 eVTOL LE200，现场活动还包括飞控电子系统研发与适航合作。",
     "sources": [
+      [
+        "低空经济网",
+        "览翌展台及飞控合作",
+        "https://www.dikongjingji.com.cn/expo/7548.html"
+      ],
       [
         "低小空",
         "展商名录与展位",
@@ -558,7 +461,8 @@ const december2026 = (() => {
       ]
     ],
     "details": [
-      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。"
+      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。",
+      "昂际智航与柘飞航空参与 LE200 飞控电子系统合作。昂际智航负责设计、研发制造和适航支持。"
     ]
   },
   {
@@ -568,9 +472,14 @@ const december2026 = (() => {
     "category": "品牌传播",
     "region": "中国",
     "topic": "品牌传播",
-    "title": "天翎科列入珠海航展 12 号馆展商名录",
-    "summary": "本届中国航展的展位资料列有天翎科，展位位于 12 号馆 H12E18。",
+    "title": "天翎科在珠海航展展示全尺寸 L600",
+    "summary": "天翎科在 12 号馆 H12E18 展示倾转涵道翼 L600，机翼上的涵道风扇可随翼面改变推力方向。",
     "sources": [
+      [
+        "证券时报",
+        "现场报道",
+        "https://www.stcn.com/article/detail/4374156.html"
+      ],
       [
         "低小空",
         "展商名录与展位",
@@ -588,72 +497,8 @@ const december2026 = (() => {
       ]
     ],
     "details": [
-      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。"
-    ]
-  },
-  {
-    "id": "dec-volant-zhuhai-booth",
-    "scope": "沃兰特",
-    "date": "12.07",
-    "category": "品牌传播",
-    "region": "中国",
-    "topic": "品牌传播",
-    "title": "珠海航展前瞻展位表列有沃兰特",
-    "summary": "沃兰特列于金湾主展区 12 号馆的前瞻展位表。现场报道未见沃兰特独立展台。",
-    "sources": [
-      [
-        "低小空",
-        "展商名录与展位",
-        "https://dixiaokong.cn/airshow-2026"
-      ],
-      [
-        "科技区角",
-        "展位图梳理",
-        "https://m.x-techcon.com/article/212528.html"
-      ],
-      [
-        "中国航展集团",
-        "航展日期",
-        "https://www.airshow.com.cn/category_1205/index.aspx"
-      ],
-      [
-        "21世纪经济报道",
-        "12 月 11 日现场报道",
-        "https://finance.eastmoney.com/news/11134,202612113953458629.html"
-      ]
-    ],
-    "details": [
-      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。"
-    ]
-  },
-  {
-    "id": "dec-aridge-zhuhai-booth",
-    "scope": "小鹏汇天",
-    "date": "12.07",
-    "category": "品牌传播",
-    "region": "中国",
-    "topic": "品牌传播",
-    "title": "小鹏汇天列入珠海航展 12 号馆展商名录",
-    "summary": "本届中国航展的展位资料列有小鹏汇天，展位位于 12 号馆。",
-    "sources": [
-      [
-        "低小空",
-        "展商名录与展位",
-        "https://dixiaokong.cn/airshow-2026"
-      ],
-      [
-        "科技区角",
-        "展位图梳理",
-        "https://m.x-techcon.com/article/212528.html"
-      ],
-      [
-        "中国航展集团",
-        "航展日期",
-        "https://www.airshow.com.cn/category_1205/index.aspx"
-      ]
-    ],
-    "details": [
-      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。"
+      "第十六届中国国际航空航天博览会于 12 月 7 日在珠海开幕，12 号馆集中安排 eVTOL 等低空装备参展企业。",
+      "天翎科在航展期间展示了全尺寸验证机大角度转换飞行的画面，介绍垂直起降向巡航过渡的过程。"
     ]
   },
   {
@@ -777,11 +622,26 @@ const december2026 = (() => {
         "中国航展集团",
         "第十六届中国航展",
         "https://www.airshow.com.cn/category_1205/index.aspx"
+      ],
+      [
+        "低小空",
+        "展商名录与展位",
+        "https://dixiaokong.cn/airshow-2026"
+      ],
+      [
+        "科技区角",
+        "展位图梳理",
+        "https://m.x-techcon.com/article/212528.html"
+      ],
+      [
+        "21世纪经济报道",
+        "客舱设计",
+        "https://m.sfccn.com/2026/12-11/0MMDE0MDdfMjMzNTE0Mg.html"
       ]
     ],
     "details": [
       "载人构型公布的最大起飞重量为 5.7 吨。峰飞规划纯电和混合动力两个版本，分别面向都市圈短途接驳和较远的城际出行。",
-      "第十六届中国国际航空航天博览会在珠海举办，峰飞在金湾主展区 12 号馆展示该构型。"
+      "12 月 7 日，峰飞在珠海金湾主展区 12 号馆 H12W1 展出天际龙，次日发布 1+9 座载人构型。客舱过道高 1.85 米，舱内设有洗手间。"
     ]
   },
   {
@@ -794,6 +654,11 @@ const december2026 = (() => {
     "title": "沃飞长空与近 20 家产业链单位签约",
     "summary": "合作覆盖 AE200 系列的机体、机载设备、动力能源、试验和量产配套，以及模拟训练和维修保障。",
     "sources": [
+      [
+        "沃飞长空",
+        "12 月 8 日合作公告",
+        "https://www.aerofugia.com/news/2131232121675882498"
+      ],
       [
         "21世纪经济报道",
         "12 月 10 日签约报道",
@@ -870,10 +735,15 @@ const december2026 = (() => {
         "中国航展集团",
         "第十六届中国航展",
         "https://www.airshow.com.cn/category_1205/index.aspx"
+      ],
+      [
+        "亿邦动力",
+        "12 月 27 日产品与订单分析",
+        "https://www.ebrun.com/20261227/731038.shtml"
       ]
     ],
     "details": [
-      "会场的航空器签约合并披露了采购和意向，并包含电动固定翼飞机。现场还公布飞行培训、产教研学、低空文旅和融媒场景的合作方向。",
+      "签约涉及载人 eVTOL 和电动固定翼飞机，也包括采购意向。已获型号合格证和生产许可证的 RX1E-A、RX1E-S 属于固定翼机型。",
       "ZG-T6 型号合格证申请于 2026 年 2 月获受理，ZG-ONE 的型号合格证申请于 2024 年 9 月获受理。"
     ]
   },
@@ -896,6 +766,11 @@ const december2026 = (() => {
         "中国航展集团",
         "第十六届中国航展",
         "https://www.airshow.com.cn/category_1205/index.aspx"
+      ],
+      [
+        "21世纪经济报道",
+        "DF3000 展台",
+        "https://m.sfccn.com/2026/12-11/0MMDE0MDdfMjMzNTE0Mg.html"
       ]
     ],
     "details": [
@@ -926,6 +801,11 @@ const december2026 = (() => {
         "中国航展集团",
         "第十六届中国航展",
         "https://www.airshow.com.cn/category_1205/index.aspx"
+      ],
+      [
+        "经济观察报",
+        "车企参展情况",
+        "https://www.eeo.com.cn/2026/1211/1121576.shtml"
       ]
     ],
     "details": [
@@ -951,6 +831,11 @@ const december2026 = (() => {
         "中国航展集团",
         "第十六届中国航展",
         "https://www.airshow.com.cn/category_1205/index.aspx"
+      ],
+      [
+        "低空经济网",
+        "鸿鹄展台",
+        "https://www.cndkw.com/qiye/2728/"
       ]
     ],
     "details": [
@@ -1001,6 +886,11 @@ const december2026 = (() => {
         "中国航展集团",
         "第十六届中国航展",
         "https://www.airshow.com.cn/category_1205/index.aspx"
+      ],
+      [
+        "证券时报",
+        "订单与预付款",
+        "https://www.stcn.com/article/detail/4374156.html"
       ]
     ],
     "details": [
@@ -1031,6 +921,11 @@ const december2026 = (() => {
         "中国航展集团",
         "第十六届中国航展",
         "https://www.airshow.com.cn/category_1205/index.aspx"
+      ],
+      [
+        "鲁网",
+        "整机与座舱图片",
+        "https://f.sdnews.com.cn/xx/202612/t20261217_5342032.htm"
       ]
     ],
     "details": [
@@ -1056,6 +951,11 @@ const december2026 = (() => {
         "中国航展集团",
         "第十六届中国航展",
         "https://www.airshow.com.cn/category_1205/index.aspx"
+      ],
+      [
+        "广州日报",
+        "现场签约",
+        "https://huacheng.gz-cmc.com/pages/2026/12/08/c9515ee8d0c84af1bada1cddcb5e1e3f.html"
       ]
     ],
     "details": [
@@ -1116,6 +1016,11 @@ const december2026 = (() => {
         "中国航展集团",
         "第十六届中国航展",
         "https://www.airshow.com.cn/category_1205/index.aspx"
+      ],
+      [
+        "界面新闻",
+        "蓝色向量展台与预售进展",
+        "https://m.sohu.com/a/1113407687_313745"
       ]
     ],
     "details": [
@@ -1283,7 +1188,7 @@ const december2026 = (() => {
       ]
     ],
     "details": [
-      "试点评估把管制通话、ADS-B、航空器、天气和导航数据关联起来，重点测试通话转写、回放和训练应用。公告未把试点描述为已部署的运行安全系统。",
+      "试点评估把管制通话、ADS-B、航空器、天气和导航数据关联起来，重点测试通话转写、回放和训练应用。",
       "GANS 负责阿联酋民用和军用空中交通管理，并参与先进空中交通融入当地空域。ZEE 属于 Archer 的航空运行技术业务。"
     ]
   },
@@ -1295,8 +1200,13 @@ const december2026 = (() => {
     "region": "中国",
     "topic": "资本与经营",
     "title": "亿航智能境内运营主体签署 11.7 亿元增资协议",
-    "summary": "黑翼资产领投方及亿航管理层拟通过专项载体向亿航智能设备增资 11.7 亿元。交易完成后，上市公司预计间接持有境内主体 60.07% 权益并继续并表。",
+    "summary": "上海黑门股权投资基金领投的投资方与亿航管理层拟通过专项载体向亿航智能设备增资 11.7 亿元。交割后，上市公司预计间接持有境内主体 60.07% 的权益并继续并表。",
     "sources": [
+      [
+        "美国证监会",
+        "亿航增资公告原文",
+        "https://www.sec.gov/Archives/edgar/data/1759783/000119312526496760/d138481dex992.htm"
+      ],
       [
         "亿航智能",
         "12 月 15 日公司公告",
@@ -1314,8 +1224,8 @@ const december2026 = (() => {
       ]
     ],
     "details": [
-      "增资协议于 12 月 11 日签署，12 月 15 日对外披露。11.7 亿元包括黑翼资产领投方的 7.7 亿元和管理层投资方的 4 亿元，交割预计在 2027 年 1 月前后完成，仍取决于融资安排等条件。",
-      "协议设置三年内合格上市或退出安排。若条件未实现，专项载体可要求通过现金回购或与上市公司股份交换的方式退出。签约、交割和后续上市安排分别表述。"
+      "增资协议于 12 月 11 日签署，12 月 15 日对外披露。黑门领投的投资方拟出资 7.7 亿元，管理层投资方拟出资 4 亿元，交割预计在 2027 年 1 月前后完成，仍取决于融资安排等条件。",
+      "协议设置三年内合格上市或退出安排。若条件未实现，专项载体可要求通过现金回购或与上市公司股份交换的方式退出。"
     ]
   },
   {
@@ -1328,6 +1238,11 @@ const december2026 = (() => {
     "title": "亿航智能披露 2026 年第三季度业绩",
     "summary": "第三季度收入 1507.5 万元，同比下降 85.1%；交付 3 架 EH216 系列航空器，归属普通股股东的净亏损为 1.31 亿元。",
     "sources": [
+      [
+        "美国证监会",
+        "亿航第三季度业绩公告原文",
+        "https://www.sec.gov/Archives/edgar/data/1759783/000119312526496760/d138481dex991.htm"
+      ],
       [
         "亿航投资者关系",
         "12 月 15 日财报",
@@ -1351,9 +1266,14 @@ const december2026 = (() => {
     "category": "资本与经营",
     "region": "中国",
     "topic": "资本与经营",
-    "title": "峰飞航空启动红筹架构重组",
-    "summary": "宁德时代董事会审议峰飞境外控股主体 AutoFlightX 的股权重组，全体股东拟按原比例将权益镜像平移至境内新设的峰飞航空（苏州）股份有限公司。",
+    "title": "峰飞航空拟拆除红筹架构，宁德时代董事会通过重组议案",
+    "summary": "峰飞境外控股主体 AutoFlightX 的全体股东拟将权益按原比例转至境内新设的峰飞航空（苏州）股份有限公司。宁德时代拟保留 30.40% 的权益。",
     "sources": [
+      [
+        "宁德时代",
+        "2026-107 号公告原件",
+        "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-12/2026-12-17/9178ACBFF9-26AADEF73386E2F311FB7D963164AB9E.PDF"
+      ],
       [
         "宁德时代",
         "12 月 17 日交易公告",
@@ -1372,18 +1292,18 @@ const december2026 = (() => {
     ],
     "details": [
       "公告列出的步骤包括设立峰飞股份、原股东或关联方增资、峰飞股份收购峰飞香港所持境内运营主体 100% 股权，以及 AutoFlight 回购原股东所持境外股份。",
-      "重组前后，宁德时代及关联方合计权益比例均为 30.40%。公告将交易目的表述为满足业务发展需要，未宣布上市申请或上市时间表。"
+      "宁德时代目前通过香港时代持有 AutoFlightX 30.40% 股权。按重组方案，宁德时代将改由宁波问鼎持有峰飞股份相同比例的股份。"
     ]
   },
   {
     "id": "dec-ndrc-private-major-projects",
     "scope": "国内",
-    "date": "12.22",
+    "date": "12.03",
     "category": "中央政策",
     "region": "中国",
     "topic": "中央政策",
     "title": "八部门支持民营企业主动谋划低空装备重大项目",
-    "summary": "国家发展改革委等八部门公布实施方案，支持民企在低空装备等领域主动谋划发起重大项目；符合条件的项目可按程序纳入国家重大项目。",
+    "summary": "国家发展改革委等八部门印发实施方案，支持民营企业在低空装备等领域主动发起重大项目。符合条件的项目可按程序纳入国家重大项目。",
     "sources": [
       [
         "国家发展改革委",
@@ -1397,8 +1317,7 @@ const december2026 = (() => {
       ]
     ],
     "details": [
-      "发改投资〔2026〕1766号文件于12月3日印发、12月22日公开。方案提出拓展民企参与国家重大项目的渠道，支持在人工智能、商业航天、低空装备等领域主动谋划发起项目。",
-      "该措施是项目参与机制安排，未对单一企业授予资金或适航许可。"
+      "发改投资〔2026〕1766 号文件于 12 月 3 日印发、12 月 22 日公开。民企可以在人工智能、商业航天、低空装备等领域提出项目建议，申请纳入国家重大项目。该方案未指定具体受资助企业。"
     ]
   },
   {
@@ -1491,8 +1410,8 @@ const december2026 = (() => {
     "category": "试飞进展",
     "region": "美国",
     "topic": "试飞进展",
-    "title": "Joby 披露拟用于早期客运的 N549JX 悬停试飞",
-    "summary": "Joby 公布 N549JX 电动空中出租车垂直离地并进入悬停的画面；该机此前获得 FAA 特别适航证。",
+    "title": "Joby 的 N549JX 完成悬停测试",
+    "summary": "这架电动空中出租车在试飞中垂直离地并进入悬停。Joby 计划将其用于早期客运。",
     "sources": [
       [
         "Joby Aviation",
@@ -1506,8 +1425,7 @@ const december2026 = (() => {
       ]
     ],
     "details": [
-      "Joby 12月15日披露该架航空器获 FAA 特别适航证。12月23日公开的画面未明确试飞实际日期及地点。",
-      "这架航空器为公司拟用于早期客运的机体；特别适航证及悬停画面均不代表完成型号合格审定或启动 TIA 符合性取证飞行。"
+      "12 月 23 日首次公开的试飞画面显示 N549JX 离地后保持悬停。该机已取得 FAA 特别适航证，客运服务仍需另外获得运行批准。"
     ]
   },
   {
@@ -1911,37 +1829,6 @@ const december2026 = (() => {
     ]
   },
   {
-    "id": "dec-mot-ccar135-136",
-    "scope": "国内",
-    "date": "12.16",
-    "category": "中央政策",
-    "region": "中国",
-    "topic": "中央政策",
-    "title": "交通运输部公布修订版 CCAR-135 与 CCAR-136 运行规则",
-    "summary": "修订后的第135部将旅客座位数9座及以下特殊类别航空器的定期及不定期载客、载货飞行纳入相关条款，空中游览规则调整至第136部。",
-    "sources": [
-      [
-        "交通运输部",
-        "第25号令（CCAR-135）",
-        "https://xxgk.mot.gov.cn/jigou/fgs/202612/t20261216_4229982.html"
-      ],
-      [
-        "交通运输部",
-        "第26号令（CCAR-136）",
-        "https://xxgk.mot.gov.cn/jigou/fgs/202612/t20261216_4229983.html"
-      ],
-      [
-        "交通运输部法制司",
-        "第25号令政策解读",
-        "https://www.mot.gov.cn/gongkai/zcjd/202612/t20261217_4230037.html"
-      ]
-    ],
-    "details": [
-      "两部规章于12月16日官网公开，2027年1月1日起施行。第135.3条新增旅客座位数9座及以下特殊类别航空器的定期及不定期载客或载货飞行；第135.23条将安全管理体系要求扩充到全部商业载客许可证持有人。",
-      "第135.3条同时明确民用无人驾驶航空器的经营性通用航空飞行不适用本规则，按相关无人驾驶航空器运行规定管理。此次修订为部分有人驾驶载人 eVTOL 未来运行审定提供制度衔接，不代表机型已取证或航线获准。"
-    ]
-  },
-  {
     "id": "dec-avic-ga-airworthiness-service",
     "scope": "国内",
     "date": "12.08",
@@ -1975,7 +1862,7 @@ const december2026 = (() => {
     "region": "中国",
     "topic": "订单与合作",
     "title": "追梦空天启动 DF3000 航电联合概念设计并推进采购合作",
-    "summary": "追梦空天与昂际智航、柘飞航空宣布启动 DF3000 适航构型机载电子学系统联合概念设计；另与零界航空签署战略合作协议。",
+    "summary": "追梦空天与昂际智航、柘飞航空启动 DF3000 机载电子系统联合概念设计，另与零界航空就两款机型达成采购合作。",
     "sources": [
       [
         "经济参考报",
@@ -1983,19 +1870,145 @@ const december2026 = (() => {
         "https://www.jjckb.cn/20261210/a9f505024ce14a97bd1550830a04dc19/c.html"
       ],
       [
-        "昂际航电",
-        "公司活动公告",
-        "https://www.aviagesystems.com/news/angjihangzhanga"
-      ],
-      [
         "零界航空",
         "合作公告转载",
         "https://www.laernoc.com/newsinfo/2132310227444436992"
+      ],
+      [
+        "上海证券报",
+        "联合设计范围",
+        "https://www.cnstock.com/commonDetail/842014"
+      ],
+      [
+        "泰伯网",
+        "采购合作",
+        "https://www.taibo.cn/newsflashes/33451272"
       ]
     ],
     "details": [
-      "昂际智航是先进空中交通航电技术企业；柘飞航空参与航电系统集成相关合作。三方围绕 DF3000 的机载电子学系统开展联合概念设计。",
-      "零界航空是低空运力运营与场景合作方；双方就20架 DF600 和10架 DF3000 达成采购合作，公告未明确对应客运构型、最终交付承诺或交付日期。"
+      "联合概念设计针对 DF3000 适航构型，合作从首飞阶段的飞控软件支持延伸到机载电子系统设计。",
+      "追梦空天与零界航空于 12 月 8 日签署战略合作协议，采购合作涉及 20 架 DF600 和 10 架 DF3000。"
+    ]
+  },
+  {
+    "id": "dec-joby-n549jx-sac",
+    "scope": "Joby",
+    "date": "12.15",
+    "region": "美国",
+    "category": "适航与技术",
+    "topic": "适航与技术",
+    "title": "Joby 的 N549JX 获 FAA 特别适航证",
+    "summary": "美国联邦航空局为这架 JAS4-1 电动空中出租车颁发单机特别适航证。该证书不代表整个型号已获批准。",
+    "sources": [
+      [
+        "Joby Aviation",
+        "12 月 15 日公告",
+        "https://x.com/jobyaviation/status/2132888910305079606"
+      ],
+      [
+        "AVweb",
+        "特别适航证与试飞进度",
+        "https://avweb.com/aviation-news/joby-hover-test-planned-passenger-aircraft/"
+      ],
+      [
+        "FlyingCars.report",
+        "机型与注册信息",
+        "https://flyingcars.report/news/2026-12-23-joby-n549jx-hover-video/"
+      ]
+    ],
+    "details": [
+      "Joby 于 12 月 15 日披露获证进展，12 月 23 日公布同一架飞机的悬停测试画面。特别适航证针对特定航空器，型号合格审定则要验证整个型号设计是否符合适航要求。"
+    ]
+  },
+  {
+    "id": "dec-zhefei-avionics",
+    "scope": "国内",
+    "date": "12.07",
+    "region": "中国",
+    "category": "供应链",
+    "topic": "供应链",
+    "title": "柘飞航空完成数千万元融资，推进飞控和飞管系统适航验证",
+    "summary": "中网投领投本轮融资。柘飞航空为多款载人 eVTOL 提供飞控技术，参与览翌 LE200 和追梦空天 DF3000 的研发。",
+    "sources": [
+      [
+        "北京商报",
+        "融资及资金用途",
+        "https://www.bbtnews.com.cn/2026/1207/613364.shtml"
+      ],
+      [
+        "投资界",
+        "融资与企业背景",
+        "https://news.pedaily.cn/202612/572873.shtml"
+      ],
+      [
+        "上海证券报",
+        "两款机型合作进展",
+        "https://www.cnstock.com/commonDetail/842014"
+      ]
+    ],
+    "details": [
+      "12 月 7 日披露的本轮融资将用于飞控、飞行管理系统的适航验证和核心产品研发。顺为资本、白云金控和浦东创投等参与跟投。",
+      "柘飞航空曾为 DF3000 混动模式首飞提供飞控软件支持，并参与 LE200 转换试飞。两款机型随后分别推进机载电子系统概念设计和飞控电子系统适航协作。"
+    ]
+  },
+  {
+    "id": "dec-australia-national-aam",
+    "date": "12.21",
+    "region": "澳大利亚",
+    "scope": "国际",
+    "category": "国家战略",
+    "topic": "国家战略",
+    "title": "澳大利亚发布首份国家先进空中交通战略",
+    "summary": "澳大利亚政府提出改善区域与城市间交通、发展本土产业、统筹市场和基础设施规划三项重点。",
+    "details": [
+      "战略列出医疗转运、偏远地区运输和灾害响应等应用方向。联邦政府计划在 2027 年与各州、领地政府及行业机构共同制定行动计划，明确分工。"
+    ],
+    "sources": [
+      [
+        "澳大利亚基础设施与交通部",
+        "12 月 21 日公告",
+        "https://www.infrastructure.gov.au/department/media/news/preparing-australia-future-aviation"
+      ],
+      [
+        "澳大利亚政府",
+        "国家战略全文",
+        "https://www.drones.gov.au/sites/default/files/documents/National%20Advanced%20Air%20Mobility%20Strategy%C2%A0Dec%202026.pdf"
+      ],
+      [
+        "澳大利亚政府",
+        "战略及行动计划",
+        "https://www.drones.gov.au/policies-and-initiatives/policies/advanced-air-mobility"
+      ]
+    ]
+  },
+  {
+    "id": "dec-huayu-as300-prototype",
+    "scope": "华羽先翔",
+    "region": "中国",
+    "topic": "试飞进展",
+    "category": "试飞进展",
+    "date": "12.23",
+    "title": "华羽先翔鸿鹄 AS300 新一代样机完成首飞",
+    "summary": "新一代全倾转旋翼样机完成垂直起飞、空中飞行和着陆，验证总体设计优化后动力、飞控与能源系统的协同工作。",
+    "details": [
+      "早期验证机先后完成离地和旋翼倾转验证。新一代样机将此前分别验证的技术集成到同一架飞机上，下一步计划扩展飞行包线、开展多科目试飞。"
+    ],
+    "sources": [
+      [
+        "证券时报·人民财讯",
+        "12 月 23 日首飞消息",
+        "https://stcn.com/article/detail/4392237.html"
+      ],
+      [
+        "环球网",
+        "12 月 24 日试飞科目与照片",
+        "https://finance.sina.com.cn/roll/2026-12-24/doc-inkffsni7538876.shtml"
+      ],
+      [
+        "中国经营报",
+        "12 月 27 日研发进展",
+        "https://kandian.sina.cn/article_6248544856_174713a5802003zxz8.html?from=mil"
+      ]
     ]
   }
 ];
@@ -2103,7 +2116,7 @@ const december2026 = (() => {
   ],
   [
     "沃兰特",
-    "自贡网和上海证券报围绕 VE25-100 有人驾驶五边航线试飞单独报道。珠海航展前瞻名录和现场横向报道也有提及。 亿欧年度低空经济领军企业榜单中亦列名；红星新闻网报道以成都入选企业为主，相关品牌出现在完整榜单资料中。",
+    "自贡网和上海证券报围绕 VE25-100 有人驾驶五边航线试飞单独报道。 亿欧年度低空经济领军企业榜单中亦列名；红星新闻网报道以成都入选企业为主，相关品牌出现在完整榜单资料中。",
     [
       [
         "自贡网｜自贡五边航线试飞",
@@ -2231,7 +2244,7 @@ const december2026 = (() => {
         "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
       ]
     ],
-    "自贡网和上海证券报围绕 VE25-100 有人驾驶五边航线试飞单独报道。珠海航展前瞻名录和现场横向报道也有提及。 亿欧年度低空经济领军企业榜单中亦列名；红星新闻网报道以成都入选企业为主，相关品牌出现在完整榜单资料中。"
+    "自贡网和上海证券报围绕 VE25-100 有人驾驶五边航线试飞单独报道。 亿欧年度低空经济领军企业榜单中亦列名；红星新闻网报道以成都入选企业为主，相关品牌出现在完整榜单资料中。"
   ]
 ];
  const highlights=highlightIds.map(id=>detailedEvents.find(event=>event.id===id));
@@ -2239,6 +2252,6 @@ const december2026 = (() => {
   report:{cutoff:'截至12月28日',metrics:[],summaries:[],industry,events,stats:[],voiceMentions},
   media,social:[],eventSources,detailBySource,detailedEvents,
   edition:{period:'2026 年 12 月 · 截至12月28日',photo:'dec21-joby-dubai.webp',photoAlt:'Joby 电动空中出租车在迪拜运行验证飞行',photoCredit:'Joby Aviation',photoUrl:'https://www.jobyaviation.com/news/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports',events:highlights},
-  judgment:{"headline":"海外深化审定与飞行验证，国内推进政策与产业化","regions":[["海外","英国 CAA 与 EASA 确立 Valo 联合审定基础，Vertical 完成飞机级关键设计评审；Eve 工程样机完成全过渡试飞，Joby 披露拟用于早期客运的航空器悬停画面。迪拜运行验证与越南嘉莱试点方案推进分别体现中东、东南亚探索区域应用的不同阶段，均不等同于商业客运开通。"],["国内","八部门支持民营企业主动谋划低空装备重大项目，交通运输部公布第135部与第136部运行规则修订，明确部分载客航空器及运营审定衔接。珠海航展推动载人构型和量产配套集中披露，沃飞公布审定阶段进展，峰飞启动红筹重组及昆山产业园建设，长沙验证公共航路试验段。"]]}
+  judgment:{"headline":"海外验证飞行与机场接驳，国内推进取证与量产准备","regions":[["海外","Joby 在迪拜两座起降场之间完成验证飞行，SkyDrive 在泰国研究机场接驳。巴西 Eve 的工程样机完成全过渡试飞。"],["国内","珠海航展上，峰飞发布 1+9 座载人构型，沃飞展示医疗转运与地面补能方案。峰飞拟重组股权，昆山产业园开工，沃飞 AE200-100 进入型号审定第四阶段。"]]}
  };
 })();
