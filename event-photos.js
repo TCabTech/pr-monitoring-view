@@ -165,7 +165,20 @@ const eventPhotos = {
  "2026-09|峰飞航空|09.10|订单与合作": {
   "file": "event-photos/event-73.webp",
   "article": "https://huacheng.gz-cmc.com/pages/2026/09/11/958b5bbbccec4dd29e1ecea2ff51f470.html"
- }
+ },
+ "2026-12|Eve|12.22|试飞进展": {"file":"event-photos/dec28-eve-transition.webp","article":"https://www.ainonline.com/aviation-news/futureflight/2026-12-22/eve-achieves-full-evtol-wing-borne-transition-flight","alt":"Eve 工程样机全过渡试飞"},
+ "2026-12|Joby|12.23|试飞进展": {"file":"event-photos/dec28-joby-n549jx.webp","article":"https://avweb.com/aviation-news/joby-hover-test-planned-passenger-aircraft/","alt":"Joby N549JX 悬停画面"},
+ "2026-12|亿航智能|12.23|试飞进展": {"file":"event-photos/dec28-ehang-yueliang.webp","article":"https://laernoc.com/newsinfo/2135929021102428160","alt":"月亮岛 EH216-S 试验现场"},
+ "2026-12|亿航智能|12.21|海外进展": {"file":"event-photos/dec28-ehang-mexico-aifa.webp","article":"https://a21.com.mx/drones/2026/12/22/exhibe-aifa-dron-electrico-para-pasajeros/","alt":"墨西哥 AIFA 机场 EH216-S 展示"},
+ "2026-12|时的科技|12.18|品牌传播": {"file":"event-photos/dec28-eo-top10.webp","article":"https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml","alt":"亿欧2026中国低空经济领军企业 TOP10 榜单"},
+ "2026-12|峰飞航空|12.18|品牌传播": {"file":"event-photos/dec28-eo-top10.webp","article":"https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml","alt":"亿欧2026中国低空经济领军企业 TOP10 榜单"},
+ "2026-12|沃飞长空|12.18|品牌传播": {"file":"event-photos/dec28-eo-top10.webp","article":"https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml","alt":"亿欧2026中国低空经济领军企业 TOP10 榜单"},
+ "2026-12|沃兰特|12.18|品牌传播": {"file":"event-photos/dec28-eo-top10.webp","article":"https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml","alt":"亿欧2026中国低空经济领军企业 TOP10 榜单"},
+ "2026-12|华羽先翔|12.18|品牌传播": {"file":"event-photos/dec28-eo-top10.webp","article":"https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml","alt":"亿欧2026中国低空经济领军企业 TOP10 榜单"},
+ "2026-12|零重力|12.18|品牌传播": {"file":"event-photos/dec28-eo-top10.webp","article":"https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml","alt":"亿欧2026中国低空经济领军企业 TOP10 榜单"},
+ "2026-12|齐飞航空|12.18|品牌传播": {"file":"event-photos/dec28-eo-top10.webp","article":"https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml","alt":"亿欧2026中国低空经济领军企业 TOP10 榜单"},
+ "2026-12|尚飞航空|12.18|品牌传播": {"file":"event-photos/dec28-eo-top10.webp","article":"https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml","alt":"亿欧2026中国低空经济领军企业 TOP10 榜单"},
+ "2026-12|御风未来|12.18|品牌传播": {"file":"event-photos/dec28-eo-top10.webp","article":"https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml","alt":"亿欧2026中国低空经济领军企业 TOP10 榜单"}
 };
 // Verified images from the associated articles and event records.
 Object.assign(eventPhotos, {

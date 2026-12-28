@@ -1374,6 +1374,629 @@ const december2026 = (() => {
       "公告列出的步骤包括设立峰飞股份、原股东或关联方增资、峰飞股份收购峰飞香港所持境内运营主体 100% 股权，以及 AutoFlight 回购原股东所持境外股份。",
       "重组前后，宁德时代及关联方合计权益比例均为 30.40%。公告将交易目的表述为满足业务发展需要，未宣布上市申请或上市时间表。"
     ]
+  },
+  {
+    "id": "dec-ndrc-private-major-projects",
+    "scope": "国内",
+    "date": "12.22",
+    "category": "中央政策",
+    "region": "中国",
+    "topic": "中央政策",
+    "title": "八部门支持民营企业主动谋划低空装备重大项目",
+    "summary": "国家发展改革委等八部门公布实施方案，支持民企在低空装备等领域主动谋划发起重大项目；符合条件的项目可按程序纳入国家重大项目。",
+    "sources": [
+      [
+        "国家发展改革委",
+        "通知原文",
+        "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261221_1410716.html"
+      ],
+      [
+        "国家发展改革委",
+        "实施方案全文",
+        "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/P020261221328331303661.pdf"
+      ]
+    ],
+    "details": [
+      "发改投资〔2026〕1766号文件于12月3日印发、12月22日公开。方案提出拓展民企参与国家重大项目的渠道，支持在人工智能、商业航天、低空装备等领域主动谋划发起项目。",
+      "该措施是项目参与机制安排，未对单一企业授予资金或适航许可。"
+    ]
+  },
+  {
+    "id": "dec-eve-full-transition",
+    "scope": "Eve",
+    "date": "12.22",
+    "category": "试飞进展",
+    "region": "巴西",
+    "topic": "试飞进展",
+    "title": "Eve 工程样机完成全过渡试飞",
+    "summary": "Eve 披露全尺寸工程样机完成垂直起飞、持续机翼承载飞行和垂直着陆的转换过程，最后一架次达到85节。",
+    "sources": [
+      [
+        "Eve Air Mobility",
+        "公司公告及试飞图片",
+        "https://www.prnewswire.com/news-releases/eve-air-mobility-completes-full-evtol-transition-to-wing-borne-flight-302973633.html"
+      ],
+      [
+        "AIN",
+        "独立行业报道",
+        "https://www.ainonline.com/aviation-news/futureflight/2026-12-22/eve-achieves-full-evtol-wing-borne-transition-flight"
+      ]
+    ],
+    "details": [
+      "试飞在巴西进行，使用升力与巡航分离构型的工程样机。八架次逐步扩大验证范围；最后一架次达到85节，约157公里/小时。",
+      "Eve 计划于2027年开始组装六架用于符合性验证的样机，由巴西国家民航局主导型号审定；工程样机的试飞不代表已取得型号合格证。"
+    ]
+  },
+  {
+    "id": "dec-autoflight-kunshan-park",
+    "scope": "峰飞航空",
+    "date": "12.21",
+    "category": "资本与经营",
+    "region": "中国",
+    "topic": "资本与经营",
+    "title": "峰飞绿色航空产业园在昆山开工",
+    "summary": "新园区集研发、试制、测试验证、适航支持与整机制造于一体，全部建成后设计年产能最高2000架航空器。",
+    "sources": [
+      [
+        "峰飞航空",
+        "企业公告",
+        "https://www.autoflight.com/en/news/duplicate-of-autoflight-unveils-v5000-matrix-19-seat-passenger-evtol-a/"
+      ],
+      [
+        "上海证券报",
+        "现场报道",
+        "https://www.cnstock.com/commonDetail/845749"
+      ],
+      [
+        "新华财经",
+        "12月22日报道",
+        "https://www.cnfin.com/gs-lb/detail/20261222/4512149_1.html"
+      ]
+    ],
+    "details": [
+      "12月21日，项目在昆山市淀山湖镇开工。园区建筑面积约10.3万平方米，设置复合材料、部件装配、喷涂及总装等制造区域，以及试验设施。",
+      "2000架为全部建成后的规划设计产能，并非当期实际产量或交付量。"
+    ]
+  },
+  {
+    "id": "dec-ehang-changsha-yueliang",
+    "scope": "亿航智能",
+    "date": "12.23",
+    "category": "试飞进展",
+    "region": "中国",
+    "topic": "试飞进展",
+    "title": "亿航 EH216-S 在长沙月亮岛完成不载人航路验证",
+    "summary": "长沙低空集团联合贵旅通航、亿航智能开展设备测试与试验飞行，验证湘江低空公共航路月亮岛约2公里试验段的地面保障协同。",
+    "sources": [
+      [
+        "潇湘晨报",
+        "报道转载",
+        "https://laernoc.com/newsinfo/2135929021102428160"
+      ],
+      [
+        "圆象低空产业观察",
+        "现场验证解读",
+        "https://yuanxiangsky.com/N/2514.html"
+      ]
+    ],
+    "details": [
+      "测试于12月21至23日在月亮岛城市空中交通示范中心开展，涉及场地、空域、通信、气象及应急处置等保障能力。长沙低空集团是当地低空产业与基础设施推进主体，贵旅通航为通航合作方。",
+      "规划中的湘江低空公共航路约117公里，横跨长沙、湘潭、岳阳。此次只验证率先建成的2公里试验段，并非载客航线开通。"
+    ]
+  },
+  {
+    "id": "dec-joby-n549jx-hover",
+    "scope": "Joby",
+    "date": "12.23",
+    "category": "试飞进展",
+    "region": "美国",
+    "topic": "试飞进展",
+    "title": "Joby 披露拟用于早期客运的 N549JX 悬停试飞",
+    "summary": "Joby 公布 N549JX 电动空中出租车垂直离地并进入悬停的画面；该机此前获得 FAA 特别适航证。",
+    "sources": [
+      [
+        "Joby Aviation",
+        "12月23日官方社媒原帖",
+        "https://x.com/jobyaviation/status/2135804755309916440"
+      ],
+      [
+        "AVweb",
+        "12月24日独立报道",
+        "https://avweb.com/aviation-news/joby-hover-test-planned-passenger-aircraft/"
+      ]
+    ],
+    "details": [
+      "Joby 12月15日披露该架航空器获 FAA 特别适航证。12月23日公开的画面未明确试飞实际日期及地点。",
+      "这架航空器为公司拟用于早期客运的机体；特别适航证及悬停画面均不代表完成型号合格审定或启动 TIA 符合性取证飞行。"
+    ]
+  },
+  {
+    "id": "dec-vietnam-gialai-pilot",
+    "scope": "国际",
+    "date": "12.18",
+    "category": "地方政策",
+    "region": "越南",
+    "topic": "地方政策",
+    "title": "越南政府要求嘉莱省完善无人驾驶空中出租车试点方案",
+    "summary": "越南政府办公厅要求嘉莱省吸收相关部委意见、完善无人驾驶空中出租车试点方案，并明确试点范围、运行条件与监督责任。",
+    "sources": [
+      [
+        "嘉莱省委官方信息网",
+        "政府办公厅文件解读",
+        "https://gialai.dcs.vn/van-hoa-xa-hoi/-/view-content/710652/gia-lai-duoc-giao-trien-khai-de-an-thi-diem-taxi-bay-khong-nguoi-lai"
+      ],
+      [
+        "越南之声",
+        "当地报道",
+        "https://english.vov.vn/en/economy/gia-lai-asked-to-complete-pilot-project-for-unmanned-air-taxis-post1360153.vov"
+      ]
+    ],
+    "details": [
+      "文件编号13066/VPCP-CN，日期为12月18日。建设部负责专业条件评估；科技部负责标准及受控技术测试指导；国防部门负责空域、飞行许可与监督。",
+      "嘉莱省此前提出在归仁及符吉机场周边探索旅游、机场接驳等应用；方案仍需按权限完善和依法组织实施。"
+    ]
+  },
+  {
+    "id": "dec-ehang-mexico-aifa",
+    "scope": "亿航智能",
+    "date": "12.21",
+    "category": "海外进展",
+    "region": "墨西哥",
+    "topic": "海外进展",
+    "title": "EH216-S 在墨西哥城费利佩·安赫莱斯国际机场公开展示",
+    "summary": "墨西哥运营商 Air Mobility 与 AIFA 机场公开展示 EH216-S，双方拟探索接驳机场、市区和旅游区域的空中交通方案。",
+    "sources": [
+      [
+        "A21",
+        "墨西哥当地行业报道",
+        "https://a21.com.mx/drones/2026/12/22/exhibe-aifa-dron-electrico-para-pasajeros/"
+      ],
+      [
+        "Mexico Business News",
+        "当地报道",
+        "https://mexicobusiness.news/es/aerospace/news/movilidad-aerea-apunta-taxis-en-mexico-para-2027"
+      ]
+    ],
+    "details": [
+      "Air Mobility 是墨西哥先进空中交通运营方；费利佩·安赫莱斯国际机场位于墨西哥城北部。此次为12月21日的机场静态展示及合作项目介绍。",
+      "团队拟探索机场至市区、物流与旅游区域的航路，实际运行仍需基础设施和监管审批。"
+    ]
+  },
+  {
+    "id": "dec-hengqin-low-altitude-plan",
+    "scope": "国内",
+    "date": "12.10",
+    "category": "地方政策",
+    "region": "中国",
+    "topic": "地方政策",
+    "title": "横琴发布低空经济高质量发展行动方案",
+    "summary": "横琴粤澳深度合作区公布行动方案，提出澳琴跨境、湾区跨域、横琴全岛三类场景，发展新型航空器研发、试验检测认证、运营服务及人才培养。",
+    "sources": [
+      [
+        "横琴粤澳深度合作区发展改革和统计局",
+        "12月10日发布会",
+        "https://www.hengqin.gov.cn/drs/zwgk/xxgk/xxdt/content/post_3966305.html"
+      ],
+      [
+        "横琴粤澳深度合作区发展改革和统计局",
+        "12月21日方案解读",
+        "https://www.hengqin.gov.cn/drs/zwgk/xxgk/xxdt/content/post_3968482.html"
+      ]
+    ],
+    "details": [
+      "方案于12月10日全空间智能无人体系场景创新发布会亮相，后续正式对外发布。提出到2029年建设管控、通感、航路、气象、起降、数据及海陆空一体化码头等七类基础设施。",
+      "相关措施涉及跨境航路、口岸通关、标准互认探索及试验检测认证服务，并非已开通跨境客运航线。"
+    ]
+  },
+  {
+    "id": "dec-shenyang-regulation",
+    "scope": "国内",
+    "date": "12.22",
+    "category": "地方政策",
+    "region": "中国",
+    "topic": "地方政策",
+    "title": "沈阳公布低空经济促进条例实施安排",
+    "summary": "沈阳市人大常委会召开新闻发布会介绍首部低空经济综合性地方法规，涵盖产业发展、基础设施、应用场景和安全保障等，将于2027年1月1日起施行。",
+    "sources": [
+      [
+        "沈阳市人民政府",
+        "12月23日政务信息",
+        "https://www.shenyang.gov.cn/zwgk/zwdt/bmdt/202612/t20261223_5137133.html"
+      ],
+      [
+        "新华社",
+        "12月22日发布会报道",
+        "https://www1.xinhuanet.com/20261222/556794307f704646a92e689eba2fb3fe/c.html"
+      ]
+    ],
+    "details": [
+      "条例共七章四十六条，明确低空空域与航空器监管及飞行活动安全要求，统筹基础设施建设和运营。",
+      "应用场景包括交通运输、医疗救护、应急救援及文旅消费，强调以安全为前提，推动市场化和规模化应用。"
+    ]
+  },
+  {
+    "id": "dec-aerofugia-ae200-stage4",
+    "scope": "沃飞长空",
+    "date": "12.22",
+    "category": "适航与技术",
+    "region": "中国",
+    "topic": "适航与技术",
+    "title": "沃飞长空披露 AE200-100 已进入型号审定第四阶段",
+    "summary": "公开报道显示 AE200-100 已进入型号合格证审定第四阶段，企业力争2027年完成取证；后续年度回访披露已转入常态化全包线试飞。",
+    "sources": [
+      [
+        "红星新闻网",
+        "12月22日报道",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
+      ],
+      [
+        "中国经济时报",
+        "12月24日年度回访",
+        "https://kandian.sina.cn/article_1749604875_6848da0b01901s08m.html"
+      ]
+    ],
+    "details": [
+      "第四阶段为符合性验证相关阶段，不等同于已经完成所有符合性试验或取得型号合格证。费岚在12月24日回访中将2027年取证列为首要任务。"
+    ]
+  },
+  {
+    "id": "dec-aerofugia-konglian-order",
+    "scope": "沃飞长空",
+    "date": "12.09",
+    "category": "订单与合作",
+    "region": "中国",
+    "topic": "订单与合作",
+    "title": "沃飞长空与空联捷行签署增购及授权服务中心协议",
+    "summary": "双方在珠海航展签署 AE200 系列飞机增购协议及 ASF 授权协议，拟在高邮开展航空器销售、运营、维修保障和培训。",
+    "sources": [
+      [
+        "财联社",
+        "航展独立报道",
+        "https://api3.cls.cn/share/article/2558960?app=&os=CailianpressWeb&sv=843"
+      ],
+      [
+        "红星新闻",
+        "现场报道",
+        "https://static.cdsb.com/micropub/Articles/202612/3a90ce113d978a8da19bc041841d3f7e.html"
+      ]
+    ],
+    "details": [
+      "空联捷行／天辰航空科技是低空运营及服务合作方，此次增购继2025年11月亚洲通航展首次认购后达成。授权服务中心合作涉及销售、运营、维修及备件支持。",
+      "各方同时探索跨城市低空运营布局，尚未公布增购数量和常态化航线开通时间。"
+    ]
+  },
+  {
+    "id": "dec-aerofugia-factory-update",
+    "scope": "沃飞长空",
+    "date": "12.09",
+    "category": "资本与经营",
+    "region": "中国",
+    "topic": "资本与经营",
+    "title": "沃飞长空披露成都工厂一期完工并进入设备调试",
+    "summary": "公司首席市场官费岚介绍，成都 eVTOL 工厂一期工程已完工，正在设备调试和量产机型预生产，预计2027年投产后可实现年产50架。",
+    "sources": [
+      [
+        "证券时报",
+        "12月9日采访",
+        "https://www.stcn.com/article/detail/4373786.html"
+      ]
+    ],
+    "details": [
+      "该信息在珠海航展期间披露。50架为2027年投产后预计的年产能力，不代表现有产量。"
+    ]
+  },
+  {
+    "id": "dec-aerofugia-eo-top10",
+    "scope": "沃飞长空",
+    "date": "12.18",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "沃飞长空入选亿欧年度低空经济领军企业 TOP10",
+    "summary": "亿欧在上海数智经济赋能未来城市活动发布2026中国低空经济领军企业 TOP10，沃飞长空入选。",
+    "sources": [
+      [
+        "红星新闻网",
+        "12月22日报道",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
+      ],
+      [
+        "飞象网",
+        "同届榜单发布报道",
+        "https://www.cctime.com/html/2026-12-22/1748806.htm"
+      ]
+    ],
+    "details": [
+      "榜单由行业信息和智库平台亿欧发布，持续观察技术、商业落地和成长性等维度，同届同类入选企业包括华羽先翔。"
+    ]
+  },
+  {
+    "id": "dec-huayu-eo-top10",
+    "scope": "华羽先翔",
+    "date": "12.18",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "华羽先翔入选亿欧低空经济领军企业 TOP10",
+    "summary": "亿欧发布2026中国低空经济领军企业 TOP10，华羽先翔入选，并获 WIA 2026年度创新奖。",
+    "sources": [
+      [
+        "飞象网",
+        "企业获奖报道",
+        "https://www.cctime.com/html/2026-12-22/1748806.htm"
+      ],
+      [
+        "红星新闻网",
+        "同届榜单报道",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
+      ]
+    ],
+    "details": [
+      "亿欧是产业信息和智库平台，本届榜单于12月18日在上海发布。同届同类入选企业包括沃飞长空。WIA 年度创新奖为另一个奖项。"
+    ]
+  },
+  {
+    "id": "dec-tcab-eo-top10",
+    "scope": "时的科技",
+    "date": "12.18",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "时的科技入选亿欧年度低空经济领军企业 TOP10",
+    "summary": "亿欧在上海发布2026中国低空经济领军企业 TOP10，时的科技列入榜单。",
+    "sources": [
+      [
+        "红星新闻网",
+        "同届榜单完整图片",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
+      ],
+      [
+        "飞象网",
+        "12月18日榜单发布时间",
+        "https://www.cctime.com/html/2026-12-22/1748806.htm"
+      ]
+    ],
+    "details": [
+      "榜单由产业信息与智库平台亿欧发布，从技术成熟度、市场落地、品牌及成长等维度观察企业。完整同届名单包括时的科技、峰飞航空、沃飞长空、沃兰特、华羽先翔、零重力、齐飞航空、尚飞航空、御风未来及云圣智能；排名不分先后。"
+    ]
+  },
+  {
+    "id": "dec-autoflight-eo-top10",
+    "scope": "峰飞航空",
+    "date": "12.18",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "峰飞航空入选亿欧年度低空经济领军企业 TOP10",
+    "summary": "亿欧在上海发布2026中国低空经济领军企业 TOP10，峰飞航空列入榜单。",
+    "sources": [
+      [
+        "红星新闻网",
+        "同届榜单完整图片",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
+      ],
+      [
+        "飞象网",
+        "12月18日榜单发布时间",
+        "https://www.cctime.com/html/2026-12-22/1748806.htm"
+      ]
+    ],
+    "details": [
+      "榜单由产业信息与智库平台亿欧发布，从技术成熟度、市场落地、品牌及成长等维度观察企业。完整同届名单包括时的科技、峰飞航空、沃飞长空、沃兰特、华羽先翔、零重力、齐飞航空、尚飞航空、御风未来及云圣智能；排名不分先后。"
+    ]
+  },
+  {
+    "id": "dec-volant-eo-top10",
+    "scope": "沃兰特",
+    "date": "12.18",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "沃兰特入选亿欧年度低空经济领军企业 TOP10",
+    "summary": "亿欧在上海发布2026中国低空经济领军企业 TOP10，沃兰特列入榜单。",
+    "sources": [
+      [
+        "红星新闻网",
+        "同届榜单完整图片",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
+      ],
+      [
+        "飞象网",
+        "12月18日榜单发布时间",
+        "https://www.cctime.com/html/2026-12-22/1748806.htm"
+      ]
+    ],
+    "details": [
+      "榜单由产业信息与智库平台亿欧发布，从技术成熟度、市场落地、品牌及成长等维度观察企业。完整同届名单包括时的科技、峰飞航空、沃飞长空、沃兰特、华羽先翔、零重力、齐飞航空、尚飞航空、御风未来及云圣智能；排名不分先后。"
+    ]
+  },
+  {
+    "id": "dec-zero-eo-top10",
+    "scope": "零重力",
+    "date": "12.18",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "零重力入选亿欧年度低空经济领军企业 TOP10",
+    "summary": "亿欧在上海发布2026中国低空经济领军企业 TOP10，零重力列入榜单。",
+    "sources": [
+      [
+        "红星新闻网",
+        "同届榜单完整图片",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
+      ],
+      [
+        "飞象网",
+        "12月18日榜单发布时间",
+        "https://www.cctime.com/html/2026-12-22/1748806.htm"
+      ]
+    ],
+    "details": [
+      "榜单由产业信息与智库平台亿欧发布，从技术成熟度、市场落地、品牌及成长等维度观察企业。完整同届名单包括时的科技、峰飞航空、沃飞长空、沃兰特、华羽先翔、零重力、齐飞航空、尚飞航空、御风未来及云圣智能；排名不分先后。"
+    ]
+  },
+  {
+    "id": "dec-qifei-eo-top10",
+    "scope": "齐飞航空",
+    "date": "12.18",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "齐飞航空入选亿欧年度低空经济领军企业 TOP10",
+    "summary": "亿欧在上海发布2026中国低空经济领军企业 TOP10，齐飞航空列入榜单。",
+    "sources": [
+      [
+        "红星新闻网",
+        "同届榜单完整图片",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
+      ],
+      [
+        "飞象网",
+        "12月18日榜单发布时间",
+        "https://www.cctime.com/html/2026-12-22/1748806.htm"
+      ]
+    ],
+    "details": [
+      "榜单由产业信息与智库平台亿欧发布，从技术成熟度、市场落地、品牌及成长等维度观察企业。完整同届名单包括时的科技、峰飞航空、沃飞长空、沃兰特、华羽先翔、零重力、齐飞航空、尚飞航空、御风未来及云圣智能；排名不分先后。"
+    ]
+  },
+  {
+    "id": "dec-shangfei-eo-top10",
+    "scope": "尚飞航空",
+    "date": "12.18",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "尚飞航空入选亿欧年度低空经济领军企业 TOP10",
+    "summary": "亿欧在上海发布2026中国低空经济领军企业 TOP10，尚飞航空列入榜单。",
+    "sources": [
+      [
+        "红星新闻网",
+        "同届榜单完整图片",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
+      ],
+      [
+        "飞象网",
+        "12月18日榜单发布时间",
+        "https://www.cctime.com/html/2026-12-22/1748806.htm"
+      ]
+    ],
+    "details": [
+      "榜单由产业信息与智库平台亿欧发布，从技术成熟度、市场落地、品牌及成长等维度观察企业。完整同届名单包括时的科技、峰飞航空、沃飞长空、沃兰特、华羽先翔、零重力、齐飞航空、尚飞航空、御风未来及云圣智能；排名不分先后。"
+    ]
+  },
+  {
+    "id": "dec-yufeng-eo-top10",
+    "scope": "御风未来",
+    "date": "12.18",
+    "category": "品牌传播",
+    "region": "中国",
+    "topic": "品牌传播",
+    "title": "御风未来入选亿欧年度低空经济领军企业 TOP10",
+    "summary": "亿欧在上海发布2026中国低空经济领军企业 TOP10，御风未来列入榜单。",
+    "sources": [
+      [
+        "红星新闻网",
+        "同届榜单完整图片",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
+      ],
+      [
+        "飞象网",
+        "12月18日榜单发布时间",
+        "https://www.cctime.com/html/2026-12-22/1748806.htm"
+      ]
+    ],
+    "details": [
+      "榜单由产业信息与智库平台亿欧发布，从技术成熟度、市场落地、品牌及成长等维度观察企业。完整同届名单包括时的科技、峰飞航空、沃飞长空、沃兰特、华羽先翔、零重力、齐飞航空、尚飞航空、御风未来及云圣智能；排名不分先后。"
+    ]
+  },
+  {
+    "id": "dec-mot-ccar135-136",
+    "scope": "国内",
+    "date": "12.16",
+    "category": "中央政策",
+    "region": "中国",
+    "topic": "中央政策",
+    "title": "交通运输部公布修订版 CCAR-135 与 CCAR-136 运行规则",
+    "summary": "修订后的第135部将旅客座位数9座及以下特殊类别航空器的定期及不定期载客、载货飞行纳入相关条款，空中游览规则调整至第136部。",
+    "sources": [
+      [
+        "交通运输部",
+        "第25号令（CCAR-135）",
+        "https://xxgk.mot.gov.cn/jigou/fgs/202612/t20261216_4229982.html"
+      ],
+      [
+        "交通运输部",
+        "第26号令（CCAR-136）",
+        "https://xxgk.mot.gov.cn/jigou/fgs/202612/t20261216_4229983.html"
+      ],
+      [
+        "交通运输部法制司",
+        "第25号令政策解读",
+        "https://www.mot.gov.cn/gongkai/zcjd/202612/t20261217_4230037.html"
+      ]
+    ],
+    "details": [
+      "两部规章于12月16日官网公开，2027年1月1日起施行。第135.3条新增旅客座位数9座及以下特殊类别航空器的定期及不定期载客或载货飞行；第135.23条将安全管理体系要求扩充到全部商业载客许可证持有人。",
+      "第135.3条同时明确民用无人驾驶航空器的经营性通用航空飞行不适用本规则，按相关无人驾驶航空器运行规定管理。此次修订为部分有人驾驶载人 eVTOL 未来运行审定提供制度衔接，不代表机型已取证或航线获准。"
+    ]
+  },
+  {
+    "id": "dec-avic-ga-airworthiness-service",
+    "scope": "国内",
+    "date": "12.08",
+    "category": "产业基础设施",
+    "region": "中国",
+    "topic": "产业基础设施",
+    "title": "航空工业通飞低空装备适航服务中心揭牌运营",
+    "summary": "航空工业通飞低空装备适航服务中心在珠海航展揭牌，落地横琴粤澳深度合作区，提供覆盖低空装备全生命周期的一站式适航服务。",
+    "sources": [
+      [
+        "珠海市人民政府",
+        "揭牌及签约报道",
+        "https://www.zhuhai.gov.cn/xw/xwzx/zhyw/content/post_3966171.html"
+      ],
+      [
+        "粤港澳大湾区门户网",
+        "服务中心报道",
+        "https://www.cnbayarea.org.cn/news/special/platform/content/mpost_1346222.html"
+      ]
+    ],
+    "details": [
+      "中心面向航空器研发设计、生产制造、试验验证和适航支持等环节，并与珠海市低空产业投资运营有限公司、亿维特等单位签约。",
+      "航空工业通飞依托通用航空器研发制造及适航取证实践搭建专业服务平台，中心不替代民航主管部门的审定职权。"
+    ]
+  },
+  {
+    "id": "dec-dream-df3000-collaboration",
+    "scope": "追梦空天",
+    "date": "12.08",
+    "category": "订单与合作",
+    "region": "中国",
+    "topic": "订单与合作",
+    "title": "追梦空天启动 DF3000 航电联合概念设计并推进采购合作",
+    "summary": "追梦空天与昂际智航、柘飞航空宣布启动 DF3000 适航构型机载电子学系统联合概念设计；另与零界航空签署战略合作协议。",
+    "sources": [
+      [
+        "经济参考报",
+        "12月8日联合设计项目报道",
+        "https://www.jjckb.cn/20261210/a9f505024ce14a97bd1550830a04dc19/c.html"
+      ],
+      [
+        "昂际航电",
+        "公司活动公告",
+        "https://www.aviagesystems.com/news/angjihangzhanga"
+      ],
+      [
+        "零界航空",
+        "合作公告转载",
+        "https://www.laernoc.com/newsinfo/2132310227444436992"
+      ]
+    ],
+    "details": [
+      "昂际智航是先进空中交通航电技术企业；柘飞航空参与航电系统集成相关合作。三方围绕 DF3000 的机载电子学系统开展联合概念设计。",
+      "零界航空是低空运力运营与场景合作方；双方就20架 DF600 和10架 DF3000 达成采购合作，公告未明确对应客运构型、最终交付承诺或交付日期。"
+    ]
   }
 ];
  const industry = [];
@@ -1394,7 +2017,7 @@ const december2026 = (() => {
  const voiceMentions=[
   [
     "时的科技",
-    "E20 安全设计专题以时的科技为单一研究对象，讨论飞控冗余、动力和电池配置以及工程验证。珠海航展横向报道也将时的科技列作行业参照。",
+    "E20 安全设计专题以时的科技为单一研究对象，讨论飞控冗余、动力和电池配置以及工程验证。珠海航展横向报道也将时的科技列作行业参照。 亿欧年度低空经济领军企业榜单中亦列名；红星新闻网报道以成都入选企业为主，相关品牌出现在完整榜单资料中。",
     [
       [
         "挖贝网｜E20 安全设计专题",
@@ -1403,12 +2026,16 @@ const december2026 = (() => {
       [
         "21世纪经济报道｜珠海航展观察",
         "https://finance.eastmoney.com/news/11134,202612113953458629.html"
+      ],
+      [
+        "红星新闻网｜亿欧领军企业榜单（名单提及）",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
       ]
     ]
   ],
   [
     "沃飞长空",
-    "AE200 的集中签约获独立报道，媒体按量产配套、模拟训练和维修保障拆解合作。珠海航展横向报道将其作为供应链协同的案例。",
+    "AE200 的集中签约获独立报道，媒体按量产配套、模拟训练和维修保障拆解合作。珠海航展横向报道将其作为供应链协同的案例。 年末独立报道还跟进型号审定阶段、工厂量产准备、增购与运营配套；中国经济时报以费岚年度回访反映2027年取证规划。",
     [
       [
         "21世纪经济报道｜AE200 供应链签约",
@@ -1417,12 +2044,28 @@ const december2026 = (() => {
       [
         "21世纪经济报道｜珠海航展观察",
         "https://finance.eastmoney.com/news/11134,202612113953458629.html"
+      ],
+      [
+        "红星新闻｜低空经济领军企业榜单及审定进展",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
+      ],
+      [
+        "中国经济时报｜年度回访",
+        "https://kandian.sina.cn/article_1749604875_6848da0b01901s08m.html"
+      ],
+      [
+        "证券时报｜工厂一期与产能规划",
+        "https://www.stcn.com/article/detail/4373786.html"
+      ],
+      [
+        "财联社｜增购及运营配套",
+        "https://api3.cls.cn/share/article/2558960?app=&os=CailianpressWeb&sv=843"
       ]
     ]
   ],
   [
     "峰飞航空",
-    "V5000 的 1+9 座构型发布形成单独报道。随后独立财经媒体围绕峰飞红筹架构重组、股东权益平移和境内经营数据分别成稿。",
+    "V5000 的 1+9 座构型发布形成单独报道。随后独立财经媒体围绕峰飞红筹架构重组、股东权益平移和境内经营数据分别成稿。 昆山产业园开工获上海证券报和新华财经独立跟进，关注研发制造能力及未来设计产能。 亿欧年度低空经济领军企业榜单中亦列名；红星新闻网报道以成都入选企业为主，相关品牌出现在完整榜单资料中。",
     [
       [
         "证券时报｜V5000 载人构型",
@@ -1443,12 +2086,24 @@ const december2026 = (() => {
       [
         "澎湃新闻｜峰飞航空股权重组",
         "https://www.thepaper.cn/newsDetail_forward_34731481"
+      ],
+      [
+        "上海证券报｜昆山绿色航空产业园开工",
+        "https://www.cnstock.com/commonDetail/845749"
+      ],
+      [
+        "新华财经｜昆山智造基地",
+        "https://www.cnfin.com/gs-lb/detail/20261222/4512149_1.html"
+      ],
+      [
+        "红星新闻网｜亿欧领军企业榜单（名单提及）",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
       ]
     ]
   ],
   [
     "沃兰特",
-    "自贡网和上海证券报围绕 VE25-100 有人驾驶五边航线试飞单独报道。珠海航展前瞻名录和现场横向报道也有提及。",
+    "自贡网和上海证券报围绕 VE25-100 有人驾驶五边航线试飞单独报道。珠海航展前瞻名录和现场横向报道也有提及。 亿欧年度低空经济领军企业榜单中亦列名；红星新闻网报道以成都入选企业为主，相关品牌出现在完整榜单资料中。",
     [
       [
         "自贡网｜自贡五边航线试飞",
@@ -1461,6 +2116,10 @@ const december2026 = (() => {
       [
         "21世纪经济报道｜珠海航展观察",
         "https://finance.eastmoney.com/news/11134,202612113953458629.html"
+      ],
+      [
+        "红星新闻网｜亿欧领军企业榜单（名单提及）",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
       ]
     ]
   ]
@@ -1476,9 +2135,13 @@ const december2026 = (() => {
       [
         "21世纪经济报道｜珠海航展观察",
         "https://finance.eastmoney.com/news/11134,202612113953458629.html"
+      ],
+      [
+        "红星新闻网｜亿欧领军企业榜单（名单提及）",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
       ]
     ],
-    "E20 安全设计专题以时的科技为单一研究对象，讨论飞控冗余、动力和电池配置以及工程验证。珠海航展横向报道也将时的科技列作行业参照。"
+    "E20 安全设计专题以时的科技为单一研究对象，讨论飞控冗余、动力和电池配置以及工程验证。珠海航展横向报道也将时的科技列作行业参照。 亿欧年度低空经济领军企业榜单中亦列名；红星新闻网报道以成都入选企业为主，相关品牌出现在完整榜单资料中。"
   ],
   [
     "沃飞长空",
@@ -1490,9 +2153,25 @@ const december2026 = (() => {
       [
         "21世纪经济报道｜珠海航展观察",
         "https://finance.eastmoney.com/news/11134,202612113953458629.html"
+      ],
+      [
+        "红星新闻｜低空经济领军企业榜单及审定进展",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
+      ],
+      [
+        "中国经济时报｜年度回访",
+        "https://kandian.sina.cn/article_1749604875_6848da0b01901s08m.html"
+      ],
+      [
+        "证券时报｜工厂一期与产能规划",
+        "https://www.stcn.com/article/detail/4373786.html"
+      ],
+      [
+        "财联社｜增购及运营配套",
+        "https://api3.cls.cn/share/article/2558960?app=&os=CailianpressWeb&sv=843"
       ]
     ],
-    "AE200 的集中签约获独立报道，媒体按量产配套、模拟训练和维修保障拆解合作。珠海航展横向报道将其作为供应链协同的案例。"
+    "AE200 的集中签约获独立报道，媒体按量产配套、模拟训练和维修保障拆解合作。珠海航展横向报道将其作为供应链协同的案例。 年末独立报道还跟进型号审定阶段、工厂量产准备、增购与运营配套；中国经济时报以费岚年度回访反映2027年取证规划。"
   ],
   [
     "峰飞航空",
@@ -1516,9 +2195,21 @@ const december2026 = (() => {
       [
         "澎湃新闻｜峰飞航空股权重组",
         "https://www.thepaper.cn/newsDetail_forward_34731481"
+      ],
+      [
+        "上海证券报｜昆山绿色航空产业园开工",
+        "https://www.cnstock.com/commonDetail/845749"
+      ],
+      [
+        "新华财经｜昆山智造基地",
+        "https://www.cnfin.com/gs-lb/detail/20261222/4512149_1.html"
+      ],
+      [
+        "红星新闻网｜亿欧领军企业榜单（名单提及）",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
       ]
     ],
-    "V5000 的 1+9 座构型发布形成单独报道。随后独立财经媒体围绕峰飞红筹架构重组、股东权益平移和境内经营数据分别成稿。"
+    "V5000 的 1+9 座构型发布形成单独报道。随后独立财经媒体围绕峰飞红筹架构重组、股东权益平移和境内经营数据分别成稿。 昆山产业园开工获上海证券报和新华财经独立跟进，关注研发制造能力及未来设计产能。 亿欧年度低空经济领军企业榜单中亦列名；红星新闻网报道以成都入选企业为主，相关品牌出现在完整榜单资料中。"
   ],
   [
     "沃兰特",
@@ -1534,16 +2225,20 @@ const december2026 = (() => {
       [
         "21世纪经济报道｜珠海航展观察",
         "https://finance.eastmoney.com/news/11134,202612113953458629.html"
+      ],
+      [
+        "红星新闻网｜亿欧领军企业榜单（名单提及）",
+        "https://news.chengdu.cn/2026/1222/6b2a286673acf671f89bb19c.shtml"
       ]
     ],
-    "自贡网和上海证券报围绕 VE25-100 有人驾驶五边航线试飞单独报道。珠海航展前瞻名录和现场横向报道也有提及。"
+    "自贡网和上海证券报围绕 VE25-100 有人驾驶五边航线试飞单独报道。珠海航展前瞻名录和现场横向报道也有提及。 亿欧年度低空经济领军企业榜单中亦列名；红星新闻网报道以成都入选企业为主，相关品牌出现在完整榜单资料中。"
   ]
 ];
  const highlights=highlightIds.map(id=>detailedEvents.find(event=>event.id===id));
  return {
-  report:{cutoff:'截至12月21日',metrics:[],summaries:[],industry,events,stats:[],voiceMentions},
+  report:{cutoff:'截至12月28日',metrics:[],summaries:[],industry,events,stats:[],voiceMentions},
   media,social:[],eventSources,detailBySource,detailedEvents,
-  edition:{period:'2026 年 12 月 · 截至12月21日',photo:'dec21-joby-dubai.webp',photoAlt:'Joby 电动空中出租车在迪拜运行验证飞行',photoCredit:'Joby Aviation',photoUrl:'https://www.jobyaviation.com/news/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports',events:highlights},
-  judgment:{"headline":"海外推进审定与运行验证，国内补齐标准和资本安排","regions":[["海外","英国 CAA 与 EASA 确立 Valo 联合审定基础，Vertical 随后完成飞机级关键设计评审。Joby 在迪拜两座已认证垂直起降场之间完成有人驾驶运行验证飞行，商业载客仍待航空器审定和运行批准。"],["国内","民航局就低空飞行高度规范征求意见，杭州产业大会发布标准、安全和网联体系成果。珠海航展集中披露载人构型和量产配套后，亿航智能公布境内主体增资安排，峰飞启动红筹架构重组。"]]}
+  edition:{period:'2026 年 12 月 · 截至12月28日',photo:'dec21-joby-dubai.webp',photoAlt:'Joby 电动空中出租车在迪拜运行验证飞行',photoCredit:'Joby Aviation',photoUrl:'https://www.jobyaviation.com/news/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports',events:highlights},
+  judgment:{"headline":"海外深化审定与飞行验证，国内推进政策与产业化","regions":[["海外","英国 CAA 与 EASA 确立 Valo 联合审定基础，Vertical 完成飞机级关键设计评审；Eve 工程样机完成全过渡试飞，Joby 披露拟用于早期客运的航空器悬停画面。迪拜运行验证与越南嘉莱试点方案推进分别体现中东、东南亚探索区域应用的不同阶段，均不等同于商业客运开通。"],["国内","八部门支持民营企业主动谋划低空装备重大项目，交通运输部公布第135部与第136部运行规则修订，明确部分载客航空器及运营审定衔接。珠海航展推动载人构型和量产配套集中披露，沃飞公布审定阶段进展，峰飞启动红筹重组及昆山产业园建设，长沙验证公共航路试验段。"]]}
  };
 })();

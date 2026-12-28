@@ -928,12 +928,43 @@ const november2026 = (() => {
     "details": [
       "公开展商资料列示易飞智造展位为 12 号馆 H12W6。EF20 是展出计划中的载人机型，与同日总装下线的 EF7 是两个型号。"
     ]
+  },
+  {
+    "id": "nov-faa-helicopter-separation",
+    "scope": "国际",
+    "date": "11.24",
+    "category": "监管标准",
+    "region": "美国",
+    "topic": "监管标准",
+    "title": "FAA 发布直升机及动力升力航空器空管间隔程序修订",
+    "summary": "FAA 发布 JO 7110.808 通告，将临时航空器间隔程序纳入空中交通管制指令，涉及繁忙机场进离场路径相交时的雷达间隔要求。",
+    "sources": [
+      [
+        "FAA",
+        "通告原文及发布日期",
+        "https://www.faa.gov/regulations_policies/orders_notices/index.cfm/go/document.information/documentID/1046097"
+      ],
+      [
+        "FAA",
+        "文件全文",
+        "https://www.faa.gov/documentLibrary/media/Notice/2026-09-17_Notice_7110.808_7-2-1_Helicopter_Separation_Procedures_FINAL.pdf"
+      ],
+      [
+        "The eVTOL Times",
+        "12月23日实施报道",
+        "https://evtoltimes.com/faas-radar-separation-rule-for-helicopters-and-powered-lift-becomes-permanent-december-24/"
+      ]
+    ],
+    "details": [
+      "通告于11月24日发布，相关修订12月24日起实施。其适用范围涉及B、C类空域及终端雷达服务区域，覆盖直升机及动力升力航空器。",
+      "规定涉及空中交通管制间隔程序，可能影响未来机场接驳航线的运行规划，并不构成任何 eVTOL 型号认证进展。"
+    ]
   }
 ];
  for (const {scope,date,category,title,summary,sources} of lateNovember) {
   const [label,,url]=sources[0];
   const copy='<strong>'+title+'</strong>。'+summary;
-  if(scope==='国内') industry.push([date,scope,category,copy,label,url]);
+  if(scope==='国内'||scope==='国际') industry.push([date,scope,category,copy,label,url]);
   else (events[scope]??=[]).push([date,category,copy,label,url]);
  }
  const detailedEvents = [...reviewedHighlights,...earnings,...otherDetails,...monthEndDetails,...lateNovember];
