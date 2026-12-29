@@ -290,11 +290,12 @@ function coverage(reportMonth){
 }
 function socialCoverage(reportMonth){
  const social=monthlySocial[reportMonth].filter(([brand])=>monitoredBrands.has(brand));
- const columns=['品牌','公众号','视频号','领英','抖音','小红书','主要内容'];
+ const columns=reportMonth==='12'?['品牌','公众号','视频号','抖音','小红书','领英','主要内容']:['品牌','公众号','视频号','领英','抖音','小红书','主要内容'];
  const max=Math.max(1,...social.flatMap(row=>row.slice(1,6).map(x=>Number(x)||0)));
  const rows=social.map(([brand,...fields])=>{
   const theme=fields.pop();
-  return '<tr><th scope="row">'+esc(brand)+'</th>'+fields.map(value=>'<td class="heat-cell">'+(!value?'<span class="muted" aria-label="无发文或暂无统计">—</span>':'<strong style="--heat:'+(0.07+Number(value)/max*0.23).toFixed(3)+'">'+esc(value)+'</strong>')+'</td>').join('')+'<td>'+esc(theme)+'</td></tr>';
+  if(reportMonth==='12')fields.push(...fields.splice(2,1));
+  return '<tr><th scope="row">'+esc(brand)+'</th>'+fields.map(value=>'<td class="heat-cell">'+(value==null||(reportMonth!=='12'&&!value)?'<span class="muted" aria-label="暂无统计">—</span>':'<strong style="--heat:'+(0.07+Number(value)/max*0.23).toFixed(3)+'">'+esc(value)+'</strong>')+'</td>').join('')+'<td>'+esc(theme)+'</td></tr>';
  }).join('');
  return '<section class="card monitor-block" id="social"><div class="card-head"><h2>社媒发文</h2><span class="muted">2026 年 '+Number(reportMonth)+' 月</span></div>'+
   '<div class="table-wrap" tabindex="0" role="region" aria-label="社媒发文数据"><table class="social-table"><thead><tr>'+columns.map(label=>'<th scope="col">'+esc(label)+'</th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table></div>'+(['11','12'].includes(reportMonth)?'':'<p class="footnote">— 表示无发文或暂无统计。主要内容根据当月品牌动态归纳。</p>')+'</section>';
@@ -401,7 +402,7 @@ function reports(){
    const attachments=monitoringReports[key]||[];
    return '<section class="history-row"><div class="history-month"><h3>'+label+'</h3>'+
     '<div class="report-actions">'+btn('查看月报','report-month',m,'button report-view')+
-    reportPdfLink('下载月报 PDF',key+'.pdf?v='+(m==='12'?'review-1228':m==='08'?'december-14':m==='11'?'review-1228':'month-end-pdf'),'button upload-button report-download',key+'-舆情月报.pdf')+'</div></div>'+
+    reportPdfLink('下载月报 PDF',key+'.pdf?v='+(m==='12'?'social-1229':m==='08'?'december-14':m==='11'?'review-1228':'month-end-pdf'),'button upload-button report-download',key+'-舆情月报.pdf')+'</div></div>'+
     '<details class="monitoring-archive"><summary>新浪舆情通原始报告</summary>'+
     (attachments.length?'<ul>'+attachments.map(([brand,slug])=>{
      const path='yqt/'+key+'/'+slug+'.pdf'+(m==='11'?'?v=november-stats':'');

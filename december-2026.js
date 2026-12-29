@@ -2250,7 +2250,12 @@ const december2026 = (() => {
  const highlights=highlightIds.map(id=>detailedEvents.find(event=>event.id===id));
  return {
   report:{cutoff:'截至12月28日',metrics:[],summaries:[],industry,events,stats:[],voiceMentions},
-  media,social:[],eventSources,detailBySource,detailedEvents,
+  media,social:[
+   ['时的科技',null,null,null,null,null,'—'],
+   ['沃飞长空',13,5,3,4,0,'围绕珠海航展，介绍 AE200 展机、应急医疗构型和地面补能方案。'],
+   ['峰飞航空',4,2,7,3,3,'珠海航展首发 V5000 天际龙低空公务机，昆山 eVTOL 智造基地动工。'],
+   ['沃兰特',1,1,0,0,4,'VE25-100 首次完成有人驾驶五边航线飞行。']
+  ],eventSources,detailBySource,detailedEvents,
   edition:{period:'2026 年 12 月 · 截至12月28日',photo:'dec21-joby-dubai.webp',photoAlt:'Joby 电动空中出租车在迪拜运行验证飞行',photoCredit:'Joby Aviation',photoUrl:'https://www.jobyaviation.com/news/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports',events:highlights},
   judgment:{"headline":"海外验证飞行与机场接驳，国内推进取证与量产准备","regions":[["海外","Joby 在迪拜两座起降场之间完成验证飞行，SkyDrive 在泰国研究机场接驳。巴西 Eve 的工程样机完成全过渡试飞。"],["国内","珠海航展上，峰飞发布 1+9 座载人构型，沃飞展示医疗转运与地面补能方案。峰飞拟重组股权，昆山产业园开工，沃飞 AE200-100 进入型号审定第四阶段。"]]}
  };
