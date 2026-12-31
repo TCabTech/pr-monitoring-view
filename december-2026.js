@@ -2010,6 +2010,143 @@ const december2026 = (() => {
         "https://kandian.sina.cn/article_6248544856_174713a5802003zxz8.html?from=mil"
       ]
     ]
+  },
+  {
+    "id": "dec-yivtol-uae-szero",
+    "scope": "YIVTOL",
+    "date": "12.23",
+    "region": "阿联酋",
+    "category": "海外进展",
+    "topic": "海外进展",
+    "title": "YIVTOL 在阿联酋完成 S-ZERO 首次交付及首飞",
+    "summary": "深圳厂商 YIVTOL 将首架当地交付的单座超轻型 S-ZERO 交给 LOOTAH Robotics，并完成当地首飞和操作培训。",
+    "details": [
+      "双方签署独家经销协议，拟设立展厅，并就超轻型 eVTOL 的安全和监管要求与阿联酋民航主管部门沟通。"
+    ],
+    "sources": [
+      [
+        "YIVTOL",
+        "企业公告及签约照片",
+        "https://www.yivtol.com/newsinfo/yivtol-lootah-robotics-uae-s-zero-delivery-maiden-flight.html"
+      ]
+    ]
+  },
+  {
+    "id": "dec-autoflight-mui-wo-trial",
+    "scope": "峰飞航空",
+    "date": "12.29",
+    "region": "中国香港",
+    "category": "试飞进展",
+    "topic": "试飞进展",
+    "title": "峰飞 V2000CG 在香港梅窝完成沙盒公开演示",
+    "summary": "两吨级货运型 V2000CG 凯瑞鸥在香港低空经济「监管沙盒 X」试点中完成公开演示，项目面向跨境低空物流验证。",
+    "details": [
+      "该机型最大商载为 400 公斤。峰飞 6 月入选首批试点，12 月 9 日起在梅窝分阶段试飞。香港特区政府透过沙盒测试复杂空域及大载荷应用。"
+    ],
+    "sources": [
+      [
+        "香港特区政府运输及物流局",
+        "12 月 29 日活动致辞",
+        "https://www.info.gov.hk/gia/general/202612/29/P2026122900567.htm"
+      ],
+      [
+        "新华财经",
+        "演示及阶段进展",
+        "https://www.cnfin.com/gs-lb/detail/20261229/4515494_1.html"
+      ],
+      [
+        "证券时报",
+        "飞行演示报道",
+        "https://www.stcn.com/article/detail/4400837.html"
+      ]
+    ]
+  },
+  {
+    "id": "dec-aerofugia-langzhong-ae200",
+    "scope": "沃飞长空",
+    "date": "12.30",
+    "region": "中国",
+    "category": "试飞进展",
+    "topic": "试飞进展",
+    "title": "沃飞 AE200 在阆中完成开放空域航线验证",
+    "summary": "AE200 在阆中古城至嘉陵江一带试飞，以人机协同方式验证复杂航线飞行能力。",
+    "details": [
+      "这是 AE200 首次在开放空域完成此类人机协同试飞，验证了航空器在复杂航线上的飞行能力。"
+    ],
+    "sources": [
+      [
+        "四川日报",
+        "现场报道及试飞照片",
+        "https://4g.scdaily.cn/wap/scrb/20261231/1098298.html"
+      ],
+      [
+        "中国青年报",
+        "12 月 30 日报道",
+        "https://kandian.sina.cn/article_1726918143_66eeadff02001yji7.html"
+      ]
+    ]
+  },
+  {
+    "id": "dec-ehang-sri-lanka-aoc",
+    "scope": "亿航智能",
+    "date": "12.30",
+    "region": "斯里兰卡",
+    "category": "海外进展",
+    "topic": "海外进展",
+    "title": "亿航斯里兰卡运营实体获商业运行许可",
+    "summary": "斯里兰卡民航局向 EHANG LANKA 颁发航空运营人证书（AOC），授权其使用 EH216-S 开展当地商业载客等业务。颁证当天进行了付费载客飞行。",
+    "details": [
+      "斯里兰卡民航局负责当地民航监管。EHANG LANKA 是亿航在斯里兰卡的运营实体和证书持有人。当地在 11 月 11 日完成首次正式载人演示。AOC 授权运营人按批准范围运行。",
+      "项目首个运行点设在斯里兰卡民航局总部，锡吉里耶等后续地点仍处于筹划阶段。"
+    ],
+    "sources": [
+      [
+        "亿航智能",
+        "12 月 30 日公司公告及颁证照片",
+        "https://www.globenewswire.com/news-release/2026/12/30/3428549/0/en/ehang-obtains-first-evtol-air-operator-certificate-outside-china-in-sri-lanka-advancing-commercial-operations-of-its-global-fast-track-program.html"
+      ],
+      [
+        "Daily Mirror",
+        "当地独立报道",
+        "https://www.dailymirror.lk/latest-news/EHang-wins-historic-drone-flight-approval/342-358311"
+      ],
+      [
+        "斯里兰卡民航局",
+        "11 月首次载人演示公告",
+        "https://www.caa.lk/en/news/710-sri-lanka-marks-a-historic-milestone-with-first-official-demonstration-of-an-evtol-passenger-aircraft"
+      ]
+    ]
+  },
+  {
+    "id": "dec-mot-ccar135-revision",
+    "scope": "国内",
+    "date": "12.16",
+    "category": "运行监管",
+    "region": "中国",
+    "topic": "运行监管",
+    "title": "交通运输部公布修订后的 CCAR-135 运行合格审定规则",
+    "summary": "修订后的规则将旅客座位数 9 座及以下的特殊类别航空器纳入定期和不定期载客或载货运行条款。",
+    "sources": [
+      [
+        "交通运输部",
+        "第 25 号令原文",
+        "https://xxgk.mot.gov.cn/jigou/fgs/202612/t20261216_4229982.html"
+      ],
+      [
+        "交通运输部",
+        "政策解读",
+        "https://www.mot.gov.cn/gongkai/zcjd/202612/t20261217_4230037.html"
+      ],
+      [
+        "中国民航局",
+        "规则全文",
+        "https://www.caac.gov.cn/xxgk/fdzdgknr/mhgz/art/2026/art_fc8044876229460c8292eb0059628c63.html"
+      ]
+    ],
+    "details": [
+      "新版自 2027 年 1 月 1 日起施行。第 135.3 条规定适用范围，并将空中游览交由《商业非运输运营人运行合格审定规则》管理。",
+      "此项修订明确小型商业运输运营人的运行审定依据。航空器型号审定与运营人获准开展商业飞行仍是两个审批环节。"
+    ]
   }
 ];
  const industry = [];
@@ -2026,7 +2163,7 @@ const december2026 = (() => {
   if(scope==='国内'||scope==='国际') industry.push([date,scope,category,copy,label,url]);
   else (events[scope]??=[]).push([date,category,copy,label,url]);
  }
- const highlightIds=["dec-vertical-valo-cri","dec-icao-bangkok","dec-joby-dubai-vertiport-flight","dec-vertical-valo-cdr","dec-caac-height-consultation","dec-low-altitude-equipment-standards","dec-shunde-verification-fund","dec-autoflight-v5000-cabin"];
+ const highlightIds=["dec-vertical-valo-cri","dec-icao-bangkok","dec-joby-dubai-vertiport-flight","dec-ehang-sri-lanka-aoc","dec-mot-ccar135-revision","dec-caac-height-consultation","dec-low-altitude-equipment-standards","dec-autoflight-v5000-cabin"];
  const voiceMentions=[
   [
     "时的科技",
@@ -2247,16 +2384,41 @@ const december2026 = (() => {
     "自贡网和上海证券报围绕 VE25-100 有人驾驶五边航线试飞单独报道。 亿欧年度低空经济领军企业榜单中亦列名；红星新闻网报道以成都入选企业为主，相关品牌出现在完整榜单资料中。"
   ]
 ];
+ for (const [brand, note, article] of [
+  [
+    "沃飞长空",
+    " 四川日报单独报道 AE200 阆中开放空域验证飞行。",
+    [
+      "四川日报｜AE200 阆中验证飞行",
+      "https://4g.scdaily.cn/wap/scrb/20261231/1098298.html"
+    ]
+  ],
+  [
+    "峰飞航空",
+    " 新华财经单独报道凯瑞鸥在香港梅窝的公开演示及沙盒试点。",
+    [
+      "新华财经｜香港沙盒试飞",
+      "https://www.cnfin.com/gs-lb/detail/20261229/4515494_1.html"
+    ]
+  ]
+]) {
+  const voice=voiceMentions.find(item=>item[0]===brand);
+  const coverage=media.find(item=>item[0]===brand);
+  voice[1]+=note;
+  voice[2].push(article);
+  coverage[1].push(article);
+  coverage[2]+=note;
+ }
  const highlights=highlightIds.map(id=>detailedEvents.find(event=>event.id===id));
  return {
-  report:{cutoff:'截至12月28日',metrics:[],summaries:[],industry,events,stats:[],voiceMentions},
+  report:{cutoff:'截至12月31日',metrics:[],summaries:[],industry,events,stats:[],voiceMentions},
   media,social:[
    ['时的科技',null,null,null,null,null,'—'],
    ['沃飞长空',13,5,3,4,0,'围绕珠海航展，介绍 AE200 展机、应急医疗构型和地面补能方案。'],
    ['峰飞航空',4,2,7,3,3,'珠海航展首发 V5000 天际龙低空公务机，昆山 eVTOL 智造基地动工。'],
    ['沃兰特',1,1,0,0,4,'VE25-100 首次完成有人驾驶五边航线飞行。']
   ],eventSources,detailBySource,detailedEvents,
-  edition:{period:'2026 年 12 月 · 截至12月28日',photo:'dec21-joby-dubai.webp',photoAlt:'Joby 电动空中出租车在迪拜运行验证飞行',photoCredit:'Joby Aviation',photoUrl:'https://www.jobyaviation.com/news/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports',events:highlights},
-  judgment:{"headline":"海外验证飞行与机场接驳，国内推进取证与量产准备","regions":[["海外","Joby 在迪拜两座起降场之间完成验证飞行，SkyDrive 在泰国研究机场接驳。巴西 Eve 的工程样机完成全过渡试飞。"],["国内","珠海航展上，峰飞发布 1+9 座载人构型，沃飞展示医疗转运与地面补能方案。峰飞拟重组股权，昆山产业园开工，沃飞 AE200-100 进入型号审定第四阶段。"]]}
+  edition:{period:'2026 年 12 月 · 截至12月31日',photo:'dec21-joby-dubai.webp',photoAlt:'Joby 电动空中出租车在迪拜运行验证飞行',photoCredit:'Joby Aviation',photoUrl:'https://www.jobyaviation.com/news/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports',events:highlights},
+  judgment:{"headline":"海外推进运行许可和航线验证，国内推进取证和试飞","regions":[["海外","亿航在斯里兰卡取得当地商业运行许可并完成付费载客飞行。Joby 在迪拜两座起降场之间完成验证飞行，SkyDrive 在泰国研究机场接驳。"],["国内","峰飞在珠海航展发布 V5000 的 1+9 座载人构型，昆山产业园开工。沃飞 AE200-100 推进型号审定，并在阆中完成开放空域验证飞行。"]]}
  };
 })();

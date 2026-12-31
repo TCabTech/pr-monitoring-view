@@ -327,3 +327,14 @@ Object.assign(eventOrganizationProfiles,{
  '2026-12|国内|12.07|供应链':['zfAvionics','zfLead'],
  '2026-12|追梦空天|12.08|订单与合作':['zfAvionics','zfAviage','zfOperator']
 });
+
+Object.assign(organizationProfiles, {
+  decLootahRobotics: [
+    'LOOTAH Robotics',
+    '迪拜 YS Lootah Group 旗下机器人与技术企业，担任 YIVTOL 在阿联酋的独家经销商。',
+    'https://www.yivtol.com/newsinfo/yivtol-lootah-robotics-uae-s-zero-delivery-maiden-flight.html'
+  ]
+});
+Object.assign(eventOrganizationProfiles, {
+  '2026-12|YIVTOL|12.23|海外进展': ['decLootahRobotics']
+});

@@ -643,3 +643,26 @@ Object.assign(eventPhotos,{
 eventPhotos['2026-12|Joby|12.15|适航与技术']={file:'event-photos/dec28-joby-n549jx.webp',alt:'N549JX 悬停试飞资料图',article:'https://avweb.com/aviation-news/joby-hover-test-planned-passenger-aircraft/'};
 
 Object.assign(eventPhotos,{"2026-12|国际|12.21|国家战略": {"file": "event-photos/australia-aam-2026.webp", "alt": "澳大利亚国家先进空中交通战略封面", "article": "https://www.drones.gov.au/sites/default/files/documents/National%20Advanced%20Air%20Mobility%20Strategy%C2%A0Dec%202026.pdf"}, "2026-12|华羽先翔|12.23|试飞进展": {"file": "event-photos/honghu-as300-dec23.jpg", "alt": "鸿鹄 AS300 新一代样机首飞", "article": "https://finance.sina.com.cn/roll/2026-12-24/doc-inkffsni7538876.shtml"}});
+
+Object.assign(eventPhotos, {
+  "2026-12|YIVTOL|12.23|海外进展": {
+    "file": "event-photos/dec-yivtol-uae-szero.webp",
+    "alt": "YIVTOL 与 LOOTAH Robotics 签约现场",
+    "article": "https://www.yivtol.com/newsinfo/yivtol-lootah-robotics-uae-s-zero-delivery-maiden-flight.html"
+  },
+  "2026-12|峰飞航空|12.29|试飞进展": {
+    "file": "event-photos/dec-autoflight-mui-wo-trial.webp",
+    "alt": "峰飞 V2000CG 在香港梅窝进行飞行演示",
+    "article": "https://www.cnfin.com/gs-lb/detail/20261229/4515494_1.html"
+  },
+  "2026-12|沃飞长空|12.30|试飞进展": {
+    "file": "event-photos/dec-aerofugia-langzhong-ae200.webp",
+    "alt": "沃飞 AE200 飞越嘉陵江，沃飞长空供图",
+    "article": "https://4g.scdaily.cn/wap/scrb/20261231/1098298.html"
+  },
+  "2026-12|亿航智能|12.30|海外进展": {
+    "file": "event-photos/dec-ehang-sri-lanka-aoc.webp",
+    "alt": "斯里兰卡民航局颁发航空运营人证书",
+    "article": "https://www.globenewswire.com/news-release/2026/12/30/3428549/0/en/ehang-obtains-first-evtol-air-operator-certificate-outside-china-in-sri-lanka-advancing-commercial-operations-of-its-global-fast-track-program.html"
+  }
+});
